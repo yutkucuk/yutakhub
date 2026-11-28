@@ -140,31 +140,31 @@
       "review": "mods/lampwarden-x/review/index.html",
       "mod": {
         "name": "Oyun",
-        "version": "3.81.2",
+        "version": "3.82.0",
         "summary": {
           "en": "Our own game: a night-time, pixelated 3D co-op tower defence for one to four players (online, or two at one computer on a split screen). Keep the Beacon lit through 20 waves. Five heroes, skills that take support gems, worn equipment with random bonuses, twelve defences to build. Gamepad support. English, with Turkish in the settings. Closed test: installing needs the Playtester role on our Discord server.",
           "tr": "Kendi oyunumuz: bir ile dört kişilik (çevrim içi ya da aynı bilgisayarda bölünmüş ekranda iki kişi), gece geçen pikselli 3D co-op kule savunması. Feneri 20 dalga boyunca yanık tut. Beş kahraman, destek taşı takılan yetenekler, rastgele bonuslu ekipman, kurulacak on iki savunma. Gamepad desteği. Oyun İngilizce; Türkçe ayarlardan seçilir. Kapalı test: kurmak için Discord sunucumuzdaki Testçi rolü gerekir."
         },
         "notes": {
-          "en": "3.81.2: The music no longer jumps on its first play (the menu at about 10 s); all 13 pieces cut again.\n3.81.1: The main menu pages redone (upgrades, same screen, co-op); the Guide and achievements turn page by page instead of scrolling.\n3.81.0: A new story: a flame kept twenty nights becomes morning, Orien is now the False Dawn; all six heroes' lines rewritten (626 lines, 126 conversations); the bosses speak; an opening for new runs; a Story tab in the Guide and hero backstories.\n3.80.1: A fallen friend in co-op is now impossible to miss (banner, light, arrow and distance, minimap); the tutorial rewritten for the game as it is now; a new controls screen; Garrand no longer stands idle after throwing his door; the DPS meter fixed; achievements nobody could earn replaced.\n3.80.0: A much darker night; no more white hit flashes, the dead burn to ash; new boss warnings and impact shockwaves; new skill effects; new settings screen, level-up cards and end screen; directional sound, distance and echo; muffled sound on pause, low life and boss kills.\n3.79.0: New dark orchestral score (13 pieces); new life bars, boss bar and skill slots; fixed boss moves copied once per player in co-op, split screen, safe saving and keyboard hints; the hit freeze holds only the fight; Frame limit, Vertical sync and Reduce flashing settings.",
-          "tr": "3.81.2: Müzikler ilk çalınışta artık atlamıyor (menüde 10. saniye); 13 parça yeniden kesildi.\n3.81.1: Ana menü sayfaları yenilendi (Yükseltmeler, Aynı Ekran, Co-op); Rehber ve Başarımlar kaydırılmıyor, sayfa sayfa çevriliyor.\n3.81.0: Yeni hikâye: yirmi gece korunan alev sabaha dönüşür, Orien artık Sahte Şafak; altı kahramanın sözleri baştan yazıldı (626 söz, 126 ikili konuşma); patronlar konuşuyor; açılış anlatımı; Rehber'de Hikâye sekmesi ve kahraman geçmişleri.\n3.80.1: Co-op'ta düşen arkadaş artık gözden kaçmıyor (duyuru, ışık sütunu, ok ve mesafe, mini harita); öğretici oyunun bugünkü haline göre baştan yazıldı; yeni kontroller ekranı; Garrand kapısını atınca beklemiyor; DPS sayacı düzeltildi; kazanılamayan başarımlar yenilendi.\n3.80.0: Çok daha karanlık gece; vurulan düşman beyaz parlamıyor, ölenler kor olup küle dönüyor; yeni boss uyarıları ve darbe şok halkaları; yeni yetenek efektleri; yeni ayarlar ekranı, seviye kartları ve bitiş ekranı; yönlü ses, uzaklık ve yankı; duraklatmada, düşük canda ve boss ölümünde ses filtresi.\n3.79.0: Yeni karanlık orkestra müzikleri (13 parça); yeni can barları, boss barı ve yetenek yuvaları; co-op'ta boss saldırılarının oyuncu sayısı kadar kopyalanması, bölünmüş ekran, kayıt güvenliği ve klavye ipuçları düzeltildi; vuruş donması yalnız dövüşü durduruyor; Kare sınırı, Dikey senkron ve Yanıp sönmeyi azalt ayarları."
+          "en": "3.82.0: Fifteen nights and a preparation clock, eight defences, a simpler shop, a boss-kill moment, faint effects, a shorter tutorial, fixes.\n3.81.2: The music no longer jumps on its first play (the menu at about 10 s); all 13 pieces cut again.\n3.81.1: The main menu pages redone (upgrades, same screen, co-op); the Guide and achievements turn page by page instead of scrolling.\n3.81.0: A new story: a flame kept twenty nights becomes morning, Orien is now the False Dawn; all six heroes' lines rewritten (626 lines, 126 conversations); the bosses speak; an opening for new runs; a Story tab in the Guide and hero backstories.\n3.80.1: A fallen friend in co-op is now impossible to miss (banner, light, arrow and distance, minimap); the tutorial rewritten for the game as it is now; a new controls screen; Garrand no longer stands idle after throwing his door; the DPS meter fixed; achievements nobody could earn replaced.\n3.80.0: A much darker night; no more white hit flashes, the dead burn to ash; new boss warnings and impact shockwaves; new skill effects; new settings screen, level-up cards and end screen; directional sound, distance and echo; muffled sound on pause, low life and boss kills.",
+          "tr": "3.82.0: 15 gece ve hazırlık sayacı, 8 savunma, sade mağaza, patron öldürme anı, soluk efektler, kısa eğitim, düzeltmeler.\n3.81.2: Müzikler ilk çalınışta artık atlamıyor (menüde 10. saniye); 13 parça yeniden kesildi.\n3.81.1: Ana menü sayfaları yenilendi (Yükseltmeler, Aynı Ekran, Co-op); Rehber ve Başarımlar kaydırılmıyor, sayfa sayfa çevriliyor.\n3.81.0: Yeni hikâye: yirmi gece korunan alev sabaha dönüşür, Orien artık Sahte Şafak; altı kahramanın sözleri baştan yazıldı (626 söz, 126 ikili konuşma); patronlar konuşuyor; açılış anlatımı; Rehber'de Hikâye sekmesi ve kahraman geçmişleri.\n3.80.1: Co-op'ta düşen arkadaş artık gözden kaçmıyor (duyuru, ışık sütunu, ok ve mesafe, mini harita); öğretici oyunun bugünkü haline göre baştan yazıldı; yeni kontroller ekranı; Garrand kapısını atınca beklemiyor; DPS sayacı düzeltildi; kazanılamayan başarımlar yenilendi.\n3.80.0: Çok daha karanlık gece; vurulan düşman beyaz parlamıyor, ölenler kor olup küle dönüyor; yeni boss uyarıları ve darbe şok halkaları; yeni yetenek efektleri; yeni ayarlar ekranı, seviye kartları ve bitiş ekranı; yönlü ses, uzaklık ve yankı; duraklatmada, düşük canda ve boss ölümünde ses filtresi."
         },
         "type": "extract",
         "detect": "Lampwarden.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.81.2/lampwarden-x-3.81.2.yhx",
-        "sha256": "f0958eb30079b0f541d7a0f813d54a06182f6cb4c52e0b19a6d20d6b11ce65e2",
-        "content": "3cbf941308e8bbb42284505e5c52ef7b20fd8c3384d265ac2f48874b39e36e32",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.82.0/lampwarden-x-3.82.0.yhx",
+        "sha256": "caa61d87db4b1aab58a8f1092c4620b0e3c0944eff14881d56f80314dc44ba1a",
+        "content": "362c16eeff2d706b22f241f62bb180b53d48749b9847368ecefec72db1e3643d",
         "lock": {
-          "salt": "761259797aa90d3bb147e2ec39158204",
+          "salt": "cb2a52c4fb5bd8906fb58d332809b106",
           "iter": 200000,
-          "check": "bcfe79e2cd809d340e0891710ea95376",
+          "check": "9d19c02519cfde8ccd155f72f4525050",
           "auth": {
             "type": "discord",
             "client": "1573771637784973432",
             "endpoint": "https://erisim.yutkuc.uk/key"
           }
         },
-        "pck": "72d05a6a542f14d54442045673d8837c6a63857b29d22fc9718ddd00641aa961"
+        "pck": "890e21b54a637036c5d655ba9e54ef70377c2c2f8fd213a6d8c0f2ba2ef7d6ea"
       }
     },
     {
