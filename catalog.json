@@ -140,31 +140,31 @@
       "review": "mods/lampwarden-x/review/index.html",
       "mod": {
         "name": "Oyun",
-        "version": "3.83.2",
+        "version": "3.83.3",
         "summary": {
           "en": "Our own game: a night-time, pixelated 3D co-op tower defence for one to four players (online, or two at one computer on a split screen). Keep the Beacon lit through 15 nights; four bosses come for it. Six heroes, skills that take support gems, worn equipment with random bonuses, eight defences to build, four maps. Gamepad support. English, with Turkish in the settings. Closed test: installing needs the Playtester role on our Discord server.",
           "tr": "Kendi oyunumuz: bir ile dört kişilik (çevrim içi ya da aynı bilgisayarda bölünmüş ekranda iki kişi), gece geçen pikselli 3D co-op kule savunması. Feneri 15 gece boyunca yanık tut; dört patron gelir. Altı kahraman, destek taşı takılan yetenekler, rastgele bonuslu ekipman, kurulacak sekiz savunma, dört harita. Gamepad desteği. Oyun İngilizce; Türkçe ayarlardan seçilir. Kapalı test: kurmak için Discord sunucumuzdaki Testçi rolü gerekir."
         },
         "notes": {
-          "en": "3.83.2: The old Beacon is back; the 3.83.1 shrine-tower is gone. The shock wave and other fixes stay.\n3.83.1: A new Beacon, a holy shrine-tower; a shock wave instead of a white screen when a boss falls; friends picking cards stay visible.\n3.83.0: A new four-player map, The Sunken Fen: wading slows everyone; its own music and ambience.\n3.82.0: Fifteen nights and a preparation clock, eight defences, a simpler shop, a boss-kill moment, faint effects, a shorter tutorial, fixes.\n3.81.2: The music no longer jumps on its first play (the menu at about 10 s); all 13 pieces cut again.\n3.81.1: The main menu pages redone (upgrades, same screen, co-op); the Guide and achievements turn page by page instead of scrolling.",
-          "tr": "3.83.2: Eski Fener geri döndü; 3.83.1'deki mabet kulesi kaldırıldı. Şok dalgası ve diğer düzeltmeler yerinde.\n3.83.1: Yeni Fener: kutsal bir mabet kulesi; patron ölümünde beyaz ekran yerine şok dalgası; kart seçen oyuncu görünür.\n3.83.0: Yeni dört kişilik harita Batık Bataklık: göletlerde su herkesi yavaşlatır; kendi müziği ve ortam sesi.\n3.82.0: 15 gece ve hazırlık sayacı, 8 savunma, sade mağaza, patron öldürme anı, soluk efektler, kısa eğitim, düzeltmeler.\n3.81.2: Müzikler ilk çalınışta artık atlamıyor (menüde 10. saniye); 13 parça yeniden kesildi.\n3.81.1: Ana menü sayfaları yenilendi (Yükseltmeler, Aynı Ekran, Co-op); Rehber ve Başarımlar kaydırılmıyor, sayfa sayfa çevriliyor."
+          "en": "3.83.3: A weekly and all-time leaderboard, online; preparation twice as long (120 s); the vendor is the first tab and shows each piece's damage change; thinner damage numbers; the Fen beside the Caravan's Rest.\n3.83.2: The old Beacon is back; the 3.83.1 shrine-tower is gone. The shock wave and other fixes stay.\n3.83.1: A new Beacon, a holy shrine-tower; a shock wave instead of a white screen when a boss falls; friends picking cards stay visible.\n3.83.0: A new four-player map, The Sunken Fen: wading slows everyone; its own music and ambience.\n3.82.0: Fifteen nights and a preparation clock, eight defences, a simpler shop, a boss-kill moment, faint effects, a shorter tutorial, fixes.\n3.81.2: The music no longer jumps on its first play (the menu at about 10 s); all 13 pieces cut again.",
+          "tr": "3.83.3: Haftalık ve tüm zamanlar puan tablosu, çevrimiçi; hazırlık iki kat uzun (120 sn); satıcı ilk sekme ve her ekipmanın hasar etkisini gösteriyor; daha ince hasar sayıları; Bataklık, Kervan Konağı'nın yanında.\n3.83.2: Eski Fener geri döndü; 3.83.1'deki mabet kulesi kaldırıldı. Şok dalgası ve diğer düzeltmeler yerinde.\n3.83.1: Yeni Fener: kutsal bir mabet kulesi; patron ölümünde beyaz ekran yerine şok dalgası; kart seçen oyuncu görünür.\n3.83.0: Yeni dört kişilik harita Batık Bataklık: göletlerde su herkesi yavaşlatır; kendi müziği ve ortam sesi.\n3.82.0: 15 gece ve hazırlık sayacı, 8 savunma, sade mağaza, patron öldürme anı, soluk efektler, kısa eğitim, düzeltmeler.\n3.81.2: Müzikler ilk çalınışta artık atlamıyor (menüde 10. saniye); 13 parça yeniden kesildi."
         },
         "type": "extract",
         "detect": "Lampwarden.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.83.2/lampwarden-x-3.83.2.yhx",
-        "sha256": "6b2d165700c07585e466378645a73da05090201ee54fab97511b092f0bb426ba",
-        "content": "8fc0d5a27c82a79e3c2950189dd3b3a5ed27a94a50b9e553574da62d3f256dd7",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.83.3/lampwarden-x-3.83.3.yhx",
+        "sha256": "1a6accb835e86db5940728657f4213de46226c5e30b399a92db4cd8831e85ffc",
+        "content": "e8446dea2a0195fc9b53b1e9fea1162baebbbf746e096ec30a69b83e62dde782",
         "lock": {
-          "salt": "ba0920eb479682b1df374a41e27ab4e3",
+          "salt": "402fdfba3892b93e0997c95e012ddcf1",
           "iter": 200000,
-          "check": "c0980ecd0ef3da8590650a3d3a479c4b",
+          "check": "43ab044d99b6a2cd80209ed0b1caec74",
           "auth": {
             "type": "discord",
             "client": "1573771637784973432",
             "endpoint": "https://erisim.yutkuc.uk/key"
           }
         },
-        "pck": "65436b6c5d3d09ce559e6c2f21946e32e3666d11ef70266cbe9997ad5291a625"
+        "pck": "41c506bf06f40b45eb166ba3f5cfd4195dd725cfa9ea62070ea3e8798b00a37d"
       }
     },
     {
