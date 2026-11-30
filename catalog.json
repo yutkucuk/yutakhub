@@ -190,6 +190,40 @@
         "url": "mods/nabiz/nabiz-2.3.0.zip",
         "sha256": "e0fa9a8fe7ad66fe1d25b0b7cf921140c84e14e8998102588476ce83e3a08d8a"
       }
+    },
+    {
+      "id": "poe2-yardimci",
+      "name": "PoE2 Yardımcı",
+      "steamAppId": 0,
+      "exe": "PoE2Yardimci.exe",
+      "standalone": true,
+      "image": "https://raw.githubusercontent.com/yutkucuk/yutakhub/main/mods/poe2-yardimci/header.jpg",
+      "mod": {
+        "name": "Uygulama",
+        "version": "0.5.0",
+        "type": "extract",
+        "detect": "PoE2Yardimci.exe",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/poe2-yardimci-0.5.0/poe2-yardimci-0.5.0.yhx",
+        "sha256": "cb9fde53452930f9168ffa583b3483eca8d58c96b59ef09a1f25c8061f4c9657",
+        "lock": {
+          "salt": "a306a95388b014550798a87460e9e251",
+          "iter": 200000,
+          "check": "a43eae828b3d3c0455adafe71d87a95c",
+          "auth": {
+            "type": "discord",
+            "client": "1573771637784973432",
+            "endpoint": "https://erisim.yutkuc.uk/key"
+          }
+        },
+        "summary": {
+          "tr": "Path of Exile 2 için koşu takibi: bölge bölge yapılacaklar, build adımları, ekipman önerileri ve koşu raporu. Yalnızca oyunun log dosyasını ve panoyu okur.",
+          "en": "Run tracker for Path of Exile 2: per-zone steps, build notes, gear advice and run reports. Reads only the game's log file and the clipboard."
+        },
+        "notes": {
+          "tr": "Oyunu pencereli tam ekran (Windowed Fullscreen) modunda çalıştır.\nİlk açılışta Ayarlar sekmesinden log dosyasının bulunduğunu kontrol et.",
+          "en": "Run the game in Windowed Fullscreen.\nOn first start, check in Settings that the log file was found."
+        }
+      }
     }
   ]
 }
