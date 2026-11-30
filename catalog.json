@@ -200,15 +200,15 @@
       "image": "https://raw.githubusercontent.com/yutkucuk/yutakhub/main/mods/poe2-yardimci/header.jpg",
       "mod": {
         "name": "Uygulama",
-        "version": "0.8.1",
+        "version": "0.9.0",
         "type": "extract",
         "detect": "PoE2Yardimci.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/poe2-yardimci-0.8.1/poe2-yardimci-0.8.1.yhx",
-        "sha256": "770b77e8fca190a1bdb9f71b7162a13f508238794862ae77cf1611c43022246c",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/poe2-yardimci-0.9.0/poe2-yardimci-0.9.0.yhx",
+        "sha256": "b715347efd1d2d41d5c19170d05d6c274725eb307a6d41379296c59c83936a5d",
         "lock": {
-          "salt": "f664f3b2aa8add584ddc968bf5ef6005",
+          "salt": "aea100a74116c2fd47ffc456f5cd2811",
           "iter": 200000,
-          "check": "8efc4e4ed35cf2c963e0f80bf464db2e",
+          "check": "a783f39fdfec5bb5255c3fe48899071b",
           "auth": {
             "type": "discord",
             "client": "1573771637784973432",
