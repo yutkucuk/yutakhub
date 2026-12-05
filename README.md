@@ -44,6 +44,8 @@ Uygulamanın içinde gizli bir **Yayınla** sekmesi var. Açmak için Hakkında 
 
 Uygulama paketi oyun klasöründen kendisi toplar, GitHub'a yükler ve `catalog.json` dosyasını günceller. Birkaç dakika içinde herkesin yutakhub'ında "Güncelle" çıkar.
 
+Her öğenin altındaki **Ad ve açıklamaları düzenle** bölümü adı, kategoriyi, kısa açıklamayı ve sürüm notlarını (Türkçe ve İngilizce) değiştirir; paketi buradan yayınlanmayan öğelerde de (Lampwarden, Nabız, PoE2 Yardımcı, Yakala) çalışır. **Metinleri kaydet** yalnızca `catalog.json` içindeki o alanları değiştirir, dosyanın geri kalanına dokunmaz.
+
 ## Geliştirici: uygulamanın yeni sürümünü çıkarmak
 
 `app/version.txt` içindeki numarayı artır (örnek: `1.0.1`) ve kaydet. "Actions" sekmesindeki iş akışı `yutakhub-setup.exe` dosyasını derleyip yayınlar; kurulu uygulamalar üstte "Uygulamayı güncelle" düğmesini gösterir.

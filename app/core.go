@@ -1102,6 +1102,10 @@ func (a *App) Call(name, argsJSON string) (any, error) {
 		GameVersion string `json:"gameVersion"`
 		NotesTr     string `json:"notesTr"`
 		NotesEn     string `json:"notesEn"`
+		Name        string `json:"name"`
+		Category    string `json:"category"`
+		SummaryTr   string `json:"summaryTr"`
+		SummaryEn   string `json:"summaryEn"`
 		Desktop     bool   `json:"desktop"`
 		Text        string `json:"text"`
 		Code        string `json:"code"`
@@ -1237,6 +1241,15 @@ func (a *App) Call(name, argsJSON string) (any, error) {
 		}
 		return nil, a.run("publish", g.ID, func(p func(string, int)) error {
 			return a.publish(g.ID, args.Version, args.GameVersion, args.NotesTr, args.NotesEn, p)
+		})
+	case "pubEdit":
+		g, err := game()
+		if err != nil {
+			return nil, err
+		}
+		return nil, a.run("pubedit", g.ID, func(p func(string, int)) error {
+			return a.pubEdit(g.ID, PubTexts{Name: args.Name, Category: args.Category, SummaryTr: args.SummaryTr,
+				SummaryEn: args.SummaryEn, NotesTr: args.NotesTr, NotesEn: args.NotesEn}, p)
 		})
 	case "setupInfo":
 		return setupInfo(), nil

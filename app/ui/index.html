@@ -111,6 +111,10 @@
   .pub .st.changed .dot { background: var(--yellow); border-color: var(--yellow); }
   .pub .st.same .dot { background: var(--blue); border-color: var(--blue); }
   .pub .btn { font-size: 15px; padding: 10px 18px; }
+  .pub details.edit { margin-top: 12px; }
+  .pub details.edit summary { cursor: pointer; font-size: 14px; color: var(--muted); width: max-content; }
+  .pub details.edit summary:hover, .pub details.edit[open] summary { color: var(--text); }
+  .field select { background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 4px; padding: 9px 10px; font: inherit; font-size: 14px; }
   .help { color: var(--muted); font-size: 13.5px; max-width: 66ch; margin: 6px 0 0; user-select: text; }
 
   #modal { position: fixed; inset: 0; background: rgba(8, 9, 16, .72); display: none; place-items: center; z-index: 5; }
@@ -239,7 +243,9 @@ const T = {
     p_same: (g) => `Oyun klasöründeki mod yayındakiyle aynı (${g.published}).`,
     p_changed: (g) => `Yayınlanmamış değişiklik var. Yayında ${g.published}` + (g.local ? `, klasörde ${g.local}.` : "."),
     p_nogame: () => "Oyun bu bilgisayarda bulunamadı.", p_nomod: () => "Bu bilgisayardaki oyunda mod kurulu değil.",
-    p_nospec: () => "Listede bu mod için yayınlama ayarı (publish) yok.", p_nooriginal: () => "Mod kurulu değil ya da orijinal dosyanın yedeği yok.",
+    p_nospec: () => "Bu öğenin paketi buradan yayınlanmıyor. Adını, kategorisini ve açıklamalarını aşağıdan düzenleyebilirsin.",
+    p_edit: "Ad ve açıklamaları düzenle", p_name: "Ad", p_cat: "Kategori", p_sumTr: "Kısa açıklama (Türkçe)", p_sumEn: "Kısa açıklama (English)", p_editSave: "Metinleri kaydet", p_editDone: (n) => `${n}: metinler kaydedildi. Kullanıcılara birkaç dakika içinde ulaşır.`,
+    p_editNote: "Sürüm notları yukarıdaki yayınlama alanından değişir.", e_pub_noname: () => "Ad boş olamaz.", p_nooriginal: () => "Mod kurulu değil ya da orijinal dosyanın yedeği yok.",
     p_done: (n, v) => `${n} ${v} yayınlandı. Kullanıcılara birkaç dakika içinde ulaşır.`,
     ph_pub_catalog: "Liste güncelleniyor", ph_pub_package: "Paket hazırlanıyor", ph_pub_upload: "GitHub'a yükleniyor",
     e_pub_repo: () => "Depo adı kullanıcı/depo biçiminde olmalı, örneğin yutku/yutakhub.", e_pub_no_token: () => "Önce depo adını ve erişim anahtarını kaydet.",
@@ -317,7 +323,9 @@ const T = {
     p_same: (g) => `The mod in the game folder is the published one (${g.published}).`,
     p_changed: (g) => `There are unpublished changes. Published: ${g.published}` + (g.local ? `, in the folder: ${g.local}.` : "."),
     p_nogame: () => "This game was not found on this PC.", p_nomod: () => "The mod is not installed in the game on this PC.",
-    p_nospec: () => "The list has no publish settings for this mod.", p_nooriginal: () => "The mod is not installed, or there is no backup of the original file.",
+    p_nospec: () => "This item's package is not published from here. You can edit its name, category and texts below.",
+    p_edit: "Edit name and texts", p_name: "Name", p_cat: "Category", p_sumTr: "Summary (Türkçe)", p_sumEn: "Summary (English)", p_editSave: "Save texts", p_editDone: (n) => `${n}: texts saved. They reach users within a few minutes.`,
+    p_editNote: "Release notes are changed in the publish fields above.", e_pub_noname: () => "The name cannot be empty.", p_nooriginal: () => "The mod is not installed, or there is no backup of the original file.",
     p_done: (n, v) => `${n} ${v} published. It reaches users within a few minutes.`,
     ph_pub_catalog: "Updating the list", ph_pub_package: "Building the package", ph_pub_upload: "Uploading to GitHub",
     e_pub_repo: () => "The repository must look like owner/name, for example yutku/yutakhub.", e_pub_no_token: () => "Save the repository name and access token first.",
@@ -386,7 +394,7 @@ const call = window.yhCall
   ? async (n, a) => { const r = await window.yhCall(n, JSON.stringify(a || {})); return r ? JSON.parse(r) : null; }
   : async (n, a) => { const r = await fetch("/api/" + n, { method: "POST", body: JSON.stringify(a || {}) }); if (!r.ok) throw new Error(await r.text()); return r.json(); };
 
-let S = null, lastSeq = -1, openNotes = {}, toastTimer = 0, view = "mods", idleWaiters = [], autoDone = false;
+let S = null, lastSeq = -1, openNotes = {}, openEdit = {}, toastTimer = 0, view = "mods", idleWaiters = [], autoDone = false;
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const t = () => T[S && S.lang === "tr" ? "tr" : "en"];
@@ -499,6 +507,15 @@ function publishHTML() {
         <div class="fields"><label class="field">${L.p_notesTr}<textarea rows="3" data-f="notesTr">${esc(g.notesTr)}</textarea></label>
           <label class="field">${L.p_notesEn}<textarea rows="3" data-f="notesEn">${esc(g.notesEn)}</textarea></label></div>
         <button class="btn ${g.state === "changed" ? "primary" : "second"}" data-pub="${esc(g.id)}"${dis}>${g.state === "changed" ? L.p_publish : L.p_notesOnly}</button>` : ""}
+      <details class="edit"${openEdit[g.id] ? " open" : ""} data-edit-box="${esc(g.id)}"><summary>${L.p_edit}</summary>
+        <div class="fields"><label class="field">${L.p_name}<input data-e="name" value="${esc(g.name)}"></label>
+          <label class="field" style="flex:0 0 220px">${L.p_cat}<select data-e="category">${["game", "mod", "app"].map((c) => `<option value="${c}"${g.category === c ? " selected" : ""}>${L["cat_" + c]}</option>`).join("")}</select></label></div>
+        <div class="fields"><label class="field">${L.p_sumTr}<textarea rows="4" data-e="summaryTr">${esc(g.summaryTr)}</textarea></label>
+          <label class="field">${L.p_sumEn}<textarea rows="4" data-e="summaryEn">${esc(g.summaryEn)}</textarea></label></div>
+        ${can ? `<p class="help" style="margin:0 0 12px">${L.p_editNote}</p>` : `<div class="fields"><label class="field">${L.p_notesTr}<textarea rows="5" data-e="notesTr">${esc(g.notesTr)}</textarea></label>
+          <label class="field">${L.p_notesEn}<textarea rows="5" data-e="notesEn">${esc(g.notesEn)}</textarea></label></div>`}
+        <button class="btn second" data-edit="${esc(g.id)}"${dis}>${L.p_editSave}</button>
+      </details>
     </div>`;
   }).join("");
   const rv = S.games.filter((g) => g.review);
@@ -529,7 +546,7 @@ function render() {
   });
   ["mods", "settings", "about", "publish"].forEach((v) => ($("v-" + v).hidden = v !== view));
   if (view === "publish" && pubStale && !op.running) loadPublish();
-  document.querySelectorAll("#v-publish button[data-pub], #p-test").forEach((b) => (b.disabled = op.running));
+  document.querySelectorAll("#v-publish button[data-pub], #v-publish button[data-edit], #p-test").forEach((b) => (b.disabled = op.running));
   $("refresh").style.visibility = view === "mods" ? "visible" : "hidden";
   const found = S.games.filter((g) => g.status !== "nogame"), inst = S.games.filter((g) => g.status === "installed" || g.status === "update");
   $("overview").innerHTML = S.games.length ? `<span>${L.ov(found.length, inst.length, updates.length)}</span>
@@ -641,6 +658,9 @@ async function poll(force) {
         if (op.errCode === "self_write") call("openReleases");
       } else if (op.kind === "shortcut") { toast(t().shortDone, true);
       } else if (op.kind === "pubtest") { toast(t().p_testOk, true);
+      } else if (op.kind === "pubedit") {
+        const g = S.games.find((x) => x.id === op.id); pubStale = true; render();
+        if (g) toast(t().p_editDone(g.name), true);
       } else if (op.kind === "publish") {
         const g = S.games.find((x) => x.id === op.id); pubStale = true; render();
         if (g) toast(t().p_done(g.name, g.latest), true);
@@ -676,6 +696,14 @@ document.querySelector("main").addEventListener("click", async (e) => {
   } else if (b.dataset.pub) {
     const box = b.closest(".pub"), v = (f) => { const el = box.querySelector(`[data-f=${f}]`); return el ? el.value : ""; };
     try { await call("publish", { id: b.dataset.pub, version: v("version"), gameVersion: v("gameVersion"), notesTr: v("notesTr"), notesEn: v("notesEn") }); await poll(true); }
+    catch (e) { toast(errText("busy")); }
+  }
+  else if (b.dataset.edit) {
+    // the texts of one item; for an item with a publish form the notes stay as they are published
+    const id = b.dataset.edit, box = b.closest(".pub"), g = P.games.find((x) => x.id === id);
+    const v = (f) => { const el = box.querySelector(`[data-e=${f}]`); return el ? el.value : g[f] || ""; };
+    openEdit[id] = true;
+    try { await call("pubEdit", { id, name: v("name"), category: v("category"), summaryTr: v("summaryTr"), summaryEn: v("summaryEn"), notesTr: v("notesTr"), notesEn: v("notesEn") }); await poll(true); }
     catch (e) { toast(errText("busy")); }
   }
   else if (b.dataset.set) {

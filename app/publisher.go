@@ -276,6 +276,10 @@ type PubGame struct {
 	Files       int    `json:"files"`
 	NotesTr     string `json:"notesTr"`
 	NotesEn     string `json:"notesEn"`
+	// what pubEdit changes: the texts and the heading an item is listed under
+	Category  string `json:"category"`
+	SummaryTr string `json:"summaryTr"`
+	SummaryEn string `json:"summaryEn"`
 }
 
 type PubState struct {
@@ -286,7 +290,8 @@ type PubState struct {
 
 func (a *App) pubGame(g *Game) PubGame {
 	m := &g.Mod
-	v := PubGame{ID: g.ID, Name: g.Name, Type: m.Type, Published: m.Version, NotesTr: m.Notes["tr"], NotesEn: m.Notes["en"]}
+	v := PubGame{ID: g.ID, Name: g.Name, Type: m.Type, Published: m.Version, NotesTr: m.Notes["tr"], NotesEn: m.Notes["en"],
+		Category: g.category(), SummaryTr: m.Summary["tr"], SummaryEn: m.Summary["en"]}
 	root := a.gamePath(g)
 	p := m.Publish
 	switch {
@@ -338,6 +343,204 @@ func (a *App) pubState() PubState {
 		}
 	}
 	return s
+}
+
+// PubTexts is what the publisher may change about an item without publishing a package:
+// its name, the heading it is listed under, and its summary and notes in both languages.
+type PubTexts struct {
+	Name, Category                         string
+	SummaryTr, SummaryEn, NotesTr, NotesEn string
+}
+
+// jsonObj is a JSON object that keeps its keys in the order they were read and its values as
+// they were written. Editing a few fields through it leaves the rest of catalog.json untouched,
+// including fields this version of the app does not know about.
+type jsonObj struct {
+	keys []string
+	vals map[string]json.RawMessage
+}
+
+func parseObj(b []byte) (*jsonObj, error) {
+	dec := json.NewDecoder(bytes.NewReader(b))
+	if t, err := dec.Token(); err != nil || t != json.Delim('{') {
+		return nil, fmt.Errorf("not a JSON object")
+	}
+	o := &jsonObj{vals: map[string]json.RawMessage{}}
+	for dec.More() {
+		t, err := dec.Token()
+		if err != nil {
+			return nil, err
+		}
+		k, ok := t.(string)
+		if !ok {
+			return nil, fmt.Errorf("not a JSON object key")
+		}
+		var v json.RawMessage
+		if err := dec.Decode(&v); err != nil {
+			return nil, err
+		}
+		if _, seen := o.vals[k]; !seen {
+			o.keys = append(o.keys, k)
+		}
+		o.vals[k] = v
+	}
+	return o, nil
+}
+
+// rawJSON encodes v the way the catalog is written: no HTML escaping, no trailing newline.
+func rawJSON(v any) json.RawMessage {
+	var buf bytes.Buffer
+	enc := json.NewEncoder(&buf)
+	enc.SetEscapeHTML(false)
+	enc.Encode(v)
+	return bytes.TrimRight(buf.Bytes(), "\n")
+}
+
+// set gives key k the value v. A key that is new goes right after the key named after
+// (or at the end, if that one is missing).
+func (o *jsonObj) set(k string, v any, after string) {
+	if _, ok := o.vals[k]; !ok {
+		at := len(o.keys)
+		for i, x := range o.keys {
+			if x == after {
+				at = i + 1
+			}
+		}
+		o.keys = append(o.keys[:at], append([]string{k}, o.keys[at:]...)...)
+	}
+	o.vals[k] = rawJSON(v)
+}
+
+func (o *jsonObj) bytes() []byte {
+	var buf bytes.Buffer
+	buf.WriteByte('{')
+	for i, k := range o.keys {
+		if i > 0 {
+			buf.WriteByte(',')
+		}
+		buf.Write(rawJSON(k))
+		buf.WriteByte(':')
+		buf.Write(o.vals[k])
+	}
+	buf.WriteByte('}')
+	return buf.Bytes()
+}
+
+// editCatalogTexts returns raw (a catalog.json) with the texts of item id replaced by t.
+func editCatalogTexts(raw []byte, id string, t PubTexts) ([]byte, error) {
+	top, err := parseObj(raw)
+	if err != nil {
+		return nil, err
+	}
+	var games []json.RawMessage
+	if err := json.Unmarshal(top.vals["games"], &games); err != nil {
+		return nil, err
+	}
+	found := false
+	for i := range games {
+		var probe struct {
+			ID string `json:"id"`
+		}
+		if json.Unmarshal(games[i], &probe) != nil || probe.ID != id {
+			continue
+		}
+		g, err := parseObj(games[i])
+		if err != nil {
+			return nil, err
+		}
+		m, err := parseObj(g.vals["mod"])
+		if err != nil {
+			return nil, err
+		}
+		texts := func(key, tr, en string) LStr {
+			l := LStr{}
+			json.Unmarshal(m.vals[key], &l) // other languages, if there are any, stay
+			l["tr"], l["en"] = strings.TrimSpace(tr), strings.TrimSpace(en)
+			return l
+		}
+		m.set("summary", texts("summary", t.SummaryTr, t.SummaryEn), "version")
+		m.set("notes", texts("notes", t.NotesTr, t.NotesEn), "summary")
+		g.set("name", strings.TrimSpace(t.Name), "id")
+		g.set("category", t.Category, "exe")
+		g.vals["mod"] = m.bytes()
+		games[i] = g.bytes()
+		found = true
+	}
+	if !found {
+		return nil, fmt.Errorf("%s is not in the catalog on GitHub", id)
+	}
+	var arr bytes.Buffer
+	arr.WriteByte('[')
+	for i, g := range games {
+		if i > 0 {
+			arr.WriteByte(',')
+		}
+		arr.Write(g)
+	}
+	arr.WriteByte(']')
+	top.vals["games"] = arr.Bytes()
+	var compact, out bytes.Buffer
+	if err := json.Compact(&compact, top.bytes()); err != nil {
+		return nil, err
+	}
+	if err := json.Indent(&out, compact.Bytes(), "", "  "); err != nil {
+		return nil, err
+	}
+	out.WriteByte('\n')
+	return out.Bytes(), nil
+}
+
+// pubEdit writes an item's texts to the catalog on GitHub. It works for every item, also the
+// ones whose packages are not published from this tab (our own game, the standalone apps).
+func (a *App) pubEdit(id string, t PubTexts, progress func(string, int)) error {
+	if strings.TrimSpace(t.Name) == "" {
+		return coded("pub_noname", id)
+	}
+	switch t.Category {
+	case "game", "mod", "app":
+	default:
+		return coded("pub_github", "unknown category: "+t.Category)
+	}
+	c := a.pubConfig()
+	if c.Token == "" || c.Repo == "" {
+		return coded("pub_no_token", "")
+	}
+	// always edit the catalog that is on GitHub right now, not our cached copy
+	progress("pub_catalog", 10)
+	cf, err := c.getFile("catalog.json")
+	if err != nil {
+		return coded("pub_github", err)
+	}
+	if cf == nil {
+		return coded("pub_github", "catalog.json is not in "+c.Repo+" yet")
+	}
+	raw, err := base64.StdEncoding.DecodeString(strings.ReplaceAll(cf.Content, "\n", ""))
+	var out []byte
+	if err == nil {
+		out, err = editCatalogTexts(raw, id, t)
+	}
+	var cat Catalog
+	if err == nil {
+		err = json.Unmarshal(out, &cat) // what we are about to write must still be a catalog
+	}
+	if err != nil {
+		return coded("pub_github", "catalog.json on GitHub could not be edited: "+err.Error())
+	}
+	progress("pub_catalog", 60)
+	if err := c.putFile("catalog.json", out, fmt.Sprintf("catalog: %s texts", strings.TrimSpace(t.Name))); err != nil {
+		if strings.Contains(err.Error(), "GitHub 403") {
+			return coded("pub_token_perm", c.Repo)
+		}
+		return coded("pub_github", err)
+	}
+	progress("pub_catalog", 100)
+	if repo == "" || strings.EqualFold(repo, c.Repo) { // show the result right away instead of waiting for GitHub's cache
+		a.mu.Lock()
+		a.catalog, a.catalogErr = &cat, ""
+		writeFileAtomic(filepath.Join(a.dataDir, "catalog.json"), out)
+		a.mu.Unlock()
+	}
+	return nil
 }
 
 var versionRe = regexp.MustCompile(`^[0-9]+(\.[0-9]+){1,3}$`)
