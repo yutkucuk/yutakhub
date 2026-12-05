@@ -9,6 +9,7 @@ Co-op modlarını tek tıkla kuran ve güncel tutan bir Windows uygulaması.
 | Halls of Torment | Co-op |
 | Lampwarden (eski adıyla Son Işık) | Oyunun tamamı (kendi oyunumuz) |
 | Nabız | Discord mesaj ve etkinlik merkezi (BetterDiscord eklentisi ile; uygulamanın tamamı) |
+| Yakala | Chrome için video, ses ve fotoğraf indirme eklentisi (YouTube, Instagram vb. için yt-dlp yardımcısıyla) |
 
 ## Kurulum
 

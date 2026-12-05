@@ -224,6 +224,30 @@
           "en": "Run the game in Windowed Fullscreen.\nOn first start, check in Settings that the log file was found."
         }
       }
+    },
+    {
+      "id": "yakala",
+      "name": "Yakala",
+      "steamAppId": 0,
+      "exe": "Yakala.bat",
+      "standalone": true,
+      "image": "https://raw.githubusercontent.com/yutkucuk/yutakhub/main/mods/yakala/header.jpg",
+      "mod": {
+        "name": "Chrome eklentisi",
+        "version": "1.5.0",
+        "summary": {
+          "en": "A media downloader extension for Chrome: grabs the video, audio and photos on the page you are watching and saves them in one click, with a download button on top of videos. Sites such as YouTube and Instagram go through a small local helper (yt-dlp). DRM-protected video (Netflix and the like) cannot be downloaded.",
+          "tr": "Chrome için medya indirme eklentisi: izlediğin sayfadaki video, ses ve fotoğrafları yakalar, tek tıkla indirir; videoların üstünde İndir düğmesi çıkar. YouTube, Instagram gibi siteler küçük bir yerel yardımcıyla (yt-dlp) iner. DRM korumalı videolar (Netflix vb.) indirilemez."
+        },
+        "notes": {
+          "en": "After installing, press Play: a window downloads the helper (yt-dlp, ffmpeg and deno, a few hundred MB), opens chrome://extensions and copies the extension folder's address. There, turn on Developer mode, press Load unpacked and paste the address. This step is needed once.\nAfter an update, press the reload button on the Yakala card in chrome://extensions, or restart Chrome.\nDownload only what you have the right to keep.",
+          "tr": "Kurduktan sonra Oyna'ya bas: açılan pencere yardımcıyı (yt-dlp, ffmpeg ve deno, birkaç yüz MB) indirir, chrome://extensions sayfasını açar ve eklenti klasörünün adresini kopyalar. Sayfada Geliştirici modu'nu aç, Paketlenmemiş öğe yükle'ye bas ve adresi yapıştır. Bu adım bir kez gerekir.\nGüncellemeden sonra chrome://extensions sayfasında Yakala kartındaki yenile düğmesine bas ya da Chrome'u yeniden başlat.\nYalnızca saklamaya hakkın olan içerikleri indir."
+        },
+        "type": "extract",
+        "detect": "manifest.json",
+        "url": "mods/yakala/yakala-1.5.0.zip",
+        "sha256": "745af6d3f1d42817d875a826886f4bb86b7c1c30412c9ebbdddd62de617fc71f"
+      }
     }
   ]
 }
