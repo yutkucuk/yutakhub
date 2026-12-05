@@ -7,6 +7,7 @@
       "name": "20 Minutes Till Dawn",
       "steamAppId": 1966900,
       "exe": "MinutesTillDawn.exe",
+      "category": "mod",
       "mod": {
         "name": "Co-op",
         "version": "0.9.4",
@@ -57,6 +58,7 @@
       "name": "Noobs Are Coming",
       "steamAppId": 2225960,
       "exe": "Noobs Are Coming.exe",
+      "category": "mod",
       "mod": {
         "name": "Online Co-op",
         "version": "1.1.1",
@@ -94,6 +96,7 @@
       "name": "Halls of Torment",
       "steamAppId": 2218750,
       "exe": "HallsOfTorment.exe",
+      "category": "mod",
       "mod": {
         "name": "Co-op",
         "version": "0.4.3",
@@ -135,6 +138,7 @@
       "name": "Lampwarden",
       "steamAppId": 0,
       "exe": "Lampwarden.exe",
+      "category": "game",
       "standalone": true,
       "image": "https://raw.githubusercontent.com/yutkucuk/yutakhub/main/mods/lampwarden-x/header.jpg",
       "review": "mods/lampwarden-x/review/index.html",
@@ -172,6 +176,7 @@
       "name": "Nabız",
       "steamAppId": 0,
       "exe": "Nabiz.exe",
+      "category": "app",
       "standalone": true,
       "image": "https://raw.githubusercontent.com/yutkucuk/yutakhub/main/mods/nabiz/header.jpg",
       "mod": {
@@ -196,6 +201,7 @@
       "name": "PoE2 Yardımcı",
       "steamAppId": 0,
       "exe": "PoE2Yardimci.exe",
+      "category": "app",
       "standalone": true,
       "image": "https://raw.githubusercontent.com/yutkucuk/yutakhub/main/mods/poe2-yardimci/header.jpg",
       "mod": {
@@ -230,6 +236,7 @@
       "name": "Yakala",
       "steamAppId": 0,
       "exe": "Yakala.bat",
+      "category": "app",
       "standalone": true,
       "image": "https://raw.githubusercontent.com/yutkucuk/yutakhub/main/mods/yakala/header.jpg",
       "mod": {

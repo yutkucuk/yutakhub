@@ -93,6 +93,9 @@ type Game struct {
 	// Standalone marks a complete game that yutakhub installs into its own folder
 	// (no Steam game to find): the package is the game, and Exe is started directly.
 	Standalone bool `json:"standalone,omitempty"`
+	// Category is the heading the item is listed under: "game" (a game of our own), "mod" (a mod
+	// for someone else's game) or "app" (a tool). Left out, it follows from Standalone.
+	Category string `json:"category,omitempty"`
 	// Review names a page in the repo (an HTML file) where players look over and comment on
 	// the game's items, weapons and so on. The game's release script keeps it current.
 	Review string `json:"review,omitempty"`
@@ -463,7 +466,8 @@ type GameView struct {
 	Latest     string   `json:"latest"`
 	Installed  string   `json:"installed"`
 	Standalone bool     `json:"standalone"`
-	Status     string   `json:"status"` // nogame | notinstalled | installed | update | unsupported
+	Category   string   `json:"category"` // game | mod | app
+	Status     string   `json:"status"`   // nogame | notinstalled | installed | update | unsupported
 	Path       string   `json:"path"`
 	Supported  []string `json:"supported"`
 	Review     bool     `json:"review"`
@@ -522,10 +526,24 @@ func (a *App) patchSource(m *Mod, root string) (string, *Patch) {
 	return "", nil
 }
 
+// category gives the heading an item belongs under. Catalogs written before the field existed
+// had only mods and standalone packages, so those two cases are the fallback.
+func (g *Game) category() string {
+	switch g.Category {
+	case "game", "mod", "app":
+		return g.Category
+	}
+	if g.Standalone {
+		return "app"
+	}
+	return "mod"
+}
+
 func (a *App) view(g *Game) GameView {
 	m := &g.Mod
 	v := GameView{ID: g.ID, Name: g.Name, AppID: g.SteamAppID, Image: g.Image, ModName: m.Name,
-		Summary: m.Summary, Notes: m.Notes, Latest: m.Version, Status: "nogame", Review: g.Review != ""}
+		Summary: m.Summary, Notes: m.Notes, Latest: m.Version, Status: "nogame", Review: g.Review != "",
+		Category: g.category()}
 	if m.Lock != nil {
 		v.Locked = true
 		if m.Lock.Auth != nil && m.Lock.Auth.Type == "discord" {

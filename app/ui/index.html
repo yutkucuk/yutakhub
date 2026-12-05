@@ -129,6 +129,12 @@
   main::-webkit-scrollbar { width: 10px; }
   main::-webkit-scrollbar-thumb { background: var(--line); border-radius: 5px; }
 
+  .cat { display: flex; align-items: baseline; gap: 12px; margin-top: 26px; padding-bottom: 9px; border-bottom: 1px solid var(--line); }
+  .cat:first-child { margin-top: 12px; }
+  .cat h3 { margin: 0; font: 600 13px/1 var(--display); letter-spacing: .09em; text-transform: uppercase; color: var(--text); }
+  .cat span { font-size: 13px; color: var(--muted); }
+  .cat i { margin-left: auto; font-style: normal; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .cat + .game { padding-top: 20px; }
   .game {
     display: grid; grid-template-columns: 276px 1fr auto; gap: 24px; align-items: center;
     padding: 22px 0; border-bottom: 1px solid var(--line); position: relative;
@@ -219,9 +225,11 @@
 <script>
 const T = {
   tr: {
-    tagline: "Co-op modlarını tek tıkla kur ve güncel tut",
+    tagline: "Oyunlarımızı, co-op modlarını ve araçlarını tek tıkla kur ve güncel tut",
     refresh: "Yenile", refreshing: "Kontrol ediliyor…",
-    nav_mods: "Modlar", nav_settings: "Ayarlar", nav_about: "Hakkında",
+    nav_mods: "Kütüphane", nav_settings: "Ayarlar", nav_about: "Hakkında",
+    cat_game: "Oyunlar", cat_mod: "Co-op modları", cat_app: "Uygulamalar ve araçlar",
+    catD_game: "Kendi oyunlarımız", catD_mod: "Steam'deki oyunlara eklenir", catD_app: "Kendi başına çalışan programlar ve eklentiler",
     nav_publish: "Yayınla",
     p_conn: "GitHub bağlantısı", p_repo: "Depo (kullanıcı/depo)", p_token: "Erişim anahtarı (token)", p_tokenSaved: "kayıtlı, değiştirmek için yenisini yaz",
     p_save: "Kaydet", p_test: "Bağlantıyı sına", p_saved: "Kaydedildi.", p_testOk: "Bağlantı tamam: bu anahtar depoya yazabiliyor.",
@@ -239,11 +247,13 @@ const T = {
     e_pub_token_perm: (d) => `Erişim anahtarının ${d} deposuna yazma izni yok. GitHub'da anahtarı aç: Repository access altında bu depo seçili, Repository permissions altında Contents "Read and write" olmalı.`, e_pub_version: () => "Sürüm numarası 1.2.3 biçiminde olmalı. Yamalı modlarda oyun sürümü de gerekli.",
     e_pub_same_version: (d) => `Mod dosyaları değişmiş ama sürüm hâlâ ${d}. Kullanıcıların güncellemeyi görmesi için sürümü artır.`,
     e_pub_nomod: (d) => `${d}: oyun klasöründe yayınlanacak mod dosyası bulunamadı.`, e_pub_nooriginal: (d) => `${d}: orijinal dosyanın yedeği bulunamadı.`,
-    ov: (n, i, u) => `<b>${n}</b> oyundan <b>${i}</b> tanesinde mod kurulu` + (u ? `, <b>${u}</b> güncelleme var` : ""),
+    ov: (n, i, u) => `<b>${n}</b> öğeden <b>${i}</b> tanesi kurulu` + (u ? `, <b>${u}</b> güncelleme var` : ""),
     ovChecked: (tm) => `Son kontrol ${tm}`, updateAll: "Hepsini güncelle",
-    rmTitle: (n) => `${n} modu kaldırılsın mı?`, rmBody: "Oyunun kendisine ve kayıtlarına dokunulmaz. Modu istediğin zaman buradan yeniden kurabilirsin.", rmYes: "Modu kaldır", cancel: "Vazgeç",
+    rmTitle: (n, c) => c === "mod" ? `${n} modu kaldırılsın mı?` : `${n} kaldırılsın mı?`,
+    rmBody: (c) => c === "mod" ? "Oyunun kendisine ve kayıtlarına dokunulmaz. Modu istediğin zaman buradan yeniden kurabilirsin." : c === "game" ? "Oyunun dosyaları bu bilgisayardan silinir. İstediğin zaman buradan yeniden kurabilirsin." : "Uygulamanın dosyaları bu bilgisayardan silinir. İstediğin zaman buradan yeniden kurabilirsin.",
+    rmYes: (c) => c === "mod" ? "Modu kaldır" : c === "game" ? "Oyunu kaldır" : "Uygulamayı kaldır", cancel: "Vazgeç",
     s_general: "Genel", s_lang: "Dil", s_langD: "Uygulamanın arayüz dili.",
-    s_auto: "Mod güncellemelerini kendiliğinden kur", s_autoD: "yutakhub açıldığında, kurulu modların yeni sürümü varsa sormadan kurar.",
+    s_auto: "Güncellemeleri kendiliğinden kur", s_autoD: "yutakhub açıldığında, kurulu oyun, mod ve uygulamaların yeni sürümü varsa sormadan kurar.",
     s_close: "Oyna'ya basınca yutakhub'ı kapat", s_closeD: "Oyun Steam üzerinden başlatıldıktan sonra bu pencere kapanır.",
     s_short: "Masaüstü kısayolu", s_shortD: "yutakhub'ı masaüstünden açmak için bir kısayol oluşturur.", s_shortB: "Kısayol oluştur", shortDone: "Masaüstüne kısayol oluşturuldu.",
     s_updates: "Uygulama güncellemeleri", s_chk: "Açılışta yeni sürümü denetle", s_chkD: "Yeni bir yutakhub sürümü çıktığında üstte bir bildirim görürsün.",
@@ -251,12 +261,12 @@ const T = {
     s_folders: "Oyun klasörleri", s_foldersD: "Oyunlar Steam kütüphanenden kendiliğinden bulunur. Yanlış klasör bulunduysa buradan değiştir.",
     s_notfound: "Bulunamadı", s_change: "Değiştir", s_auto2: "Otomatik bul",
     s_trouble: "Sorun giderme", s_log: "Kayıt dosyaları", s_logD: "Bir şey ters giderse bu klasördeki yutakhub.log dosyası ne olduğunu gösterir.", s_logB: "Klasörü aç",
-    a_body: "yutakhub, tek kişilik oyunlara online co-op ekleyen modları kurmayı ve güncel tutmayı kolaylaştırır. Oyunlarını Steam kütüphanenden bulur, modu doğru yere kurar ve yeni sürüm çıktığında haber verir.",
+    a_body: "yutakhub, kendi oyunlarımızı, tek kişilik oyunlara online co-op ekleyen modlarımızı ve küçük araçlarımızı kurmayı ve güncel tutmayı kolaylaştırır. Modlar için oyunlarını Steam kütüphanenden bulur, modu doğru yere kurar; yeni sürüm çıktığında haber verir.",
     a_play: "Birlikte oynayacağın herkeste modun aynı sürümü kurulu olmalı. Bağlantı Steam üzerinden kurulur; ek program, port açma ya da IP gerekmez.",
     a_legal: "Bu modlar resmi değildir. Oyunların geliştiricileri ya da yayıncılarıyla bir bağı yoktur; oyunların ve adlarının tüm hakları sahiplerine aittir. Modlar oyun dosyalarını bilgisayarında değiştirir, istediğin zaman kaldırabilirsin.",
-    a_site: "GitHub sayfası", a_issue: "Sorun bildir", a_notes: "Sürüm notları", a_mods: "Bu sürümle gelen modlar", a_thanks: "20 Minutes Till Dawn modu BepInEx ile yüklenir.",
-    install: "Kur", update: "Güncelle", play: "Oyna", uninstall: "Modu kaldır", uninstallGame: "Oyunu kaldır", reinstall: "Yeniden kur",
-    openFolder: "Oyun klasörünü aç", pickFolder: "Klasörü seç", changeFolder: "Klasörü değiştir",
+    a_site: "GitHub sayfası", a_issue: "Sorun bildir", a_notes: "Sürüm notları", a_mods: "Bu sürümle gelenler", a_thanks: "20 Minutes Till Dawn modu BepInEx ile yüklenir.",
+    install: "Kur", update: "Güncelle", play: "Oyna", open: "Aç", uninstall: "Modu kaldır", uninstallGame: "Oyunu kaldır", uninstallApp: "Uygulamayı kaldır", reinstall: "Yeniden kur",
+    openFolder: "Oyun klasörünü aç", openFolderApp: "Klasörü aç", pickFolder: "Klasörü seç", changeFolder: "Klasörü değiştir",
     notes: "Bu sürümde neler var", hideNotes: "Notları gizle",
     review: "İnceleme", rvPub: "Oyunun eşyalarını, silahlarını ve diğer her şeyini inceleyip yorumla. Yorumlar bu bilgisayarda saklanır.", rvBack: "← Geri", rvHint: "Yorumların bu bilgisayarda saklanır.", rvLoading: "İnceleme sayfası yükleniyor...",
     rvFail: (d) => `İnceleme sayfası açılamadı. İnternet bağlantını kontrol edip yeniden dene.\n${d}`,
@@ -271,14 +281,14 @@ const T = {
     ph_unlock: "Kilit açılıyor", ph_login: "Tarayıcında Discord ile giriş yap…", ph_access: "Erişim kontrol ediliyor",
     lockRole: "Kilitli: sunucumuzdaki rol ile açılır (Discord ile giriş)", lockRoleOk: "Kilitli: Discord ile giriş yapıldı",
     ph_download: "İndiriliyor", ph_install: "Kuruluyor", ph_uninstall: "Kaldırılıyor", ph_start: "Hazırlanıyor", ph_restart: "yutakhub yeniden başlatılıyor",
-    done_install: (n) => `${n}: mod kuruldu.`, done_uninstall: (n) => `${n}: mod kaldırıldı.`,
+    done_install: (n) => `${n}: kuruldu.`, done_uninstall: (n) => `${n}: kaldırıldı.`,
     updBar: (v) => `yutakhub ${v} yayınlandı.`, updBtn: "Uygulamayı güncelle", updMust: "Bu katalog daha yeni bir yutakhub istiyor. Devam etmek için uygulamayı güncelle.",
-    offline: "Mod listesi alınamadı, en son kaydedilen liste gösteriliyor. İnternet bağlantını kontrol edip Yenile'ye bas.",
+    offline: "Liste alınamadı, en son kaydedilen liste gösteriliyor. İnternet bağlantını kontrol edip Yenile'ye bas.",
     devbuild: "Test derlemesi: mod listesini internetten değil, yanındaki catalog.json dosyasından okur ve kendini güncellemez.",
-    emptyTitle: "Mod listesi henüz yüklenemedi", emptyBody: "İnternet bağlantını kontrol edip Yenile'ye bas.",
+    emptyTitle: "Liste henüz yüklenemedi", emptyBody: "İnternet bağlantını kontrol edip Yenile'ye bas.",
     version: (v) => `yutakhub ${v}`,
     foot: "Modlar resmi değildir; oyunların geliştiricileriyle bir bağı yoktur.",
-    e_game_running: (d) => `${d} açık görünüyor. Oyunu kapatıp tekrar dene.`,
+    e_game_running: (d) => `${d} açık görünüyor. Kapatıp tekrar dene.`,
     e_download: (d) => `İndirilemedi. İnternet bağlantını kontrol edip tekrar dene. (${d})`,
     e_verify: (d) => `İndirilen dosya doğrulanamadı, hiçbir şey değiştirilmedi. Tekrar dene. (${d})`,
     e_write: (d) => `Dosya yazılamadı: ${d}`,
@@ -293,9 +303,11 @@ const T = {
     e_app_too_old: () => `Bu mod için yutakhub'ın yeni sürümü gerekiyor.`, e_error: (d) => d,
   },
   en: {
-    tagline: "Install co-op mods in one click and keep them up to date",
+    tagline: "Install our games, co-op mods and tools in one click and keep them up to date",
     refresh: "Refresh", refreshing: "Checking…",
-    nav_mods: "Mods", nav_settings: "Settings", nav_about: "About",
+    nav_mods: "Library", nav_settings: "Settings", nav_about: "About",
+    cat_game: "Games", cat_mod: "Co-op mods", cat_app: "Apps and tools",
+    catD_game: "Our own games", catD_mod: "Added to games you have on Steam", catD_app: "Programs and extensions that run on their own",
     nav_publish: "Publish",
     p_conn: "GitHub connection", p_repo: "Repository (owner/name)", p_token: "Access token", p_tokenSaved: "saved, type a new one to replace it",
     p_save: "Save", p_test: "Test connection", p_saved: "Saved.", p_testOk: "Connection works: this token can write to the repository.",
@@ -313,11 +325,13 @@ const T = {
     e_pub_token_perm: (d) => `The access token may not write to ${d}. Open the token on GitHub: this repository must be selected under Repository access, and Contents must be "Read and write" under Repository permissions.`, e_pub_version: () => "The version must look like 1.2.3. Patched mods also need the game version.",
     e_pub_same_version: (d) => `The mod files changed but the version is still ${d}. Raise the version so users see the update.`,
     e_pub_nomod: (d) => `${d}: no mod files to publish were found in the game folder.`, e_pub_nooriginal: (d) => `${d}: no backup of the original file was found.`,
-    ov: (n, i, u) => `Mods installed for <b>${i}</b> of <b>${n}</b> games` + (u ? `, <b>${u}</b> ${u > 1 ? "updates" : "update"} available` : ""),
+    ov: (n, i, u) => `<b>${i}</b> of <b>${n}</b> installed` + (u ? `, <b>${u}</b> ${u > 1 ? "updates" : "update"} available` : ""),
     ovChecked: (tm) => `Last checked ${tm}`, updateAll: "Update all",
-    rmTitle: (n) => `Remove the ${n} mod?`, rmBody: "The game itself and your saves are not touched. You can install the mod again here at any time.", rmYes: "Remove mod", cancel: "Cancel",
+    rmTitle: (n, c) => c === "mod" ? `Remove the ${n} mod?` : `Remove ${n}?`,
+    rmBody: (c) => c === "mod" ? "The game itself and your saves are not touched. You can install the mod again here at any time." : c === "game" ? "The game's files are deleted from this PC. You can install it again here at any time." : "The app's files are deleted from this PC. You can install it again here at any time.",
+    rmYes: (c) => c === "mod" ? "Remove mod" : c === "game" ? "Remove game" : "Remove app", cancel: "Cancel",
     s_general: "General", s_lang: "Language", s_langD: "The language of the app.",
-    s_auto: "Install mod updates automatically", s_autoD: "When yutakhub starts, new versions of installed mods are installed without asking.",
+    s_auto: "Install updates automatically", s_autoD: "When yutakhub starts, new versions of installed games, mods and apps are installed without asking.",
     s_close: "Close yutakhub when I press Play", s_closeD: "This window closes once the game has been started through Steam.",
     s_short: "Desktop shortcut", s_shortD: "Creates a shortcut for opening yutakhub from the desktop.", s_shortB: "Create shortcut", shortDone: "Shortcut created on the desktop.",
     s_updates: "App updates", s_chk: "Check for a new version at startup", s_chkD: "You see a notice at the top when a new yutakhub version is out.",
@@ -325,12 +339,12 @@ const T = {
     s_folders: "Game folders", s_foldersD: "Games are found in your Steam library automatically. Change a folder here if the wrong one was picked.",
     s_notfound: "Not found", s_change: "Change", s_auto2: "Detect automatically",
     s_trouble: "Troubleshooting", s_log: "Log files", s_logD: "If something goes wrong, yutakhub.log in this folder shows what happened.", s_logB: "Open folder",
-    a_body: "yutakhub makes it easy to install mods that add online co-op to single-player games, and to keep them up to date. It finds your games in your Steam library, puts the mod in the right place and tells you when a new version is out.",
+    a_body: "yutakhub makes it easy to install our own games, our mods that add online co-op to single-player games, and our small tools, and to keep them up to date. For mods it finds your games in your Steam library and puts the mod in the right place; it tells you when a new version is out.",
     a_play: "Everyone you play with needs the same version of the mod. The connection goes through Steam; no extra software, port forwarding or IP addresses.",
     a_legal: "These mods are unofficial. They are not affiliated with the games' developers or publishers; all rights to the games and their names belong to their owners. Mods change game files on your PC and can be removed at any time.",
-    a_site: "GitHub page", a_issue: "Report a problem", a_notes: "Release notes", a_mods: "Mods in this release", a_thanks: "The 20 Minutes Till Dawn mod is loaded with BepInEx.",
-    install: "Install", update: "Update", play: "Play", uninstall: "Remove mod", uninstallGame: "Remove game", reinstall: "Reinstall",
-    openFolder: "Open game folder", pickFolder: "Choose folder", changeFolder: "Change folder",
+    a_site: "GitHub page", a_issue: "Report a problem", a_notes: "Release notes", a_mods: "In this release", a_thanks: "The 20 Minutes Till Dawn mod is loaded with BepInEx.",
+    install: "Install", update: "Update", play: "Play", open: "Open", uninstall: "Remove mod", uninstallGame: "Remove game", uninstallApp: "Remove app", reinstall: "Reinstall",
+    openFolder: "Open game folder", openFolderApp: "Open folder", pickFolder: "Choose folder", changeFolder: "Change folder",
     notes: "What's in this version", hideNotes: "Hide notes",
     review: "Review", rvPub: "Look over and comment on the game's items, weapons and everything else. Notes are kept on this computer.", rvBack: "← Back", rvHint: "Your notes are kept on this computer.", rvLoading: "Loading the review page...",
     rvFail: (d) => `The review page could not be opened. Check your internet connection and try again.\n${d}`,
@@ -345,14 +359,14 @@ const T = {
     ph_unlock: "Unlocking", ph_login: "Sign in with Discord in your browser…", ph_access: "Checking access",
     lockRole: "Locked: opens with a role on our server (sign in with Discord)", lockRoleOk: "Locked: signed in with Discord",
     ph_download: "Downloading", ph_install: "Installing", ph_uninstall: "Removing", ph_start: "Preparing", ph_restart: "Restarting yutakhub",
-    done_install: (n) => `${n}: mod installed.`, done_uninstall: (n) => `${n}: mod removed.`,
+    done_install: (n) => `${n}: installed.`, done_uninstall: (n) => `${n}: removed.`,
     updBar: (v) => `yutakhub ${v} is out.`, updBtn: "Update the app", updMust: "This catalog needs a newer yutakhub. Update the app to continue.",
-    offline: "Could not load the mod list, showing the last saved one. Check your connection and press Refresh.",
+    offline: "Could not load the list, showing the last saved one. Check your connection and press Refresh.",
     devbuild: "Test build: reads the mod list from the catalog.json next to it instead of the internet, and does not update itself.",
-    emptyTitle: "The mod list has not loaded yet", emptyBody: "Check your connection and press Refresh.",
+    emptyTitle: "The list has not loaded yet", emptyBody: "Check your connection and press Refresh.",
     version: (v) => `yutakhub ${v}`,
     foot: "These mods are unofficial and not affiliated with the games' developers.",
-    e_game_running: (d) => `${d} seems to be running. Close the game and try again.`,
+    e_game_running: (d) => `${d} seems to be running. Close it and try again.`,
     e_download: (d) => `Download failed. Check your connection and try again. (${d})`,
     e_verify: (d) => `The downloaded file could not be verified, so nothing was changed. Try again. (${d})`,
     e_write: (d) => `Could not write a file: ${d}`,
@@ -412,14 +426,15 @@ function gameHTML(g) {
   let actions = "";
   if (g.status === "nogame") actions = `<button class="btn second" data-a="pickFolder"${dis}>${L.pickFolder}</button>`;
   if (g.status === "notinstalled") actions = `<button class="btn primary" data-a="install"${dis}>${L.install}</button>`;
-  if (g.status === "update") actions = `<button class="btn primary" data-a="install"${dis}>${L.update}</button><button class="btn second" data-a="play"${dis}>${L.play}</button>`;
-  if (g.status === "installed") actions = `<button class="btn play" data-a="play"${dis}>${L.play}</button>`;
+  const cat = g.category || (g.standalone ? "app" : "mod"), playL = cat === "app" ? L.open : L.play;
+  if (g.status === "update") actions = `<button class="btn primary" data-a="install"${dis}>${L.update}</button><button class="btn second" data-a="play"${dis}>${playL}</button>`;
+  if (g.status === "installed") actions = `<button class="btn play" data-a="play"${dis}>${playL}</button>`;
   const links = [];
   const notes = loc(g.notes);
   if (notes) links.push(`<button data-a="notes">${openNotes[g.id] ? L.hideNotes : L.notes}</button>`);
-  if (g.path) links.push(`<button data-a="openFolder">${L.openFolder}</button>`);
+  if (g.path) links.push(`<button data-a="openFolder">${cat === "app" ? L.openFolderApp : L.openFolder}</button>`);
   if (g.status === "installed") links.push(`<button data-a="install"${dis}>${L.reinstall}</button>`);
-  if (g.status === "installed" || g.status === "update") links.push(`<button data-a="uninstall"${dis}>${g.standalone ? L.uninstallGame : L.uninstall}</button>`);
+  if (g.status === "installed" || g.status === "update") links.push(`<button data-a="uninstall"${dis}>${cat === "app" ? L.uninstallApp : cat === "game" ? L.uninstallGame : L.uninstall}</button>`);
   if (g.status === "unsupported") links.push(`<button data-a="pickFolder"${dis}>${L.changeFolder}</button>`);
   return `<section class="game ${g.status}${g.status === "nogame" ? " off" : ""}" data-id="${esc(g.id)}">
     ${coverHTML(g)}
@@ -537,7 +552,11 @@ function render() {
   $("bars").innerHTML = bars;
   const du = $("doupd"); if (du) du.onclick = () => act("appUpdate");
 
-  $("list").innerHTML = S.games.length ? S.games.map(gameHTML).join("")
+  // one heading per category, in a fixed order; a category with nothing in it is left out
+  const catOf = (g) => g.category || (g.standalone ? "app" : "mod");
+  const groups = ["game", "mod", "app"].map((c) => [c, S.games.filter((g) => catOf(g) === c)]).filter(([, l]) => l.length);
+  $("list").innerHTML = S.games.length ? groups.map(([c, l]) =>
+      `<div class="cat"><h3>${L["cat_" + c]}</h3><span>${L["catD_" + c]}</span><i>${l.length}</i></div>` + l.map(gameHTML).join("")).join("")
     : `<div class="empty"><h2>${L.emptyTitle}</h2><p>${L.emptyBody}</p></div>`;
   wireCovers();
   paintProgress();
@@ -591,8 +610,9 @@ function askCode(g, wrong) {
 function confirmRemove(g) {
   const L = t();
   $("m-code").hidden = true; $("m-err").hidden = true; $("m-yes").className = "btn danger";
-  $("m-title").textContent = L.rmTitle(g.name); $("m-body").textContent = L.rmBody;
-  $("m-no").textContent = L.cancel; $("m-yes").textContent = L.rmYes;
+  const cat = g.category || (g.standalone ? "app" : "mod");
+  $("m-title").textContent = L.rmTitle(g.name, cat); $("m-body").textContent = L.rmBody(cat);
+  $("m-no").textContent = L.cancel; $("m-yes").textContent = L.rmYes(cat);
   $("modal").style.display = "grid"; $("m-no").focus();
   const close = () => ($("modal").style.display = "none");
   $("m-no").onclick = close;

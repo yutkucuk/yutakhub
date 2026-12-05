@@ -1,8 +1,8 @@
 # yutakhub
 
-Co-op modlarını tek tıkla kuran ve güncel tutan bir Windows uygulaması.
+Kendi oyunlarımızı, co-op modlarımızı ve araçlarımızı tek tıkla kuran ve güncel tutan bir Windows uygulaması.
 
-| Oyun | Mod |
+| Ad | Ne |
 |---|---|
 | 20 Minutes Till Dawn | Co-op |
 | Noobs Are Coming | Online Co-op |
@@ -51,6 +51,8 @@ Uygulama paketi oyun klasöründen kendisi toplar, GitHub'a yükler ve `catalog.
 ## catalog.json alanları
 
 Her oyun için: `id`, `name`, `steamAppId`, `exe` (oyun klasöründeki exe adı) ve bir `mod`.
+
+`category`, öğenin Kütüphane sayfasında hangi başlığın altında duracağını söyler: `game` (kendi oyunlarımız), `mod` (başkasının oyununa eklenen mod) ya da `app` (uygulama, araç, eklenti). Yazılmazsa `standalone` olanlar `app`, diğerleri `mod` sayılır. Başlıklar Oyunlar, Co-op modları, Uygulamalar ve araçlar sırasıyla gösterilir.
 
 `mod.type` iki türden biridir:
 
