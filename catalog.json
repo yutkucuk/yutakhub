@@ -144,31 +144,31 @@
       "review": "mods/lampwarden-x/review/index.html",
       "mod": {
         "name": "Oyun",
-        "version": "3.83.5",
+        "version": "3.83.6",
         "summary": {
           "en": "A night-time, pixelated 3D co-op action RPG for one to four players. Pick one of six heroes, cut through hordes, and shape your build from randomly rolled gear found in chests and the support gems you socket into your skills. Keep the Beacon standing for 15 nights as the enemies harden and four bosses come for it. Defences help, but the fighting is yours. Play online, or two at one computer in split screen; gamepad supported. English, with Turkish in the settings. Closed test: installing needs the Playtester role on the Discord server.",
           "tr": "Bir ile dört kişilik, gece geçen, pikselli 3D bir co-op aksiyon RPG. Altı kahramandan birini seç, düşman sürülerini biç, sandıklardan çıkan rastgele özellikli ekipmanla ve destek taşlarıyla kendi build'ini kur. Feneri 15 gece boyunca ayakta tut; geceler ilerledikçe düşmanlar sertleşir ve dört patron gelir. Savunmalar yardımcı olur ama işi sen bitirirsin. Çevrim içi ya da aynı bilgisayarda bölünmüş ekranda iki kişi oynanır, gamepad desteklenir. Oyun İngilizce; Türkçe ayarlardan seçilir. Kapalı test: kurmak için Discord sunucusundaki Testçi rolü gerekir."
         },
         "notes": {
-          "en": "3.83.5: A Text size setting for readable writing on small screens; the maps say how many players they are for; hero lines fixed on the Pass and at halfway.\n3.83.4: A new Beacon, a cage of light with turning rings; a new main menu, logo and HOW TO PLAY; menus without scrolling, map previews; the night colour theme; a real twister for Gale; Hemlock and Echo fixes.\n3.83.3: A weekly and all-time leaderboard, online; preparation twice as long (120 s); the vendor is the first tab and shows each piece's damage change; thinner damage numbers; the Fen beside the Caravan's Rest.\n3.83.2: The old Beacon is back; the 3.83.1 shrine-tower is gone. The shock wave and other fixes stay.\n3.83.1: A new Beacon, a holy shrine-tower; a shock wave instead of a white screen when a boss falls; friends picking cards stay visible.\n3.83.0: A new four-player map, The Sunken Fen: wading slows everyone; its own music and ambience.",
-          "tr": "3.83.5: Küçük ekranda okunur yazılar için Yazı boyutu ayarı; haritalarda kaç kişilik olduğu; Geçit'teki ve yarı yoldaki kahraman sözleri düzeltildi.\n3.83.4: Yeni Fener: dönen halkalı ışık kafesi; yeni ana menü, logo ve NASIL OYNANIR; kaydırmasız menüler, önizlemeli haritalar; gece renk teması; Gale'e gerçek bir hortum; Hemlock ve Yankı düzeltmeleri.\n3.83.3: Haftalık ve tüm zamanlar puan tablosu, çevrimiçi; hazırlık iki kat uzun (120 sn); satıcı ilk sekme ve her ekipmanın hasar etkisini gösteriyor; daha ince hasar sayıları; Bataklık, Kervan Konağı'nın yanında.\n3.83.2: Eski Fener geri döndü; 3.83.1'deki mabet kulesi kaldırıldı. Şok dalgası ve diğer düzeltmeler yerinde.\n3.83.1: Yeni Fener: kutsal bir mabet kulesi; patron ölümünde beyaz ekran yerine şok dalgası; kart seçen oyuncu görünür.\n3.83.0: Yeni dört kişilik harita Batık Bataklık: göletlerde su herkesi yavaşlatır; kendi müziği ve ortam sesi."
+          "en": "3.83.6: 14 odd icons fixed with better drawings from the same set (attack speed, Fletching, Regeneration, Same Screen and more).\n3.83.5: A Text size setting for readable writing on small screens; the maps say how many players they are for; hero lines fixed on the Pass and at halfway.\n3.83.4: A new Beacon, a cage of light with turning rings; a new main menu, logo and HOW TO PLAY; menus without scrolling, map previews; the night colour theme; a real twister for Gale; Hemlock and Echo fixes.\n3.83.3: A weekly and all-time leaderboard, online; preparation twice as long (120 s); the vendor is the first tab and shows each piece's damage change; thinner damage numbers; the Fen beside the Caravan's Rest.\n3.83.2: The old Beacon is back; the 3.83.1 shrine-tower is gone. The shock wave and other fixes stay.\n3.83.1: A new Beacon, a holy shrine-tower; a shock wave instead of a white screen when a boss falls; friends picking cards stay visible.",
+          "tr": "3.83.6: Uyumsuz 14 ikon aynı setten daha uygun çizimlerle düzeltildi (saldırı hızı, Tüy İşi, Yenilenme, Aynı ekran ve diğerleri).\n3.83.5: Küçük ekranda okunur yazılar için Yazı boyutu ayarı; haritalarda kaç kişilik olduğu; Geçit'teki ve yarı yoldaki kahraman sözleri düzeltildi.\n3.83.4: Yeni Fener: dönen halkalı ışık kafesi; yeni ana menü, logo ve NASIL OYNANIR; kaydırmasız menüler, önizlemeli haritalar; gece renk teması; Gale'e gerçek bir hortum; Hemlock ve Yankı düzeltmeleri.\n3.83.3: Haftalık ve tüm zamanlar puan tablosu, çevrimiçi; hazırlık iki kat uzun (120 sn); satıcı ilk sekme ve her ekipmanın hasar etkisini gösteriyor; daha ince hasar sayıları; Bataklık, Kervan Konağı'nın yanında.\n3.83.2: Eski Fener geri döndü; 3.83.1'deki mabet kulesi kaldırıldı. Şok dalgası ve diğer düzeltmeler yerinde.\n3.83.1: Yeni Fener: kutsal bir mabet kulesi; patron ölümünde beyaz ekran yerine şok dalgası; kart seçen oyuncu görünür."
         },
         "type": "extract",
         "detect": "Lampwarden.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.83.5/lampwarden-x-3.83.5.yhx",
-        "sha256": "95f079b5389c82e9d9b6b9ae610c9fbe39b44eeb4653a53d8abb34f7289c00a7",
-        "content": "fe2a88c3fb60257b9e577a364c2d7a19aeab0c1911e89581884eab66055735f8",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.83.6/lampwarden-x-3.83.6.yhx",
+        "sha256": "ececc17c88c283ddca58d96e7fc821abfdac8c103d83b19b6f2608890d07acd4",
+        "content": "a7db962dac690b50faf15b02901e682a7b0a66fed6dd15062fb1a4ea0fe66cc6",
         "lock": {
-          "salt": "ac4470c73e9fc1ae74d5f0f43568250a",
+          "salt": "2f43fed9ab92ffbdceb4d6ea4fcdc9c6",
           "iter": 200000,
-          "check": "1ff7b047b408162cd8bfb03b11550861",
+          "check": "68d200e6d232ed109939ed6e45a693f8",
           "auth": {
             "type": "discord",
             "client": "1573771637784973432",
             "endpoint": "https://erisim.yutkuc.uk/key"
           }
         },
-        "pck": "c8dc559417e04ed27d3c0adfeb565a712d58891f5a9a3137b0cbc1db0405283f"
+        "pck": "98b757ece16d56c81f1f9f00be8822f2f400296df561e44b030d733baa4b73bd"
       }
     },
     {
