@@ -264,7 +264,7 @@
       "standalone": true,
       "mod": {
         "name": "Uygulama",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "summary": {
           "en": ".",
           "tr": "."
@@ -275,12 +275,12 @@
         },
         "type": "extract",
         "detect": "TableControl.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/table-control-1.0.0/table-control-1.0.0.yhx",
-        "sha256": "5cb8e61bbe952cbd096d7dd0734a3c07f20f1720a1855ce5d0a9292e57f9d383",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/table-control-1.1.0/table-control-1.1.0.yhx",
+        "sha256": "4de9c61e72d51aa8a1a1ad4b7f21c27040fdcb34ee62fa3bdeb03ff3b6ca3c5f",
         "lock": {
-          "salt": "fca2da5836ec71d1324d5ff37efac6a7",
+          "salt": "e10db25d701b3fa2eca443f19c2f0845",
           "iter": 200000,
-          "check": "be4d8e6ef508a4e144785939c86378fc",
+          "check": "968259b6ddc0f33a8ffbdf424d7a1d9e",
           "auth": {
             "type": "discord",
             "client": "1573771637784973432",
