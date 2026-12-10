@@ -144,31 +144,31 @@
       "review": "mods/lampwarden-x/review/index.html",
       "mod": {
         "name": "Oyun",
-        "version": "3.83.4",
+        "version": "3.83.5",
         "summary": {
           "en": "A night-time, pixelated 3D co-op action RPG for one to four players. Pick one of six heroes, cut through hordes, and shape your build from randomly rolled gear found in chests and the support gems you socket into your skills. Keep the Beacon standing for 15 nights as the enemies harden and four bosses come for it. Defences help, but the fighting is yours. Play online, or two at one computer in split screen; gamepad supported. English, with Turkish in the settings. Closed test: installing needs the Playtester role on the Discord server.",
           "tr": "Bir ile dört kişilik, gece geçen, pikselli 3D bir co-op aksiyon RPG. Altı kahramandan birini seç, düşman sürülerini biç, sandıklardan çıkan rastgele özellikli ekipmanla ve destek taşlarıyla kendi build'ini kur. Feneri 15 gece boyunca ayakta tut; geceler ilerledikçe düşmanlar sertleşir ve dört patron gelir. Savunmalar yardımcı olur ama işi sen bitirirsin. Çevrim içi ya da aynı bilgisayarda bölünmüş ekranda iki kişi oynanır, gamepad desteklenir. Oyun İngilizce; Türkçe ayarlardan seçilir. Kapalı test: kurmak için Discord sunucusundaki Testçi rolü gerekir."
         },
         "notes": {
-          "en": "3.83.4: A new Beacon, a cage of light with turning rings; a new main menu, logo and HOW TO PLAY; menus without scrolling, map previews; the night colour theme; a real twister for Gale; Hemlock and Echo fixes.\n3.83.3: A weekly and all-time leaderboard, online; preparation twice as long (120 s); the vendor is the first tab and shows each piece's damage change; thinner damage numbers; the Fen beside the Caravan's Rest.\n3.83.2: The old Beacon is back; the 3.83.1 shrine-tower is gone. The shock wave and other fixes stay.\n3.83.1: A new Beacon, a holy shrine-tower; a shock wave instead of a white screen when a boss falls; friends picking cards stay visible.\n3.83.0: A new four-player map, The Sunken Fen: wading slows everyone; its own music and ambience.\n3.82.0: Fifteen nights and a preparation clock, eight defences, a simpler shop, a boss-kill moment, faint effects, a shorter tutorial, fixes.",
-          "tr": "3.83.4: Yeni Fener: dönen halkalı ışık kafesi; yeni ana menü, logo ve NASIL OYNANIR; kaydırmasız menüler, önizlemeli haritalar; gece renk teması; Gale'e gerçek bir hortum; Hemlock ve Yankı düzeltmeleri.\n3.83.3: Haftalık ve tüm zamanlar puan tablosu, çevrimiçi; hazırlık iki kat uzun (120 sn); satıcı ilk sekme ve her ekipmanın hasar etkisini gösteriyor; daha ince hasar sayıları; Bataklık, Kervan Konağı'nın yanında.\n3.83.2: Eski Fener geri döndü; 3.83.1'deki mabet kulesi kaldırıldı. Şok dalgası ve diğer düzeltmeler yerinde.\n3.83.1: Yeni Fener: kutsal bir mabet kulesi; patron ölümünde beyaz ekran yerine şok dalgası; kart seçen oyuncu görünür.\n3.83.0: Yeni dört kişilik harita Batık Bataklık: göletlerde su herkesi yavaşlatır; kendi müziği ve ortam sesi.\n3.82.0: 15 gece ve hazırlık sayacı, 8 savunma, sade mağaza, patron öldürme anı, soluk efektler, kısa eğitim, düzeltmeler."
+          "en": "3.83.5: A Text size setting for readable writing on small screens; the maps say how many players they are for; hero lines fixed on the Pass and at halfway.\n3.83.4: A new Beacon, a cage of light with turning rings; a new main menu, logo and HOW TO PLAY; menus without scrolling, map previews; the night colour theme; a real twister for Gale; Hemlock and Echo fixes.\n3.83.3: A weekly and all-time leaderboard, online; preparation twice as long (120 s); the vendor is the first tab and shows each piece's damage change; thinner damage numbers; the Fen beside the Caravan's Rest.\n3.83.2: The old Beacon is back; the 3.83.1 shrine-tower is gone. The shock wave and other fixes stay.\n3.83.1: A new Beacon, a holy shrine-tower; a shock wave instead of a white screen when a boss falls; friends picking cards stay visible.\n3.83.0: A new four-player map, The Sunken Fen: wading slows everyone; its own music and ambience.",
+          "tr": "3.83.5: Küçük ekranda okunur yazılar için Yazı boyutu ayarı; haritalarda kaç kişilik olduğu; Geçit'teki ve yarı yoldaki kahraman sözleri düzeltildi.\n3.83.4: Yeni Fener: dönen halkalı ışık kafesi; yeni ana menü, logo ve NASIL OYNANIR; kaydırmasız menüler, önizlemeli haritalar; gece renk teması; Gale'e gerçek bir hortum; Hemlock ve Yankı düzeltmeleri.\n3.83.3: Haftalık ve tüm zamanlar puan tablosu, çevrimiçi; hazırlık iki kat uzun (120 sn); satıcı ilk sekme ve her ekipmanın hasar etkisini gösteriyor; daha ince hasar sayıları; Bataklık, Kervan Konağı'nın yanında.\n3.83.2: Eski Fener geri döndü; 3.83.1'deki mabet kulesi kaldırıldı. Şok dalgası ve diğer düzeltmeler yerinde.\n3.83.1: Yeni Fener: kutsal bir mabet kulesi; patron ölümünde beyaz ekran yerine şok dalgası; kart seçen oyuncu görünür.\n3.83.0: Yeni dört kişilik harita Batık Bataklık: göletlerde su herkesi yavaşlatır; kendi müziği ve ortam sesi."
         },
         "type": "extract",
         "detect": "Lampwarden.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.83.4/lampwarden-x-3.83.4.yhx",
-        "sha256": "34218a2f07df2f2d8ae6ce111ac94eb7761ff44e0827a22e73d5ed8800ae96e5",
-        "content": "b2ae27fc2cbc806749c5d1a1596e9159e6cbe60ae79ab0b8f1091c09a6781228",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.83.5/lampwarden-x-3.83.5.yhx",
+        "sha256": "95f079b5389c82e9d9b6b9ae610c9fbe39b44eeb4653a53d8abb34f7289c00a7",
+        "content": "fe2a88c3fb60257b9e577a364c2d7a19aeab0c1911e89581884eab66055735f8",
         "lock": {
-          "salt": "ef4bf7135b8a8f0a228dd3b66252f633",
+          "salt": "ac4470c73e9fc1ae74d5f0f43568250a",
           "iter": 200000,
-          "check": "12d7c40a446ed4756ba67a967d4283cf",
+          "check": "1ff7b047b408162cd8bfb03b11550861",
           "auth": {
             "type": "discord",
             "client": "1573771637784973432",
             "endpoint": "https://erisim.yutkuc.uk/key"
           }
         },
-        "pck": "d93ed58ca4d1557365e65417bb506b2b8132b75522bf1c42c7ffddf02eabbdfc"
+        "pck": "c8dc559417e04ed27d3c0adfeb565a712d58891f5a9a3137b0cbc1db0405283f"
       }
     },
     {
