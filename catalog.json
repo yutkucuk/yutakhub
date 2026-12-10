@@ -254,6 +254,40 @@
         "url": "mods/yakala/yakala-1.5.0.zip",
         "sha256": "745af6d3f1d42817d875a826886f4bb86b7c1c30412c9ebbdddd62de617fc71f"
       }
+    },
+    {
+      "id": "table-control",
+      "name": "Table Control (Baldur's Gate 3)",
+      "steamAppId": 0,
+      "exe": "TableControl.exe",
+      "category": "app",
+      "standalone": true,
+      "mod": {
+        "name": "Uygulama",
+        "version": "1.0.0",
+        "summary": {
+          "en": "Stream helper for Baldur's Gate 3 (single player): a side-screen panel with a spoiler-free guide that ticks itself off from your save, dice control, chaos events and cheats, plus an in-game engine that shows nothing on stream. Needs the BG3 Script Extender. Private: only the owner can install it.",
+          "tr": "Baldur's Gate 3 için yayın yardımcısı (tek oyunculu): yan ekranda kayıttan kendini işaretleyen spoiler'sız rehber, zar kontrolü, kaos olayları ve hileler; oyunda yayına hiçbir şey yansıtmayan bir motor. BG3 Script Extender gerekir. Özel: yalnızca sahibi kurabilir."
+        },
+        "notes": {
+          "en": "Before the first start: install the Script Extender, start the game once to the main menu, and turn off Karmic Dice.\nOn first start the app installs its engine into the game by itself; check that all four lines on the ⚙ page are ✓.\nPlay in Borderless window mode for the overlay. Full guide: KURULUM.md next to the app.",
+          "tr": "İlk açılıştan önce: Script Extender'ı kur, oyunu bir kez ana menüye kadar aç ve Karmic Dice'ı kapat.\nUygulama ilk açılışta motoru oyuna kendisi kurar; ⚙ sayfasında dört satırın ✓ olduğunu kontrol et.\nOverlay için oyunu Kenarlıksız pencere modunda oyna. Ayrıntılı rehber: uygulamanın yanındaki KURULUM.md."
+        },
+        "type": "extract",
+        "detect": "TableControl.exe",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/table-control-1.0.0/table-control-1.0.0.yhx",
+        "sha256": "5cb8e61bbe952cbd096d7dd0734a3c07f20f1720a1855ce5d0a9292e57f9d383",
+        "lock": {
+          "salt": "fca2da5836ec71d1324d5ff37efac6a7",
+          "iter": 200000,
+          "check": "be4d8e6ef508a4e144785939c86378fc",
+          "auth": {
+            "type": "discord",
+            "client": "1573771637784973432",
+            "endpoint": "https://erisim.yutkuc.uk/key"
+          }
+        }
+      }
     }
   ]
 }
