@@ -254,30 +254,6 @@
         "url": "mods/yakala/yakala-1.5.0.zip",
         "sha256": "745af6d3f1d42817d875a826886f4bb86b7c1c30412c9ebbdddd62de617fc71f"
       }
-    },
-    {
-      "id": "table-control",
-      "name": "Table Control",
-      "steamAppId": 0,
-      "exe": "TableControl.exe",
-      "category": "app",
-      "standalone": true,
-      "mod": {
-        "name": "Uygulama",
-        "version": "1.0.0",
-        "summary": {
-          "en": "Stream helper for Baldur's Gate 3 (single player): a side-screen panel with a spoiler-free guide that ticks itself off from your save, dice control, chaos events and cheats, plus an in-game engine that shows nothing on stream. Needs the BG3 Script Extender.",
-          "tr": "Baldur's Gate 3 için yayın yardımcısı (tek oyunculu): yan ekranda kayıttan kendini işaretleyen spoiler'sız rehber, zar kontrolü, kaos olayları ve hileler; oyunda yayına hiçbir şey yansıtmayan bir motor. BG3 Script Extender gerekir."
-        },
-        "notes": {
-          "en": "Before the first start: install the Script Extender, start the game once to the main menu, and turn off Karmic Dice.\nOn first start the app installs its engine into the game by itself; check that all four lines on the ⚙ page are ✓.\nPlay in Borderless window mode for the overlay. Full guide: KURULUM.md next to the app.",
-          "tr": "İlk açılıştan önce: Script Extender'ı kur, oyunu bir kez ana menüye kadar aç ve Karmic Dice'ı kapat.\nUygulama ilk açılışta motoru oyuna kendisi kurar; ⚙ sayfasında dört satırın ✓ olduğunu kontrol et.\nOverlay için oyunu Kenarlıksız pencere modunda oyna. Ayrıntılı rehber: uygulamanın yanındaki KURULUM.md."
-        },
-        "type": "extract",
-        "detect": "TableControl.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/table-control-1.0.0/table-control-1.0.0.zip",
-        "sha256": "8f31af8bae53d378eadbf88fb2c960d1ffe88480227c03947987c30a4357239e"
-      }
     }
   ]
 }
