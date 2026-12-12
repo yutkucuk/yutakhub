@@ -1,0 +1,3915 @@
+{
+ "rev": 12,
+ "min_app": "0.9.3",
+ "_aciklama": "1.0 için ön hazırlık (resmî 1.0.0 yama notlarına göre, 9 Aralık 2026): ara bölümler kaldırıldı, Perde 1-4 rotası 0.5.5'ten; Perde 5-6 12 Aralık'ta eklendi (metabot, pathofexile.gg, poe2db). must = zorunlu, worth = zorunlu değil ama alınır, skip = atlanır, tips = hız ipuçları, min_level = o bölgedeki boss için önerilen en düşük seviye, safe / safe_gate = garantici mod.",
+ "zones": {
+  "The Riverbank": {
+   "act": 1,
+   "next": "Clearfell Encampment",
+   "build": [
+    "Başlangıç sandığından Spark al: ana beceri (gem'e sağ tıkla, beceriyi seç)"
+   ],
+   "must": [
+    "The Bloated Miller'ı öldür, düşen Uncut Skill Gem'i al"
+   ],
+   "tips": [
+    "Diğer her şeyin yanından koş",
+    "Dodge roll tuşunu basılı tut: koşarsın (sprint). Düşman vurmadan bırak; koşarken vurulursan yere düşersin",
+    "Pasif verirken Ctrl'ye basılı tut: onay sormaz"
+   ],
+   "proof": [
+    "Clearfell Encampment"
+   ]
+  },
+  "Clearfell Encampment": {
+   "act": 1,
+   "worth": [
+    "İsteğe bağlı hız: Renly'de ucuz bir Changeling Talisman varsa al, 2. silah setine koy (Ctrl+Shift+sağ tık)"
+   ],
+   "next": "Clearfell",
+   "build": [
+    "Miller'ın gem'iyle Frost Bomb yap: gem'e sağ tıkla, listeden seç (boss'lara at)"
+   ],
+   "must": [
+    "Renly ile konuş: Uncut Skill Gem verir"
+   ],
+   "phases": [
+    {
+     "after": "The Red Vale",
+     "must": [
+      "Renly ile konuş: paslı parçalardan Runed Spikes yapar",
+      "Fazlalıkları sat; Renly'de bota ve silaha bak"
+     ],
+     "next": "Waypoint ile The Grelwood: 3 Runic Seal'i çak",
+     "safe": [
+      "Orb biriktirme: Transmutation'ı silahına ve boş yuvadaki beyaz parçaya şimdi bas"
+     ]
+    },
+    {
+     "after": "The Grim Tangle",
+     "must": [
+      "Una ile konuş (çağrılmadıysa)"
+     ],
+     "next": "The Grim Tangle",
+     "safe": [
+      "Tanımlanmamış item'ları Hooded One'a tanıt (bedava)"
+     ]
+    },
+    {
+     "after": "Ogham Village",
+     "must": [
+      "Leitis ile konuş: seviye 5 Uncut Skill Gem verir",
+      "Silahı yenile, rune tak, Greater Life Flask al"
+     ],
+     "worth": [
+      "Una's Lute Box'ı Una'ya ver: +2 pasif ve +2 weapon-set puanı (kalıcı)",
+      "Finn'den Sapphire Charm (Geonor için)"
+     ],
+     "next": "Ogham Village, sonra The Manor Ramparts",
+     "safe": [
+      "12+ seviyedeysen Una'dan Sapphire Ring al: Geonor için soğuk direnci hedefi %30-40",
+      "Artificer's Orb'u zırha bas; Blank Rune'u Renly'de Lesser Rune'a çevirip tak (Body Rune: +30 can)",
+      "Leitis'in sv 5 gem'iyle ana becerini yeniden kes (14. seviye ister): bedava hasar",
+      "Elindeki Transmutation ve Augmentation'ları şimdi kullan; boş yuva bırakma"
+     ]
+    },
+    {
+     "after": "Ogham Manor",
+     "must": [
+      "Hooded One ile konuş: Perde 2'ye geç"
+     ],
+     "next": "Vastiri Outskirts",
+     "build": [],
+     "safe": []
+    }
+   ],
+   "tips": [
+    "1.0 ligi: bölgelerdeki korunan erzak sandıkları asker içindir; yol üstündeyse al. Altında önceliğin flask ve ekipman"
+   ]
+  },
+  "Clearfell": {
+   "act": 1,
+   "next": "The Grelwood",
+   "build": [
+    "Mysterious Campsite'taki Uncut gem ile Contagion yap",
+    "Contagion'ı tek hedefe at, Spark ile öldür: yayılır"
+   ],
+   "must": [
+    "The Grelwood çıkışını bul"
+   ],
+   "worth": [
+    "Beira of the Rotten Pack: +%10 soğuk direnci (kalıcı). Ölüyorsan bırak, 5-6. seviyede dön",
+    "Mysterious Campsite sandığı: Uncut Skill Gem (Contagion için)"
+   ],
+   "skip": [
+    "Mud Burrow (yan mağara girişi; içinde dev solucan The Devourer var): sadece seviye 2 gem, bir destek gem'i ve 100 altın verir, 2 dakika yer"
+   ],
+   "tips": [
+    "Waypoint (ışınlanma taşı, üstüne basınca açılır) Mud Burrow girişinin yanında",
+    "Talisman'la kurt formunda dodge roll'a art arda bas: sprint hızında gidersin ama vurulunca yere düşmezsin. Büyü atınca insana dönersin",
+    "Checkpoint'e tıklayınca bu bölgede açtığın başka bir checkpoint'e ışınlanabilirsin",
+    "1.0 ligi: Varric'i (Varek) kurtarma işi bu bölgede. Zorunlu olup olmadığı henüz belli değil; oyundaki görev listesine bak"
+   ],
+   "proof": [
+    "The Grelwood"
+   ]
+  },
+  "Mud Burrow": {
+   "act": 1,
+   "next": "Clearfell'e dön, The Grelwood'a git",
+   "must": [],
+   "skip_zone": "Hız rotasında atlanır. Ödülü: seviye 2 Uncut Skill Gem, bir Uncut Support Gem ve 100 altın."
+  },
+  "The Grelwood": {
+   "act": 1,
+   "next": "The Red Vale",
+   "must": [
+    "Tree of Souls waypoint'ini al",
+    "The Red Vale girişini bul"
+   ],
+   "worth": [
+    "Areagne's Hut yol üstündeyse: kazana tıkla, Areagne'yi öldür (destek gem'i)"
+   ],
+   "skip": [
+    "The Brambleghast (yürüyen dikenli çalı yığını, mini boss): dayanıklı, ödülü sadece seviye 2 gem"
+   ],
+   "tips": [
+    "Grim Tangle girişini görürsen içeri gir, waypoint'i al, geri çık"
+   ],
+   "build": [
+    "İlk Uncut Support Gem: sağ tıkla, Controlled Destruction seç, Spark'ın yuvasına tak"
+   ],
+   "proof": [
+    "The Grim Tangle"
+   ],
+   "phases": [
+    {
+     "after": "The Red Vale",
+     "must": [
+      "Rust King'i kestiysen: Tree of Souls'ta 3 Runic Seal'i çak (waypoint'in yanı)"
+     ],
+     "tips": [
+      "Rust King ölmediyse önce The Red Vale'e dön",
+      "1.0: Una'yı çağırmak için kasabaya dönmen gerekmiyor; mühürleri çakınca doğrudan Grim Tangle'a gir"
+     ],
+     "next": "The Grim Tangle (girişi bu bölgede)"
+    },
+    {
+     "after": "The Grim Tangle",
+     "must": [],
+     "next": "The Grim Tangle"
+    }
+   ]
+  },
+  "The Red Vale": {
+   "act": 1,
+   "next": "Kasaba: Renly Runed Spikes yapar, sonra waypoint ile The Grelwood",
+   "build": [
+    "İlk sv 3 gem: Essence Drain yap (Contagion + Essence Drain en güçlü 1. perde temizliği)"
+   ],
+   "must": [
+    "3 Obelisk of Rust'a tıkla, dalgayı öldür, düşen rune eşyasını al (3 tane)",
+    "3. dikilitaşta The Rust King çıkar: öldür, eşyasını al",
+    "Portalla kasabaya dön (sağ alttaki Town Portal düğmesi)"
+   ],
+   "tips": [
+    "Refined Arms sandıklarını aç: garantili silah",
+    "En az 4. seviyede gel; yolda mavi isimli yaratık gruplarını öldür (çok XP verir)"
+   ],
+   "min_level": 4,
+   "proof": [
+    "The Grim Tangle"
+   ]
+  },
+  "The Grim Tangle": {
+   "act": 1,
+   "next": "Cemetery of the Eternals",
+   "must": [
+    "Çıkışı kapatan köklere git, Una'yı çağır",
+    "Kökler açılınca Cemetery of the Eternals girişini bul"
+   ],
+   "skip": [
+    "Ervig, Rotted Druid (mantar kaplı druid, mini boss): sadece destek gem'i; güce ihtiyacın yoksa geç"
+   ],
+   "tips": [
+    "Una şarkı söylerken bekleme: Esc > Respawn at Checkpoint (son kayıt noktasına ışınlar)"
+   ],
+   "proof": [
+    "Cemetery of the Eternals"
+   ]
+  },
+  "Cemetery of the Eternals": {
+   "act": 1,
+   "next": "İki mezar (sıra serbest)",
+   "build": [
+    "Sonraki sv 3-4 gem: Volcano yap, Spark'ın yerine koy"
+   ],
+   "must": [
+    "Waypoint'i al",
+    "Mausoleum of the Praetor ve Tomb of the Consort girişlerini bul"
+   ],
+   "skip": [
+    "Lahit yüzüğü ve hazine odaları: yalnızca üstüne denk gelirsen"
+   ],
+   "tips": [
+    "Kapıyı açınca Esc > Respawn at Checkpoint: Lachlann'ın konuşması atlanır",
+    "Count Lachlann's Ring'i yerde bırak: Una ara sahnesi atlanır"
+   ],
+   "min_level": 7,
+   "proof": [
+    "Hunting Grounds"
+   ],
+   "phases": [
+    {
+     "after": "Mausoleum of the Praetor",
+     "must": [
+      "Tomb of the Consort'a gir: Asinia'yı öldür, anahtar parçasını al"
+     ],
+     "next": "Tomb of the Consort"
+    },
+    {
+     "after": "Tomb of the Consort",
+     "must": [
+      "İki anahtar parçası da tamamsa: Memorial Gate'i aç, Lachlann of Endless Lament'i öldür",
+      "Eksikse diğer mezara gir (Mausoleum: Draven, Tomb: Asinia)",
+      "Lachlann arenasının ilerisinden Hunting Grounds girişini bul"
+     ],
+     "next": "Hunting Grounds (Lachlann arenasının ilerisinde)"
+    }
+   ],
+   "safe": [
+    "Yüzük yuvan boşsa Ancient Ruins'teki lahit yüzüğünü al (garantili)"
+   ]
+  },
+  "Mausoleum of the Praetor": {
+   "act": 1,
+   "next": "Cemetery of the Eternals",
+   "must": [
+    "Draven'i öldür, Draven's Memorial Key Piece'i al"
+   ],
+   "proof": [
+    "Hunting Grounds"
+   ]
+  },
+  "Tomb of the Consort": {
+   "act": 1,
+   "next": "Cemetery of the Eternals",
+   "must": [
+    "Asinia'yı öldür, Asinia's Memorial Key Piece'i al"
+   ],
+   "skip": [
+    "Haunted Treasure (hayaletlerin koruduğu sandık): yalnızca yol üstündeyse (destek gem'i)"
+   ],
+   "proof": [
+    "Hunting Grounds"
+   ]
+  },
+  "Hunting Grounds": {
+   "act": 1,
+   "next": "Freythorn, sonra Ogham Farmlands",
+   "must": [
+    "Ogham Farmlands çıkışını bul"
+   ],
+   "worth": [
+    "The Crowbell'i öldür: +2 pasif ve +2 weapon-set puanı (kalıcı)",
+    "Freythorn girişi bu bölgede (+30 Spirit)"
+   ],
+   "skip": [
+    "Ortadaki Ritual Altar (tıklayınca yaratık dalgası çağıran sunak): yoldan sapmaya değmez"
+   ],
+   "tips": [
+    "Kitap çantana düşer: sağ tıkla, kullan",
+    "Weapon-set puanı pasif ağacında Set I ve Set II için ayrı harcanır",
+    "Freythorn ya da Ogham Farmlands girişini bulunca içeri gir, waypoint'i al, geri dön",
+    "İlgi noktaları (The Crowbell, Freythorn girişi, çıkış) genelde bölgenin köşelerinde"
+   ],
+   "proof": [
+    "Ogham Farmlands"
+   ],
+   "phases": [
+    {
+     "after": "Freythorn",
+     "must": [
+      "Ogham Farmlands çıkışını bul"
+     ],
+     "next": "Ogham Farmlands",
+     "worth": [
+      "The Crowbell'i öldür: +2 pasif ve +2 weapon-set puanı (kalıcı)"
+     ]
+    }
+   ],
+   "safe": [
+    "10. seviye olunca kasabaya uğra: Una'dan Greater Life Flask al (150 can doldurur)"
+   ]
+  },
+  "Freythorn": {
+   "act": 1,
+   "next": "Hunting Grounds, sonra Ogham Farmlands",
+   "build": [
+    "Uncut Spirit Gem'e sağ tıkla, Arctic Armour seç, beceri çubuğunda aç"
+   ],
+   "must": [],
+   "worth": [
+    "3 ritüeli tamamla, The King in the Mists'i öldür: +30 Spirit (düşen kafatasına sağ tıkla)"
+   ],
+   "tips": [
+    "Duman izlerini takip et, bölgeyi tarama",
+    "Bitince portalla kasabaya, waypoint ile Hunting Grounds'a",
+    "Burada çok ölünüyor: 10. seviyeden önce girme"
+   ],
+   "min_level": 10,
+   "safe": [
+    "Buradan gelen sv 4 Uncut Skill Gem ile ana becerini yeniden kes (gem'e sağ tık): bedava hasar"
+   ]
+  },
+  "Ogham Farmlands": {
+   "act": 1,
+   "tips": [
+    "Ogham Village girişi genelde girdiğin yerin karşı tarafında"
+   ],
+   "next": "Ogham Village",
+   "must": [
+    "Ogham Village çıkışını bul"
+   ],
+   "worth": [
+    "Una's Lute Box: kasabada Una'ya ver, +2 pasif ve +2 weapon-set puanı (kalıcı)"
+   ],
+   "skip": [
+    "Crop Circle (tarladaki ekin çemberi; seviye 4 gem): yalnızca yol üstündeyse"
+   ],
+   "proof": [
+    "Ogham Village"
+   ],
+   "safe_gate": {
+    "level": 14,
+    "text": "Garantici: Ogham Manor'a 14 olmadan girme (sen {lvl}). 14'te gem seviyesi 5 açılır. Burada ve Ogham Village'de mavi paketleri kes"
+   }
+  },
+  "Ogham Village": {
+   "act": 1,
+   "next": "The Manor Ramparts",
+   "build": [
+    "Kasabada Leitis: sv 5 Uncut gem. 14. seviyedeysen Ember Fusillade yap"
+   ],
+   "must": [
+    "Waypoint'i al",
+    "The Executioner'ı öldür",
+    "Platformdaki kolu çek, Leitis'i serbest bırak",
+    "The Manor Ramparts girişini bul"
+   ],
+   "worth": [
+    "Smithing Tools ve sandığı: Salvage Bench açılır (ilk karakterde)"
+   ],
+   "tips": [
+    "Executioner'dan önce portalla kasabaya: silah, rune, flask, Lute Box'u Una'ya ver"
+   ],
+   "min_level": 12,
+   "proof": [
+    "The Manor Ramparts"
+   ],
+   "phases": [
+    {
+     "after": "The Manor Ramparts",
+     "must": [],
+     "next": "The Manor Ramparts"
+    }
+   ],
+   "safe_gate": {
+    "level": 14,
+    "text": "Garantici: Ogham Manor'a 14 olmadan girme (sen {lvl}). 14'te gem seviyesi 5 açılır. Burada mavi paketleri kes; yetmezse girişe Ctrl+tık > New ile bölgeyi sıfırla"
+   },
+   "safe": [
+    "Blacksmith's Chest'i aç: Artificer's Orb ve Blank Rune verir"
+   ]
+  },
+  "The Manor Ramparts": {
+   "act": 1,
+   "next": "Ogham Manor",
+   "must": [
+    "Düz geç"
+   ],
+   "skip": [
+    "The Gallows (darağacında ipe asılı adam; tıklayınca destek gem'i düşer): yalnızca yol üstündeyse"
+   ],
+   "proof": [
+    "Ogham Manor"
+   ],
+   "safe_gate": {
+    "level": 14,
+    "text": "Garantici: Ogham Manor'a 14 olmadan girme (sen {lvl}). 14'te gem seviyesi 5 açılır. Buradaki paketleri keserek ilerle, yetmezse Ogham Village'e dön"
+   }
+  },
+  "Ogham Manor": {
+   "act": 1,
+   "next": "Perde 2",
+   "build": [],
+   "must": [
+    "Üç katı geç, Count Geonor'u öldür",
+    "Kasabada Hooded One ile konuş: Perde 2"
+   ],
+   "worth": [
+    "1. katta Psalm of Madness'a tıkla, çıkan Candlemass'ı öldür: +20 can (kalıcı)"
+   ],
+   "tips": [
+    "Geonor'dan önce 14. seviye ol",
+    "Ember Fusillade varsa Geonor'da Volcano yerine onu kullan"
+   ],
+   "min_level": 14,
+   "worth_first": true,
+   "safe": [
+    "Geonor soğuğa dirençli: Frost Bomb at, asıl hasarı Volcano ya da Ember Fusillade ile ver"
+   ]
+  },
+  "Vastiri Outskirts": {
+   "act": 2,
+   "next": "The Ardura Caravan",
+   "build": [
+    "Sv 5 gem sırası: 1. Ember Fusillade (yoksa), 2. Snap, 3. Ice Nova"
+   ],
+   "must": [
+    "Rathbreaker'ı öldür, sonra Zarka ile konuş (sv 5 Uncut gem verir)"
+   ],
+   "proof": [
+    "The Ardura Caravan"
+   ]
+  },
+  "The Ardura Caravan": {
+   "act": 2,
+   "next": "Mawdun Quarry",
+   "build": [
+    "Ember Fusillade'i Volcano'nun yerine koy (tek hedef hasarı)"
+   ],
+   "must": [
+    "Hooded One ve Sekhema Asala ile konuş: Desert Map açılır",
+    "Öndeki arabada Desert Map'ten Mawdun Quarry'yi seç"
+   ],
+   "tips": [
+    "Önce hedefi seç, kervan yol alırken sandık ve satıcı işini yap"
+   ],
+   "phases": [
+    {
+     "after": "Mawdun Mine",
+     "must": [
+      "Risu ve Asala ile konuş, Desert Map'ten Traitor's Passage'ı seç"
+     ],
+     "next": "Traitor's Passage"
+    },
+    {
+     "after": "The Halani Gates",
+     "must": [
+      "Zarka ve Asala ile konuş (Zarka sv 7 Uncut gem verir)",
+      "Desert Map'te üç hedef açılır: önce Keth'i seç"
+     ],
+     "next": "Keth, sonra Mastodon Badlands, sonra Valley of the Titans"
+    },
+    {
+     "after": "Buried Shrines",
+     "must": [
+      "Essence of Water'ı Zarka'ya ver"
+     ],
+     "next": "Mastodon Badlands"
+    },
+    {
+     "after": "The Bone Pits",
+     "must": [
+      "Mastodon Tusks'ı Zarka'ya ver"
+     ],
+     "next": "Valley of the Titans"
+    },
+    {
+     "after": "The Titan Grotto",
+     "must": [
+      "Flame Ruby'yi Zarka'ya ver: Horn of the Vastiri'yi verir",
+      "Kervanın tepesinde boruyu çal, haritadan Deshar'ı seç"
+     ],
+     "next": "Deshar"
+    },
+    {
+     "after": "Deshar",
+     "must": [],
+     "worth": [
+      "Final Letter'ı Shambrin'e ver: +2 pasif ve +2 weapon-set puanı (kalıcı)"
+     ],
+     "next": "Path of Mourning"
+    },
+    {
+     "after": "The Spires of Deshar",
+     "must": [
+      "Asala ile konuş, Desert Map'ten The Dreadnought'ı seç"
+     ],
+     "worth": [
+      "Önce Trial of the Sekhemas: haritadan seç, Djinn Barya gerekir (ilk ascendancy)"
+     ],
+     "next": "The Dreadnought"
+    }
+   ]
+  },
+  "Mawdun Quarry": {
+   "act": 2,
+   "next": "Mawdun Mine",
+   "must": [
+    "Mawdun Mine girişini bul"
+   ],
+   "proof": [
+    "Mawdun Mine"
+   ]
+  },
+  "Mawdun Mine": {
+   "act": 2,
+   "next": "Traitor's Passage",
+   "must": [
+    "Rudja'yı öldür, Risu'yu kurtar, portalla dön"
+   ],
+   "tips": [
+    "Girişte Respawn at Checkpoint asansörü atlatır"
+   ],
+   "proof": [
+    "Traitor's Passage"
+   ],
+   "build": [
+    "Orb of Storms yap: Overabundance + Unleash",
+    "Sv 5 gem: Snap yap (Magnified Area + Rising Tempest)",
+    "Sv 5 gem: Ice Nova yap (Ice Bite + Rising Tempest + Freeze)"
+   ]
+  },
+  "Traitor's Passage": {
+   "act": 2,
+   "next": "The Halani Gates",
+   "must": [
+    "Çıkışı bul"
+   ],
+   "skip": [
+    "Balbala (mühürlü odadaki boss; mühre tıklayınca çıkar): ilerlemek için gerekmez; Barya Deshar'da da düşer"
+   ],
+   "tips": [
+    "Kavşakta sarı kağıt mühürlü duvarlar Balbala'ya, mühürsüzler çıkışa gider",
+    "Sınav kapısı sonradan açılmazsa geri dönüp Balbala'yı kes"
+   ],
+   "proof": [
+    "The Halani Gates"
+   ]
+  },
+  "The Halani Gates": {
+   "act": 2,
+   "next": "Keth",
+   "build": [
+    "Sv 7 gem: Mana Tempest (boss için, Efficiency I ile)"
+   ],
+   "must": [
+    "Asala'yı çağır, kolları çek",
+    "Jamanra, the Risen King ile dövüş, portalla dön"
+   ],
+   "proof": [
+    "Keth",
+    "Mastodon Badlands",
+    "Valley of the Titans"
+   ]
+  },
+  "Keth": {
+   "act": 2,
+   "next": "The Lost City",
+   "must": [
+    "The Lost City girişini bul"
+   ],
+   "worth": [
+    "Kabala'yı öldür: +2 pasif ve +2 weapon-set puanı (kalıcı)",
+    "Düşen Kabala Clan Relic'i al (sonraki sunak için)"
+   ],
+   "tips": [
+    "Önce çıkışın checkpoint'ini al, sonra boss'a dön"
+   ],
+   "proof": [
+    "The Lost City"
+   ],
+   "worth_first": true
+  },
+  "The Lost City": {
+   "act": 2,
+   "tips": [
+    "Çıkış genelde girişin karşısında, büyük bir köprüden sonra"
+   ],
+   "next": "Buried Shrines",
+   "must": [
+    "Buried Shrines girişini bul"
+   ],
+   "skip": [
+    "Golden Tomb (yan oda, Spirit Gem) ve Ninth Treasure (sandık)"
+   ],
+   "proof": [
+    "Buried Shrines"
+   ]
+  },
+  "Buried Shrines": {
+   "act": 2,
+   "next": "Kervan: Essence of Water'ı Zarka'ya ver, sonra Mastodon Badlands",
+   "must": [
+    "Azarian'ı öldür, Essence of Water'ı al, portalla dön"
+   ],
+   "skip": [
+    "Elemental Offering (sunak): yalnızca direnç lazımsa"
+   ],
+   "proof": [
+    "Deshar"
+   ]
+  },
+  "Mastodon Badlands": {
+   "act": 2,
+   "next": "The Bone Pits",
+   "must": [
+    "The Bone Pits girişini bul"
+   ],
+   "worth": [
+    "Effigy yol üstündeyse: destek gem'i ve Lesser Jeweller's Orb (gem'e destek yuvası ekler)"
+   ],
+   "proof": [
+    "The Bone Pits"
+   ]
+  },
+  "The Bone Pits": {
+   "act": 2,
+   "next": "Kervan: Mastodon Tusks'ı Zarka'ya ver, sonra Valley of the Titans",
+   "must": [
+    "Iktab ve Ekbab'ı öldür, Mastodon Tusks'ı al, portalla dön"
+   ],
+   "tips": [
+    "Sun Clan Relic'i ararken checkpoint'e dönme: paketler yeniden doğar"
+   ],
+   "proof": [
+    "Deshar"
+   ],
+   "worth": [
+    "Sun Clan Relic düşene kadar yaratık öldür (Valley of the Titans sunağı için)"
+   ],
+   "worth_first": true
+  },
+  "Valley of the Titans": {
+   "act": 2,
+   "next": "The Titan Grotto",
+   "build": [
+    "Sunak seçimi: %30 Charm Charges"
+   ],
+   "must": [
+    "3 Ancient Seal'i etkinleştir",
+    "The Titan Grotto girişini bul"
+   ],
+   "worth": [
+    "Waypoint'teki Relic Altar'a iki relic'i koy: +1 Charm yuvası (kalıcı)"
+   ],
+   "tips": [
+    "Önce Grotto girişinin checkpoint'ini al"
+   ],
+   "proof": [
+    "The Titan Grotto"
+   ],
+   "worth_first": true
+  },
+  "The Titan Grotto": {
+   "act": 2,
+   "next": "Kervan: Zarka (boru), tepede boruyu çal, sonra Deshar",
+   "must": [
+    "Zalmarath, the Colossus'u öldür, Flame Ruby'yi al, portalla dön"
+   ],
+   "proof": [
+    "Deshar"
+   ]
+  },
+  "Deshar": {
+   "act": 2,
+   "next": "Path of Mourning",
+   "must": [
+    "Watchful Twins'i öldür, Djinn Barya'yı al (ilk ascendancy'nin giriş anahtarı)",
+    "Path of Mourning girişini bul"
+   ],
+   "worth": [
+    "Final Letter'ı bul; kervanda Shambrin'e ver: +2 pasif ve +2 weapon-set puanı (kalıcı)"
+   ],
+   "tips": [
+    "Buraya 24. seviye ve üstünde gir"
+   ],
+   "min_level": 24,
+   "proof": [
+    "Path of Mourning"
+   ]
+  },
+  "Path of Mourning": {
+   "act": 2,
+   "next": "The Spires of Deshar",
+   "must": [
+    "Düz geç"
+   ],
+   "proof": [
+    "The Spires of Deshar"
+   ]
+  },
+  "The Spires of Deshar": {
+   "act": 2,
+   "next": "Kervan: Trial of the Sekhemas (ilk ascendancy), sonra The Dreadnought",
+   "must": [
+    "Tor Gul arenasının önündeki checkpoint'e kadar çık",
+    "Geri dön, Sisters of Garukhan sunağına tıkla: +%10 yıldırım direnci (kalıcı)",
+    "Tor Gul'u öldür, portalla kervana dön"
+   ],
+   "tips": [
+    "Sunağa tıklayınca her platformda yıldırım yaratıkları çıkar: önce checkpoint'i al"
+   ],
+   "min_level": 26,
+   "proof": [
+    "The Dreadnought"
+   ]
+  },
+  "The Dreadnought": {
+   "act": 2,
+   "next": "Perde 3",
+   "must": [
+    "Jamanra, the Abomination'ı öldür (perde sonu boss'u)",
+    "Kervanda Asala ile konuş: Perde 3"
+   ],
+   "tips": [
+    "28'in altındaysan: girişe Ctrl+tık ile bölgeyi yenile, paket öldür"
+   ],
+   "min_level": 28
+  },
+  "Trial of the Sekhemas": {
+   "act": 2,
+   "next": "The Dreadnought",
+   "build": [
+    "Stormweaver: Remnant Range, sonra Refracted Infusion"
+   ],
+   "must": [
+    "Djinn Barya'yı girişteki sunağa koy",
+    "İlk katı bitir, boss'u öldür",
+    "Sondaki sunakta Stormweaver seç, 2 puanı harca"
+   ],
+   "tips": [
+    "Honour sıfırlanırsa sınav biter: hasar almamaya çalış",
+    "Ritual ve Chalice odaları hızlı; Gauntlet'ten kaçın, anahtar ve sandıkları boş ver"
+   ],
+   "min_level": 26
+  },
+  "Sandswept Marsh": {
+   "act": 3,
+   "next": "Ziggurat Encampment",
+   "build": [
+    "Lesser Jeweller's Orb: üçüncü yuva önce Ice Nova'ya"
+   ],
+   "must": [
+    "Çıkışı bul"
+   ],
+   "worth": [
+    "Kamp ateşindeki sepet: garantili Lesser Jeweller's Orb"
+   ],
+   "skip": [
+    "Rootdredge (kök yığını, mini boss) ve Hanging Tree (ceset asılı ağaç)"
+   ],
+   "proof": [
+    "Ziggurat Encampment"
+   ]
+  },
+  "Ziggurat Encampment": {
+   "act": 3,
+   "next": "Jungle Ruins",
+   "build": [
+    "Seviye 3 destekler düşünce: Ice Nova'ya Ice Bite II"
+   ],
+   "must": [
+    "Satıcı ve gem işini tek seferde yap, Jungle Ruins'e çık"
+   ],
+   "phases": [
+    {
+     "after": "The Venom Crypts",
+     "must": [],
+     "worth": [
+      "Venom Vial'ı Servi'ye ver: kalıcı seçim"
+     ],
+     "next": "Infested Barrens"
+    },
+    {
+     "after": "The Matlan Waterways",
+     "must": [
+      "The Drowned City'ye in (kasabanın altındaki su çekildi)"
+     ],
+     "next": "The Drowned City"
+    },
+    {
+     "after": "Apex of Filth",
+     "must": [
+      "Temple Door Idol ile Temple of Kopec'e gir"
+     ],
+     "next": "Temple of Kopec"
+    },
+    {
+     "after": "Temple of Kopec",
+     "must": [
+      "Kapıdan Utzaal'a geç"
+     ],
+     "next": "Utzaal"
+    }
+   ]
+  },
+  "Jungle Ruins": {
+   "act": 3,
+   "next": "The Venom Crypts, sonra Infested Barrens",
+   "must": [
+    "Waypoint'i al",
+    "Infested Barrens girişini bul"
+   ],
+   "worth": [
+    "Mighty Silverfist: +2 pasif ve +2 weapon-set puanı (kalıcı)",
+    "The Venom Crypts girişi burada"
+   ],
+   "proof": [
+    "The Matlan Waterways"
+   ],
+   "phases": [
+    {
+     "after": "Jiquani's Sanctum",
+     "must": [
+      "Large Soul Core'u Stone Altar'a koy: The Matlan Waterways açılır"
+     ],
+     "next": "The Matlan Waterways"
+    }
+   ],
+   "tips": [
+    "Stone Altar'ı bulamazsan Infested Barrens waypoint'inin yanına bak"
+   ],
+   "worth_first": true
+  },
+  "The Venom Crypts": {
+   "act": 3,
+   "next": "Infested Barrens",
+   "build": [
+    "Seçim: %25 Mana Regeneration Rate"
+   ],
+   "must": [],
+   "worth": [
+    "Venom Vial'ı al, kasabada Servi'ye ver: kalıcı seçim ve Artificer's Orb"
+   ],
+   "tips": [
+    "Kısa bir yan bölge; çıkışı seni Infested Barrens'ın yanına bırakır"
+   ]
+  },
+  "Infested Barrens": {
+   "act": 3,
+   "next": "Chimeral Wetlands",
+   "must": [
+    "Waypoint'i al",
+    "Chimeral Wetlands girişini bul"
+   ],
+   "proof": [
+    "Chimeral Wetlands"
+   ]
+  },
+  "Chimeral Wetlands": {
+   "act": 3,
+   "next": "Jiquani's Machinarium",
+   "must": [
+    "Waypoint'i al",
+    "Xyclucian'ı öldür: Ultimatum verir (Temple of Chaos'un giriş anahtarı)",
+    "Arenanın içinden Jiquani's Machinarium girişini bul"
+   ],
+   "tips": [
+    "İkinci ascendancy'yi rehber 38. seviyede yapıyor; bazı koşucular kampanya sonuna bırakıyor"
+   ],
+   "proof": [
+    "Jiquani's Machinarium"
+   ],
+   "worth": [
+    "The Temple of Chaos girişi bu bölgede: waypoint'ini al (38. seviyede dön)"
+   ]
+  },
+  "Jiquani's Machinarium": {
+   "act": 3,
+   "next": "Jiquani's Sanctum",
+   "must": [
+    "Small Soul Core'ları topla (yerden alınan top; Stone Altar'a konunca kapı açar)",
+    "Jiquani's Sanctum girişini bul"
+   ],
+   "worth": [
+    "Blackjaw: kapısındaki Stone Altar'a Small Soul Core koy, öldür: +%10 ateş direnci (kalıcı)"
+   ],
+   "proof": [
+    "Jiquani's Sanctum"
+   ],
+   "worth_first": true
+  },
+  "Jiquani's Sanctum": {
+   "act": 3,
+   "next": "Jungle Ruins (Stone Altar), sonra The Matlan Waterways",
+   "must": [
+    "Small Soul Core'ları bul, 2 jeneratöre tak",
+    "Zicoatl'ı öldür, Large Soul Core'u al"
+   ],
+   "tips": [
+    "Çantanda Soul Core varken checkpoint'e dönme: silinir",
+    "Bitince waypoint ile Jungle Ruins'e"
+   ],
+   "proof": [
+    "The Matlan Waterways"
+   ]
+  },
+  "The Azak Bog": {
+   "act": 3,
+   "next": "The Matlan Waterways'e dön (kol çekilmediyse), sonra kasaba",
+   "build": [
+    "İkinci 30 Spirit: Arctic Armour yerine Blasphemy + Elemental Weakness"
+   ],
+   "must": [],
+   "worth": [
+    "Ignagduk'u öldür: +30 Spirit (düşen kafatasına sağ tıkla) ve Uncut Spirit Gem"
+   ],
+   "tips": [
+    "Boss arenası haritanın sağ üst çeyreğinde"
+   ]
+  },
+  "The Matlan Waterways": {
+   "act": 3,
+   "next": "The Azak Bog (girişi burada), sonra kasaba: The Drowned City kasabadan girilir",
+   "must": [
+    "Yol boyunca kolları çek, sondaki büyük kanal kolunu çek"
+   ],
+   "worth": [
+    "The Azak Bog girişi 0.5'te burada"
+   ],
+   "proof": [
+    "The Drowned City"
+   ]
+  },
+  "The Drowned City": {
+   "act": 3,
+   "next": "Apex of Filth",
+   "must": [
+    "Apex of Filth girişini bul"
+   ],
+   "skip": [
+    "The Molten Vault (Mektul): sadece Reforging Bench açar, atla"
+   ],
+   "proof": [
+    "Apex of Filth"
+   ]
+  },
+  "The Molten Vault": {
+   "act": 3,
+   "next": "The Drowned City",
+   "must": [],
+   "skip_zone": "Hız rotasında atlanır. Reforging Bench'i açar; istersen kampanyadan sonra dön."
+  },
+  "Apex of Filth": {
+   "act": 3,
+   "next": "Temple of Kopec",
+   "must": [
+    "The Queen of Filth'i öldür, Temple Door Idol'ü al",
+    "Portalla kasabaya dön, Alva ile konuş: Temple of Kopec açılır"
+   ],
+   "proof": [
+    "Temple of Kopec"
+   ]
+  },
+  "Temple of Kopec": {
+   "act": 3,
+   "next": "Utzaal",
+   "must": [
+    "Ketzuli'yi öldür, Alva'yı çağır, portaldan Utzaal'a geç"
+   ],
+   "tips": [
+    "Alva \"wait\" ya da \"offering\" deyince portalla çık"
+   ],
+   "proof": [
+    "Utzaal"
+   ]
+  },
+  "Utzaal": {
+   "act": 3,
+   "next": "Aggorat",
+   "must": [
+    "Viper Napuatzi'yi öldür",
+    "Aggorat girişini bul"
+   ],
+   "worth": [
+    "Sacrificial Heart düşerse al (Aggorat'ta da düşer)"
+   ],
+   "proof": [
+    "Aggorat"
+   ],
+   "worth_first": true
+  },
+  "Aggorat": {
+   "act": 3,
+   "next": "The Black Chambers",
+   "must": [
+    "The Black Chambers girişini bul"
+   ],
+   "worth": [
+    "Sacrificial Heart düşene kadar yaratık öldür",
+    "Kalbi sunağa koy: +2 pasif ve +2 weapon-set puanı (kalıcı)"
+   ],
+   "proof": [
+    "The Black Chambers"
+   ],
+   "worth_first": true
+  },
+  "The Black Chambers": {
+   "act": 3,
+   "next": "Perde 4",
+   "must": [
+    "Doryani'yi öldür (perde sonu boss'u)",
+    "Kasabada Hooded One ile konuş: Perde 4"
+   ],
+   "min_level": 39
+  },
+  "The Temple of Chaos": {
+   "act": 3,
+   "next": "Waypoint ile kaldığın bölgeye",
+   "build": [
+    "Stormweaver: Remnant Range, sonra Storm's Recollection",
+    "Bitince: Ember Fusillade yerine Frost Wall (Spell Cascade ile)"
+   ],
+   "must": [
+    "Ultimatum'u girişteki sunağa koy, odaları bitir",
+    "Sonda ikinci ascendancy puanlarını al"
+   ],
+   "tips": [
+    "Yönetebileceğin modları seç"
+   ],
+   "min_level": 36
+  },
+  "Kingsmarch": {
+   "act": 4,
+   "next": "Kedge Bay",
+   "build": [
+    "Seviye 4 destekler: Cooldown Recovery II ve Efficiency II'ye yükselt",
+    "Greater Jeweller's Orb çok nadir: önce Ice Nova'ya, sonra Frost Wall'a"
+   ],
+   "must": [
+    "Rog'dan Boat Charter al, Makoru ile konuş: ada seç"
+   ],
+   "tips": [
+    "Sıra: Kedge Bay, Isle of Kin, Abandoned Prison, Whakapanu, Shrike Island, Eye of Hinekora",
+    "Hepsi bitince Arastas açılır",
+    "Bu perdede bölgenin 4-8 seviye altında koşulur: yolda rare ve mavi paketleri öldür",
+    "Zorunlu adalar ligden lige değişebilir; oyundaki görev listesine bak"
+   ],
+   "phases": [
+    {
+     "after": "Arastas",
+     "must": [
+      "Rhodri ile konuş (The Excavation'dan sonra): Ngakanu'ya yelken aç"
+     ],
+     "next": "Ngakanu"
+    },
+    {
+     "after": "Heart of the Tribe",
+     "must": [
+      "Hooded One ile konuş: Perde 5'e (Oriath) geç"
+     ],
+     "next": "Perde 5: Oriath"
+    }
+   ]
+  },
+  "Whakapanu Island": {
+   "act": 4,
+   "next": "Singing Caverns",
+   "build": [
+    "Shark Fin'i Kaimana'ya ver (Ngakanu'da): Kaom's Lesson seç"
+   ],
+   "must": [
+    "Singing Caverns girişini bul"
+   ],
+   "proof": [
+    "Singing Caverns"
+   ],
+   "worth": [
+    "Shark Pit: Great White One'ı öldür, Shark Fin'i al (kalıcı seçim). Uzun sürerse bırak"
+   ]
+  },
+  "Singing Caverns": {
+   "act": 4,
+   "next": "Kingsmarch, sonra Shrike Island",
+   "must": [
+    "Diamora, Song of Death'i öldür; Matiki'yi kurtar (Eye of Hinekora açılır)"
+   ]
+  },
+  "Abandoned Prison": {
+   "act": 4,
+   "next": "Solitary Confinement",
+   "build": [
+    "Goddess of Justice seçimi: %30 Mana Recovery from Flasks"
+   ],
+   "must": [
+    "Solitary Confinement girişini bul"
+   ],
+   "skip": [
+    "Armoury: atla"
+   ],
+   "proof": [
+    "Solitary Confinement"
+   ],
+   "worth": [
+    "Chapel Key düşerse The Chapel'e gir: Goddess of Justice heykeli (kalıcı flask bonusu)"
+   ]
+  },
+  "Solitary Confinement": {
+   "act": 4,
+   "next": "Kingsmarch, sonra Whakapanu Island",
+   "must": [
+    "The Prisoner'ı öldür (silah parçası)"
+   ],
+   "proof": [
+    "Arastas"
+   ],
+   "tips": [
+    "%50, %25 ve %10 canda balistayı ateşle: yenilenmesini durdurur"
+   ]
+  },
+  "Shrike Island": {
+   "act": 4,
+   "next": "Kingsmarch, sonra Eye of Hinekora",
+   "must": [
+    "Scourge of the Skies'ı öldür (silah parçası)"
+   ],
+   "proof": [
+    "Arastas"
+   ]
+  },
+  "Kedge Bay": {
+   "act": 4,
+   "next": "Journey's End",
+   "must": [],
+   "worth": [
+    "Journey's End'e koş: orada +2 pasif puanı var"
+   ],
+   "proof": [
+    "Journey's End"
+   ]
+  },
+  "Journey's End": {
+   "act": 4,
+   "next": "Kingsmarch, sonra Isle of Kin",
+   "must": [],
+   "worth": [
+    "Tujen'i çağır, Captain Hartlin'i öldür",
+    "Verisium'u al, kasabada Dannig'den Verisium Spikes al",
+    "Dön, Omniphobia'yı öldür, Tujen ile konuş: +2 pasif ve +2 weapon-set puanı (kalıcı)"
+   ],
+   "tips": [
+    "Omniphobia çok dayanıklıysa Hartlin'den sonra çık, Arastas'tan önce waypoint ile dön"
+   ]
+  },
+  "Eye of Hinekora": {
+   "act": 4,
+   "next": "Halls of the Dead",
+   "must": [],
+   "worth": [
+    "Üç Test of Mettle'ı tamamla",
+    "Silent Halls: %5 azami Mana (kalıcı)"
+   ],
+   "tips": [
+    "\"+5% mana\" yazısı çıkınca Respawn at Checkpoint ile dön"
+   ],
+   "proof": [
+    "Halls of the Dead"
+   ]
+  },
+  "Halls of the Dead": {
+   "act": 4,
+   "next": "Trial of the Ancestors",
+   "must": [],
+   "worth": [
+    "Sona kadar ilerle, boss'u öldür, Silver Coin'i al",
+    "Üç yan test (Tawhoa, Tasalio, Ngamahu): her birinde eksik direncini seç (kalıcı)"
+   ],
+   "proof": [
+    "Trial of the Ancestors"
+   ]
+  },
+  "Trial of the Ancestors": {
+   "act": 4,
+   "next": "Kingsmarch, sonra Arastas",
+   "must": [],
+   "worth": [
+    "Sınavı bitir, tepede Navali / Hinekora ile konuş: +2 pasif ve +2 weapon-set puanı (kalıcı)"
+   ]
+  },
+  "Arastas": {
+   "act": 4,
+   "next": "The Excavation",
+   "must": [
+    "Missionary Lorandis ile konuş, bariyeri kır",
+    "Torvian, Hand of the Saviour'ı öldür"
+   ],
+   "skip": [
+    "Çanlar: yalnızca para birimi verir"
+   ],
+   "proof": [
+    "The Excavation"
+   ]
+  },
+  "The Excavation": {
+   "act": 4,
+   "next": "Ngakanu",
+   "must": [
+    "Benedictus, First Herald of Utopia'yı öldür",
+    "Kasabada Rhodri ile konuş"
+   ],
+   "tips": [
+    "Respawn at Checkpoint, Benedictus'un konuşmasını ve Hooded One sahnesini atlatır"
+   ],
+   "proof": [
+    "Ngakanu"
+   ]
+  },
+  "Ngakanu": {
+   "act": 4,
+   "next": "Heart of the Tribe",
+   "must": [
+    "Köyden geç, boss yok"
+   ],
+   "proof": [
+    "Heart of the Tribe"
+   ]
+  },
+  "Heart of the Tribe": {
+   "act": 4,
+   "next": "Kingsmarch: Hooded One ile konuş, Perde 5'e (Oriath) geç",
+   "must": [
+    "Tavakai, the Chieftain'i öldür (perde sonu boss'u)"
+   ],
+   "tips": [
+    "Kampanyanın en büyük seviye açığı burada: en dayanıklı ekipmanını tak"
+   ],
+   "min_level": 46
+  },
+  "Isle of Kin": {
+   "act": 4,
+   "next": "Volcanic Warrens",
+   "must": [
+    "Volcanic Warrens girişini bul"
+   ],
+   "skip": [
+    "The Blind Beast (mini boss): kalıcı ödülü yok"
+   ],
+   "proof": [
+    "Volcanic Warrens"
+   ]
+  },
+  "Volcanic Warrens": {
+   "act": 4,
+   "next": "Kingsmarch, sonra Abandoned Prison",
+   "must": [
+    "Krutog, Lord of Kin'i öldür (silah parçası)"
+   ],
+   "proof": [
+    "Arastas"
+   ]
+  },
+  "Lightless Passage": {
+   "act": 2,
+   "must": [],
+   "worth": [],
+   "skip": [
+    "Abyss yan içeriği: kampanya için gerekmez, hızlı gidiyorsan çık"
+   ],
+   "tips": []
+  },
+  "The Well of Souls": {
+   "act": 2,
+   "must": [],
+   "worth": [],
+   "skip": [
+    "Abyss yan içeriği: kampanya için gerekmez, hızlı gidiyorsan çık"
+   ],
+   "tips": []
+  },
+  "Abyssal Depths": {
+   "act": 2,
+   "must": [],
+   "worth": [],
+   "skip": [
+    "Abyss yan içeriği: kampanya için gerekmez, hızlı gidiyorsan çık"
+   ],
+   "tips": []
+  },
+  "Oriath Harbour": {
+   "act": 5,
+   "next": "The Hideaway (kasaba)",
+   "must": [
+    "İç kısma ilerle, Hooded One ile konuş",
+    "Şehir surlarında çarmıha gerilmiş Cedrus'u kurtar",
+    "Cedrus'u izle; Odyg, the Watch Sergeant haber vermeden onu öldür"
+   ],
+   "skip": [
+    "Boş gemilerdeki The Admiral ve The Fair Marylene sandığı: anahtar ve kilitli sandık, hızlı gidiyorsan geç"
+   ],
+   "tips": [
+    "Perde 5 bölge seviyesi 54-60; buraya 52-54 civarı gel"
+   ]
+  },
+  "The Hideaway": {
+   "act": 5,
+   "next": "Slums of Theopolis",
+   "must": [
+    "Cedrus, Hooded One ve Elwynian ile konuş"
+   ],
+   "tips": [
+    "Elwynian'ın yan görevleri kalıcı ödül verir: Mysterious Vial (+%5 can), Gemcrust Skull (+40 Spirit)",
+    "Veronica'yı getirince Book of Specialisation burada alınır (+2 silah seti puanı)"
+   ],
+   "phases": [
+    {
+     "after": "The Cisterns",
+     "must": [
+      "Waterwheel'i çevirdiysen Elwynian'a dön: Mysterious Vial (+%5 azami can, kalıcı)"
+     ],
+     "next": "Plaza of Patrons"
+    },
+    {
+     "after": "The Grand Arena",
+     "must": [
+      "Veronica'yı Cedrus ve Elwynian'a getir: Book of Specialisation (+2 silah seti puanı)"
+     ],
+     "next": "Eternal Pantheon"
+    },
+    {
+     "after": "Blighted Crypt",
+     "must": [
+      "Elwynian ile konuş: sv 14 Uncut Skill Gem"
+     ],
+     "next": "Gardens of Cecilia"
+    }
+   ]
+  },
+  "Slums of Theopolis": {
+   "act": 5,
+   "next": "The Cisterns",
+   "must": [
+    "Ursea, Matron of the Slumborn'u öldür",
+    "The Cisterns girişini bul"
+   ],
+   "tips": [
+    "Bu bölgede waypoint yok: işini tek seferde bitir"
+   ]
+  },
+  "The Cisterns": {
+   "act": 5,
+   "next": "Plaza of Patrons",
+   "must": [
+    "The Vermin Lord'u öldür",
+    "Plaza of Patrons'a giden yolu bul"
+   ],
+   "worth": [
+    "Tıkanıklığı bul, Roach Nest'leri kır: Waterwheel döner; sonra Hideaway'de Elwynian'dan Mysterious Vial (+%5 azami can, kalıcı)"
+   ],
+   "skip": [
+    "Rafe's Confession (The Rat Eater yan görevi): ödülü yok"
+   ],
+   "proof": [
+    "Plaza of Patrons"
+   ]
+  },
+  "Plaza of Patrons": {
+   "act": 5,
+   "next": "Eternal Pantheon",
+   "must": [
+    "The Profane Colossus'u öldür",
+    "Eternal Pantheon girişini bul"
+   ],
+   "worth": [
+    "Cedrus'u çağır (Dear Veronica başlar), yan kapıdan The Grand Arena'ya gir: Thrax'tan +2 silah seti puanı"
+   ],
+   "tips": [
+    "Buradan iki yol ayrılır: The Grand Arena (yan, ödüllü) ve Eternal Pantheon (ana yol)"
+   ],
+   "proof": [
+    "Eternal Pantheon"
+   ]
+  },
+  "The Grand Arena": {
+   "act": 5,
+   "next": "Plaza of Patrons'a dön, Eternal Pantheon",
+   "must": [],
+   "worth": [
+    "Thrax, Cyclops of Trarthus'u öldür, Veronica'yı al",
+    "Veronica'yı Hideaway'e götür: Book of Specialisation (+2 silah seti puanı)"
+   ]
+  },
+  "Eternal Pantheon": {
+   "act": 5,
+   "next": "The Hallowed Tombs",
+   "must": [
+    "Temple of Innocence'ı bul, Cedrus ve Hooded One'ı çağır, Innocence ile konuş",
+    "Phanos, Last Disciple of Auria'yı öldür"
+   ],
+   "proof": [
+    "The Hallowed Tombs"
+   ]
+  },
+  "The Hallowed Tombs": {
+   "act": 5,
+   "next": "Gardens of Cecilia",
+   "must": [
+    "Caelus, Blighted Knight'ı öldür",
+    "Gardens of Cecilia'ya giden yolu bul"
+   ],
+   "worth": [
+    "Yan kapı Blighted Crypt: +40 Spirit (Gemcrust Skull) ve sv 14 Uncut gem. Kesinlikle al"
+   ],
+   "skip": [
+    "Blood Beneath the Tombs (Varric, lig görevi): hikâyeyi engellemez"
+   ],
+   "proof": [
+    "Gardens of Cecilia"
+   ]
+  },
+  "Blighted Crypt": {
+   "act": 5,
+   "next": "The Hallowed Tombs'a dön, Gardens of Cecilia",
+   "must": [],
+   "worth": [
+    "Elwynian'ı çağır, Source of the Blight'ı bul",
+    "Heart of the Blight'ı öldür, Gemcrust Skull'u al: +40 Spirit (kalıcı)",
+    "Hideaway'de Elwynian: sv 14 Uncut Skill Gem"
+   ],
+   "tips": [
+    "Kampanyanın son Spirit kaynağı: ikinci Herald ya da aura için şart"
+   ]
+  },
+  "Gardens of Cecilia": {
+   "act": 5,
+   "next": "Fallen Estates",
+   "must": [
+    "Fallen Estates'e geç"
+   ],
+   "skip": [
+    "Anatolia, the Dawn Artist (rare), Hedge Maze sandığı: yol üstünde değilse geç"
+   ]
+  },
+  "Fallen Estates": {
+   "act": 5,
+   "next": "Estate of the High Templar",
+   "must": [
+    "Kapıya ulaş, Cedrus ve Elwynian'ı çağır, Estate of the High Templar'a gir"
+   ],
+   "worth": [
+    "Den of Pleasure'ın bir kapısı burada: Armando'dan +2 silah seti puanı"
+   ],
+   "proof": [
+    "Estate of the High Templar"
+   ]
+  },
+  "Estate of the High Templar": {
+   "act": 5,
+   "next": "The Undercroft",
+   "must": [
+    "Elwynian ile konuş, malikânede dört büstü bul",
+    "Dining Hall'da büstleri kaidelere koy",
+    "Siro, the Tortured Beast'i öldür; sonra The Undercroft'a gir"
+   ],
+   "tips": [
+    "Kütüphanedeki kitap +%5 chaos direnci verebilir (tek kaynakta geçiyor, doğrulanmadı)"
+   ],
+   "proof": [
+    "The Undercroft"
+   ]
+  },
+  "Den of Pleasure": {
+   "act": 5,
+   "next": "The Undercroft",
+   "must": [],
+   "worth": [
+    "Theater of Flesh'te Armando, the Showman'ı öldür: Book of Specialisation (+2 silah seti puanı)"
+   ],
+   "tips": [
+    "İki kapısı var: Fallen Estates ve The Undercroft"
+   ]
+  },
+  "The Undercroft": {
+   "act": 5,
+   "next": "Cradle of the Nine",
+   "must": [
+    "Cradle of the Nine çıkışını bul"
+   ],
+   "worth": [
+    "Den of Pleasure'a buradan da girilir: Armando +2 silah seti puanı"
+   ],
+   "skip": [
+    "Makeshift Prison'daki Rafe (The Rat Eater): ödülü yok"
+   ],
+   "proof": [
+    "Cradle of the Nine"
+   ]
+  },
+  "Cradle of the Nine": {
+   "act": 5,
+   "next": "The Procession Hall",
+   "must": [
+    "Choosing Ceremony'yi izle, lahde ulaş, Essie ile konuş",
+    "Paulius, Protector of the Nine'ı öldür",
+    "Innocence ile konuş, Transference'ı izle"
+   ],
+   "proof": [
+    "The Procession Hall"
+   ]
+  },
+  "The Procession Hall": {
+   "act": 5,
+   "next": "Noble Terraces",
+   "must": [
+    "Nero, Pontifex of Utopia'yı öldür",
+    "Noble Terraces'a gir"
+   ],
+   "proof": [
+    "Noble Terraces"
+   ]
+  },
+  "Noble Terraces": {
+   "act": 5,
+   "next": "Square of the Saviour",
+   "must": [
+    "Sea Gate'i bul, Lumerius'un konuşmasını izle",
+    "Magnus, Gavel of the Saviour'u öldür, kapıyı aç"
+   ],
+   "proof": [
+    "Square of the Saviour"
+   ]
+  },
+  "Square of the Saviour": {
+   "act": 5,
+   "next": "Perde 6: All That Remains",
+   "must": [
+    "Hooded One ile konuş",
+    "Lumerius, the Saviour'u öldür (perde sonu boss'u)"
+   ],
+   "tips": [
+    "Lumerius'un en düşük direnci chaos; boss'tan önce 59-60. seviye ol"
+   ],
+   "min_level": 59
+  },
+  "All That Remains": {
+   "act": 6,
+   "next": "Corrupted Expanse",
+   "must": [
+    "Kasabada işlerini bitir, Corrupted Expanse'e çık"
+   ],
+   "tips": [
+    "Perde 6 en kısa perde (7 bölge, seviye 61-64); hepsinde waypoint var",
+    "Oriana's Dream'den itibaren sv 15-20 gem'ler düşmeye başlar"
+   ]
+  },
+  "Corrupted Expanse": {
+   "act": 6,
+   "next": "Asala's Dream",
+   "must": [
+    "Dört rüyanın girişleri buradan açılır: Asala, Doryani, Tavakai, sonra Oriana"
+   ],
+   "proof": [
+    "Oriana's Dream"
+   ]
+  },
+  "Asala's Dream": {
+   "act": 6,
+   "next": "Doryani's Dream",
+   "must": [
+    "Asala, the Divine Sekhema'yı kurtar: boss'u yen (Saving the Sekhema)"
+   ]
+  },
+  "Doryani's Dream": {
+   "act": 6,
+   "next": "Tavakai's Dream",
+   "must": [
+    "Doryani, the Prodigium'u yen (Saving the Thaumaturge)"
+   ]
+  },
+  "Tavakai's Dream": {
+   "act": 6,
+   "next": "Oriana's Dream",
+   "must": [
+    "Tavakai, the Ngakuramakoi'yi yen (Saving the Chieftain)"
+   ]
+  },
+  "Oriana's Dream": {
+   "act": 6,
+   "next": "Domain of the Beast",
+   "must": [
+    "Oriana, the Fractured'ı öldür"
+   ],
+   "worth": [
+    "Oriana'nın düşürdüğü Book of Specialisation: +2 silah seti puanı"
+   ],
+   "proof": [
+    "Domain of the Beast"
+   ]
+  },
+  "Domain of the Beast": {
+   "act": 6,
+   "next": "Nexus of Nightmare",
+   "must": [
+    "Nexus of Nightmare'e ilerle"
+   ],
+   "proof": [
+    "Nexus of Nightmare"
+   ]
+  },
+  "Nexus of Nightmare": {
+   "act": 6,
+   "next": "The Ziggurat Refuge (endgame)",
+   "must": [
+    "Hooded One ile konuş (The Edge of Oblivion)",
+    "The Beast'i öldür (kampanyanın son boss'u)"
+   ],
+   "worth": [
+    "The Beast'in düşürdüğü Book of Specialisation: +2 silah seti puanı"
+   ],
+   "tips": [
+    "Son boss'tan önce 63-64. seviye; endgame bölge seviyesi 65"
+   ],
+   "min_level": 63
+  }
+ },
+ "_build": "Ice Nova Stormweaver leveling (PoE Vault / Lexyu rehberinden, 0.5 sürümü; 1.0 yama notlarına göre gözden geçirildi). Pasif ağacı ve Perde 5-6 oyun çıkınca güncellenecek.",
+ "levels": {
+  "6": "Talisman aldıysan: sv 3 Uncut Skill Gem ile Pounce (sıçrama) yap; 9 Strength ister, gem'i yükseltme",
+  "7": {
+   "text": "Ekipmanda Strength yok: Raw Power'ın solundaki nitelik düğümünü Strength al",
+   "skip_if": [
+    "str",
+    1
+   ]
+  },
+  "14": "Ember Fusillade 14. seviye ister (gem seviyesi 5). Geonor'dan önce 14 ol",
+  "16": [
+   {
+    "text": "Bot hız kademesi (%15): satıcıya bak",
+    "skip_if": [
+     "ms",
+     15
+    ]
+   },
+   {
+    "text": "Yeni flask kademesi: kasabada Life ve Mana Flask'ı yenile (daha çok doldurur)",
+    "skip_if": [
+     "flask",
+     16
+    ]
+   }
+  ],
+  "25": "Lesser Jeweller's Orb düşmeye başlar: üçüncü yuva önce Ice Nova, sonra Ember Fusillade",
+  "33": {
+   "text": "Bot hız kademesi (%20): satıcıya bak",
+   "skip_if": [
+    "ms",
+    20
+   ]
+  },
+  "36": {
+   "text": "Gelid Staff artık +3 ve üstü soğuk büyü seviyesi alabilir (1.0'da en çok +5): para birimini buna harca",
+   "skip_if": [
+    "cold_lv",
+    3
+   ]
+  },
+  "38": "İkinci ascendancy zamanı (Temple of Chaos): Storm's Recollection",
+  "24": "Deshar'a girmeden önce 24. seviye",
+  "28": "Perde 2 boss'undan önce 28-29. seviye; ilk ascendancy (Trial of the Sekhemas) zamanı",
+  "46": {
+   "text": "Bot hız kademesi (%25): satıcıya bak",
+   "skip_if": [
+    "ms",
+    25
+   ]
+  },
+  "4": [
+   {
+    "text": "Yeni flask kademesi: kasabada Life ve Mana Flask'ı yenile (daha çok doldurur)",
+    "skip_if": [
+     "flask",
+     4
+    ]
+   }
+  ],
+  "10": [
+   {
+    "text": "Yeni flask kademesi: kasabada Life ve Mana Flask'ı yenile (daha çok doldurur)",
+    "skip_if": [
+     "flask",
+     10
+    ]
+   }
+  ],
+  "23": [
+   {
+    "text": "Yeni flask kademesi: kasabada Life ve Mana Flask'ı yenile (daha çok doldurur)",
+    "skip_if": [
+     "flask",
+     23
+    ]
+   }
+  ],
+  "30": [
+   {
+    "text": "Yeni flask kademesi: kasabada Life ve Mana Flask'ı yenile (daha çok doldurur)",
+    "skip_if": [
+     "flask",
+     30
+    ]
+   }
+  ],
+  "40": [
+   {
+    "text": "Yeni flask kademesi: kasabada Life ve Mana Flask'ı yenile (daha çok doldurur)",
+    "skip_if": [
+     "flask",
+     40
+    ]
+   }
+  ],
+  "50": [
+   {
+    "text": "Yeni flask kademesi: kasabada Life ve Mana Flask'ı yenile (daha çok doldurur)",
+    "skip_if": [
+     "flask",
+     50
+    ]
+   }
+  ],
+  "60": [
+   {
+    "text": "Yeni flask kademesi: kasabada Life ve Mana Flask'ı yenile (daha çok doldurur)",
+    "skip_if": [
+     "flask",
+     60
+    ]
+   }
+  ],
+  "12": [
+   "Boş yuvalı ekipmanın varsa rune tak; Artificer's Orb ekipmana yuva açar"
+  ],
+  "20": [
+   "Yeni Uncut gem düştükçe ana becerinin (Ice Nova) seviyesini de yükselt"
+  ]
+ },
+ "setups": {
+  "1": [
+   "Spark + Controlled Destruction",
+   "Frost Bomb (desteksiz)",
+   "Contagion + Unleash + Magnified Area I",
+   "Essence Drain (desteksiz)",
+   "Volcano + Concentrated Area + Controlled Destruction (Spark'ın yerine)",
+   "Arctic Armour (30 Spirit sonrası)"
+  ],
+  "2": [
+   "Ember Fusillade + Multishot II + Considered Casting + Controlled Destruction (Volcano'nun yerine)",
+   "Orb of Storms + Overabundance I + Unleash",
+   "Ice Nova + Ice Bite I + Rising Tempest + Freeze",
+   "Snap + Magnified Area I + Rising Tempest",
+   "Frost Bomb + Overabundance I + Spell Echo",
+   "Mana Tempest + Efficiency I (boss)",
+   "Arctic Armour"
+  ],
+  "3": [
+   "Frost Wall + Spell Cascade + Considered Casting + Rising Tempest (Temple of Chaos ve sv 31 sonrası, Ember Fusillade'in yerine)",
+   "Orb of Storms + Overabundance I + Unleash",
+   "Ice Nova + Ice Bite II + Rising Tempest + Freeze (Freeze yerine Astral Projection olabilir)",
+   "Snap + Magnified Area II + Rising Tempest",
+   "Frost Bomb + Overabundance I + Spell Cascade + Cooldown Recovery I (Secrets of the Orb alınınca)",
+   "Mana Tempest + Efficiency I",
+   "Blasphemy + Elemental Weakness + Ritualistic Curse + Magnified Area II (Azak Bog'daki 30 Spirit sonrası, Arctic Armour'un yerine)"
+  ],
+  "4": [
+   "Frost Wall + Spell Cascade + Considered Casting + Rising Tempest + Deliberation",
+   "Orb of Storms + Overabundance I + Unleash",
+   "Ice Nova + Ice Bite II + Rising Tempest + Freeze + Magnified Area II",
+   "Snap + Magnified Area II + Rising Tempest + Considered Casting",
+   "Frost Bomb + Overabundance I + Spell Cascade + Cooldown Recovery II",
+   "Mana Tempest + Efficiency II",
+   "Blasphemy + Elemental Weakness + Ritualistic Curse + Magnified Area II"
+  ],
+  "5": [
+   "Frost Wall + Spell Cascade + Considered Casting + Rising Tempest + Deliberation + Magnified Area II",
+   "Orb of Storms + Overabundance I + Unleash",
+   "Ice Nova + Ice Bite II + Rising Tempest + Freeze + Magnified Area II + Deliberation",
+   "Snap + Magnified Area II + Rising Tempest + Considered Casting + Cooldown Recovery II + Deliberation",
+   "Frost Bomb + Overabundance I + Spell Cascade + Cooldown Recovery II + Potent Exposure + Magnified Area II",
+   "Mana Tempest + Efficiency II",
+   "Blasphemy + Elemental Weakness + Ritualistic Curse + Magnified Area II",
+   "Siphon Elements + Clarity I + Harmonic Remnants II (100 Spirit olunca)"
+  ],
+  "6": [
+   "Frost Wall + Spell Cascade + Considered Casting + Rising Tempest + Deliberation + Magnified Area II",
+   "Orb of Storms + Overabundance I + Unleash",
+   "Ice Nova + Ice Bite II + Rising Tempest + Freeze + Magnified Area II + Deliberation",
+   "Snap + Magnified Area II + Rising Tempest + Considered Casting + Cooldown Recovery II + Deliberation",
+   "Frost Bomb + Overabundance I + Spell Cascade + Cooldown Recovery II + Potent Exposure + Magnified Area II",
+   "Mana Tempest + Efficiency II",
+   "Blasphemy + Elemental Weakness + Ritualistic Curse + Magnified Area II",
+   "Siphon Elements + Clarity I + Harmonic Remnants II (100 Spirit olunca)"
+  ],
+  "7": [
+   "Frost Wall + Spell Cascade + Considered Casting + Rising Tempest + Deliberation + Magnified Area II",
+   "Orb of Storms + Overabundance I + Unleash",
+   "Ice Nova + Ice Bite II + Rising Tempest + Freeze + Magnified Area II + Deliberation",
+   "Snap + Magnified Area II + Rising Tempest + Considered Casting + Cooldown Recovery II + Deliberation",
+   "Frost Bomb + Overabundance I + Spell Cascade + Cooldown Recovery II + Potent Exposure + Magnified Area II",
+   "Mana Tempest + Efficiency II",
+   "Blasphemy + Elemental Weakness + Ritualistic Curse + Magnified Area II",
+   "Siphon Elements + Clarity I + Harmonic Remnants II (100 Spirit olunca)"
+  ]
+ },
+ "passives": [
+  [
+   "Spell Damage",
+   ""
+  ],
+  [
+   "Spell Damage",
+   ""
+  ],
+  [
+   "Spell Damage",
+   ""
+  ],
+  [
+   "Spell Damage",
+   ""
+  ],
+  [
+   "Raw Power",
+   "n"
+  ],
+  [
+   "Nitelik: Strength (Raw Power'ın solu)",
+   "a"
+  ],
+  [
+   "Elemental Damage",
+   ""
+  ],
+  [
+   "Elemental Damage",
+   ""
+  ],
+  [
+   "Elemental Force",
+   "n"
+  ],
+  [
+   "Elemental Damage",
+   ""
+  ],
+  [
+   "Elemental Damage",
+   ""
+  ],
+  [
+   "Nitelik: Strength",
+   "a"
+  ],
+  [
+   "Cast Speed",
+   ""
+  ],
+  [
+   "Practiced Signs",
+   "n"
+  ],
+  [
+   "Nitelik: Intelligence",
+   "a"
+  ],
+  [
+   "Spell Damage",
+   ""
+  ],
+  [
+   "Spell Damage",
+   ""
+  ],
+  [
+   "Spell Damage",
+   ""
+  ],
+  [
+   "Potent Incantation",
+   "n"
+  ],
+  [
+   "Infused Spell Damage",
+   ""
+  ],
+  [
+   "Infused Spell Damage",
+   ""
+  ],
+  [
+   "Nitelik: Intelligence",
+   "a"
+  ],
+  [
+   "Nitelik: Intelligence",
+   "a"
+  ],
+  [
+   "Jewel Socket",
+   ""
+  ],
+  [
+   "Nitelik: Intelligence",
+   "a"
+  ],
+  [
+   "Infusion Duration",
+   ""
+  ],
+  [
+   "Infused Spell Damage",
+   ""
+  ],
+  [
+   "Infused Spell Damage",
+   ""
+  ],
+  [
+   "Empowering Infusions",
+   "n"
+  ],
+  [
+   "Elemental Damage",
+   ""
+  ],
+  [
+   "Elemental Damage",
+   ""
+  ],
+  [
+   "Exposure Effect",
+   ""
+  ],
+  [
+   "Overexposure",
+   "n"
+  ],
+  [
+   "Elemental Ailment Chance",
+   ""
+  ],
+  [
+   "Stormbreaker",
+   "n"
+  ],
+  [
+   "Nitelik: Intelligence",
+   "a"
+  ],
+  [
+   "Nitelik: Intelligence",
+   "a"
+  ],
+  [
+   "Spell Damage and Cast Speed",
+   ""
+  ],
+  [
+   "Spell Damage and Cast Speed",
+   ""
+  ],
+  [
+   "Spell Damage and Cast Speed",
+   ""
+  ],
+  [
+   "Secrets of the Orb (+1 küre sınırı)",
+   "n"
+  ],
+  [
+   "Nitelik: Intelligence",
+   "a"
+  ],
+  [
+   "Freeze Buildup",
+   ""
+  ],
+  [
+   "Freeze Buildup",
+   ""
+  ],
+  [
+   "Freeze Buildup",
+   ""
+  ],
+  [
+   "Climate Change",
+   "n"
+  ],
+  [
+   "Nitelik: Intelligence",
+   "a"
+  ],
+  [
+   "Spell Area of Effect",
+   ""
+  ],
+  [
+   "Spell Area of Effect",
+   ""
+  ],
+  [
+   "Spell Area of Effect",
+   ""
+  ],
+  [
+   "Roil",
+   "n"
+  ],
+  [
+   "Nitelik: Intelligence",
+   "a"
+  ],
+  [
+   "Nitelik: Intelligence",
+   "a"
+  ],
+  [
+   "Nitelik: Intelligence",
+   "a"
+  ],
+  [
+   "Elemental Damage",
+   ""
+  ],
+  [
+   "Elemental Damage",
+   ""
+  ],
+  [
+   "Echoing Frost",
+   "n"
+  ],
+  [
+   "Elemental Damage",
+   ""
+  ],
+  [
+   "Echoing Thunder",
+   "n"
+  ],
+  [
+   "Echoing Flames",
+   "n"
+  ],
+  [
+   "Nitelik: Intelligence",
+   "a"
+  ],
+  [
+   "Nitelik: Intelligence",
+   "a"
+  ],
+  [
+   "Cast Speed",
+   ""
+  ],
+  [
+   "Cast Speed",
+   ""
+  ],
+  [
+   "Hastening Barrier",
+   "n"
+  ],
+  [
+   "Damage against Ailments",
+   ""
+  ],
+  [
+   "Damage against Ailments",
+   ""
+  ],
+  [
+   "Damage against Ailments",
+   ""
+  ],
+  [
+   "Exploit the Elements",
+   "n"
+  ],
+  [
+   "Nitelik: Intelligence",
+   "a"
+  ],
+  [
+   "Nitelik: Intelligence",
+   "a"
+  ],
+  [
+   "Nitelik: Intelligence",
+   "a"
+  ],
+  [
+   "Cold Damage",
+   ""
+  ],
+  [
+   "Cold Damage",
+   ""
+  ],
+  [
+   "Freeze Buildup",
+   ""
+  ],
+  [
+   "Endless Blizzard (+1 soğuk beceri seviyesi)",
+   "n"
+  ],
+  [
+   "Inescapable Cold",
+   "n"
+  ],
+  [
+   "Mana Cost Efficiency",
+   ""
+  ],
+  [
+   "Mana Cost Efficiency",
+   ""
+  ],
+  [
+   "Efficient Casting",
+   "n"
+  ]
+ ],
+ "ascendancy": [
+  "1. Trial of the Sekhemas (2. perde sonu, sv 28 civarı): Remnant Range, sonra Refracted Infusion",
+  "2. Temple of Chaos (3. perde, sv 38 civarı): Remnant Range, sonra Storm's Recollection",
+  "3. Kampanyadan sonra (Sekhemas 3 kat ya da Chaos 10 oda): Mana Regeneration, sonra Constant Gale",
+  "4. Kampanyadan sonra: Mana Regeneration, sonra Force of Will"
+ ],
+ "ids": {
+  "g1_1": "The Riverbank",
+  "g1_town": "Clearfell Encampment",
+  "g1_2": "Clearfell",
+  "g1_3": "Mud Burrow",
+  "g1_4": "The Grelwood",
+  "g1_5": "The Red Vale",
+  "g1_6": "The Grim Tangle",
+  "g1_7": "Cemetery of the Eternals",
+  "g1_8": "Mausoleum of the Praetor",
+  "g1_9": "Tomb of the Consort",
+  "g1_11": "Hunting Grounds",
+  "g1_12": "Freythorn",
+  "g1_13_1": "Ogham Farmlands",
+  "g1_13_2": "Ogham Village",
+  "g1_14": "The Manor Ramparts",
+  "g1_15": "Ogham Manor",
+  "g2_1": "Vastiri Outskirts",
+  "g2_town": "The Ardura Caravan",
+  "g2_10_1": "Mawdun Quarry",
+  "g2_10_2": "Mawdun Mine",
+  "g2_2": "Traitor's Passage",
+  "g2_3": "The Halani Gates",
+  "g2_3a": "The Halani Gates",
+  "g2_4_1": "Keth",
+  "g2_4_2": "The Lost City",
+  "g2_4_3": "Buried Shrines",
+  "g2_6": "Valley of the Titans",
+  "g2_7": "The Titan Grotto",
+  "g2_5_1": "Mastodon Badlands",
+  "g2_5_2": "The Bone Pits",
+  "g2_8": "Deshar",
+  "g2_9_1": "Path of Mourning",
+  "g2_9_2": "The Spires of Deshar",
+  "g2_12_1": "The Dreadnought",
+  "g2_12_2": "Dreadnought Vanguard",
+  "g2_13": "Trial of the Sekhemas",
+  "g3_1": "Sandswept Marsh",
+  "g3_town": "Ziggurat Encampment",
+  "g3_3": "Jungle Ruins",
+  "g3_2_1": "Infested Barrens",
+  "g3_4": "The Venom Crypts",
+  "g3_7": "The Azak Bog",
+  "g3_5": "Chimeral Wetlands",
+  "g3_6_1": "Jiquani's Machinarium",
+  "g3_6_2": "Jiquani's Sanctum",
+  "g3_10_airlock": "The Temple of Chaos",
+  "g3_2_2": "The Matlan Waterways",
+  "g3_8": "The Drowned City",
+  "g3_9": "The Molten Vault",
+  "g3_11": "Apex of Filth",
+  "g3_12": "Temple of Kopec",
+  "g3_14": "Utzaal",
+  "g3_16": "Aggorat",
+  "g3_17": "The Black Chambers",
+  "g4_town": "Kingsmarch",
+  "g4_5_1": "Abandoned Prison",
+  "g4_5_2": "Solitary Confinement",
+  "g4_2_1": "Kedge Bay",
+  "g4_2_2": "Journey's End",
+  "g4_7": "Shrike Island",
+  "g4_3_1": "Whakapanu Island",
+  "g4_3_2": "Singing Caverns",
+  "g4_4_1": "Eye of Hinekora",
+  "g4_4_2": "Halls of the Dead",
+  "g4_1_1": "Isle of Kin",
+  "g4_4_3": "Trial of the Ancestors",
+  "g4_1_2": "Volcanic Warrens",
+  "g4_8a": "Arastas",
+  "g4_8b": "Arastas",
+  "g4_10": "The Excavation",
+  "g4_11_1a": "Ngakanu",
+  "g4_11_1b": "Ngakanu",
+  "g4_11_2": "Heart of the Tribe",
+  "g_endgame_town": "The Ziggurat Refuge",
+  "G2_12": "The Dreadnought",
+  "Sanctum_1_Foyer_1": "Trial of the Sekhemas",
+  "Sanctum_1_Foyer_2": "Trial of the Sekhemas",
+  "Abyss_Intro": "Lightless Passage",
+  "Abyss_Hub": "The Well of Souls",
+  "Abyss_Depths1": "Abyssal Depths",
+  "G5_1": "Oriath Harbour",
+  "G5_town": "The Hideaway",
+  "G5_2": "Slums of Theopolis",
+  "G5_3_1": "The Cisterns",
+  "G5_5": "Plaza of Patrons",
+  "G5_6": "The Grand Arena",
+  "G5_7": "Eternal Pantheon",
+  "G5_8_1": "The Hallowed Tombs",
+  "G5_8_2": "Blighted Crypt",
+  "G5_9": "Gardens of Cecilia",
+  "G5_10": "Fallen Estates",
+  "G5_11": "Estate of the High Templar",
+  "G5_4": "Den of Pleasure",
+  "G5_12": "The Undercroft",
+  "G5_13": "Cradle of the Nine",
+  "G5_14": "The Procession Hall",
+  "G5_15": "Noble Terraces",
+  "G5_16": "Square of the Saviour",
+  "G6_town": "All That Remains",
+  "G6_1": "Corrupted Expanse",
+  "G6_5": "Oriana's Dream",
+  "G6_6_1": "Domain of the Beast",
+  "G6_6_2": "Nexus of Nightmare",
+  "G_Endgame_Town": "The Ziggurat Refuge"
+ },
+ "bonus_sources": [
+  {
+   "cat": "ws",
+   "zone": "Hunting Grounds",
+   "name": "The Crowbell"
+  },
+  {
+   "cat": "ws",
+   "zone": "Ogham Farmlands",
+   "name": "Una's Lute Box (Una'ya ver)"
+  },
+  {
+   "cat": "ws",
+   "zone": "Keth",
+   "name": "Kabala, Constrictor Queen"
+  },
+  {
+   "cat": "ws",
+   "zone": "Deshar",
+   "name": "Final Letter (Shambrin'e ver)"
+  },
+  {
+   "cat": "ws",
+   "zone": "Jungle Ruins",
+   "name": "Mighty Silverfist"
+  },
+  {
+   "cat": "ws",
+   "zone": "Aggorat",
+   "name": "Sacrificial Heart"
+  },
+  {
+   "cat": "ws",
+   "zone": "Journey's End",
+   "name": "Omniphobia, sonra Tujen"
+  },
+  {
+   "cat": "ws",
+   "zone": "Trial of the Ancestors",
+   "name": "Sınavı tamamla"
+  },
+  {
+   "cat": "spirit",
+   "zone": "Freythorn",
+   "name": "The King in the Mists (+30)"
+  },
+  {
+   "cat": "spirit",
+   "zone": "The Azak Bog",
+   "name": "Ignagduk (+30)"
+  },
+  {
+   "cat": "cold",
+   "zone": "Clearfell",
+   "name": "Beira of the Rotten Pack (+%10)"
+  },
+  {
+   "cat": "lightning",
+   "zone": "The Spires of Deshar",
+   "name": "Sisters of Garukhan sunağı (+%10)"
+  },
+  {
+   "cat": "fire",
+   "zone": "Jiquani's Machinarium",
+   "name": "Blackjaw, the Remnant (+%10)"
+  },
+  {
+   "cat": "life",
+   "zone": "Ogham Manor",
+   "name": "Candlemass (+20 can)"
+  },
+  {
+   "cat": "ws",
+   "zone": "The Grand Arena",
+   "name": "Thrax, Cyclops of Trarthus (Veronica'yı Hideaway'e götür)"
+  },
+  {
+   "cat": "ws",
+   "zone": "Den of Pleasure",
+   "name": "Armando, the Showman"
+  },
+  {
+   "cat": "spirit",
+   "zone": "Blighted Crypt",
+   "name": "Gemcrust Skull (Heart of the Blight)"
+  },
+  {
+   "cat": "life",
+   "zone": "The Cisterns",
+   "name": "Mysterious Vial (Roach Nest'ler, Elwynian)"
+  },
+  {
+   "cat": "ws",
+   "zone": "Oriana's Dream",
+   "name": "Oriana, the Fractured"
+  },
+  {
+   "cat": "ws",
+   "zone": "Nexus of Nightmare",
+   "name": "The Beast"
+  }
+ ],
+ "targets": {
+  "1": 2460,
+  "2": 3660,
+  "3": 3870,
+  "4": 3525,
+  "5": 3600,
+  "6": 1800
+ },
+ "_targets": "Perde hedef süreleri (sn): Lexyu'nun 4,5 saatin altındaki Ice Nova koşusunun perde süreleri.",
+ "boss_tips": {
+  "The Bloated Miller": "Kırmızı parlayınca dikey vuruş gelir: yana dodge roll at; slam sonrası şok dalgasından da kaç.",
+  "Beira": "Etrafında buz dikenleri halka olunca Ice Nova atar: halkadaki boşluğa geç; yerdeki buz rünlerinde durma.",
+  "The Rust King": "Etrafına kılıç, arkasına shard toplayıp fırlatır: yana kaç; çağırdığı Ezomyte askerlerini temizle.",
+  "Draven": "Yere basıp iki çizgi çizer, sonra kılıcı indirir (Sunder): çizgilerden uzaklaş, dodge roll at.",
+  "Asinia": "Seni Bone Cage'e kapatır: hemen bir duvarı kırıp çık, yoksa içeri kemik yağar.",
+  "Lachlann": "Topuzunu önüne vurunca büyüyen toprak konisi tek atabilir: yana dodge roll at, tam önünde durma.",
+  "The Crowbell": "Kükreyip üst üste yere vurur, sıçrayıp ezer: vuruş anında dodge roll at, saldırısı bitince vur.",
+  "The King in the Mists": "Kırmızı halka: dur (en çok 1-2 roll). Mor halka: sürekli hareket et. Totemleri hemen öldür.",
+  "Executioner": "Baltası kıpkırmızı parlayınca önü patlar; seni işaret edince giyotin düşer: durduğun yerden çık.",
+  "Candlemass": "Derin nefes alınca seni takip eden ateş püskürtür: dodge roll ile çık; sırtından ateş topu yağdırır.",
+  "Geonor": "İki buz duvarıyla sıkıştırıp tepeden vurur: duvarın içinden dodge roll at. Siste her dizeden sonra roll.",
+  "Rathbreaker": "Uzaktayken şarj eder, tepeden hat halinde mızrak yağar: tepe kenarından uzak dur, sırtlanları öldür.",
+  "Rudja": "Bombalı alev makinesiyle üstüne koşar: vuracağı an dodge roll at; yağ birikintisinde durma.",
+  "Jamanra, the Risen King": "Kılıcı yere saplayıp patlatır: kılıcın dibindeki küçük halkaya gir. Sol kolunu gerince ışından roll at.",
+  "Kabala": "Kuma dalıp çıkışları kemikle kapatır: tek açık çıkışı bulup arenadan kaç, yoksa dev patlama vurur.",
+  "Azarian": "Köşelerdeki küpleri kırma, kalıcı yanan zemin bırakır; ortada dövüş. Dönerek gelince roll at.",
+  "Iktab": "Yerdeki şimşek ve meteor rünlerinden çık, shocked ground'da durma. Önce Iktab'ı öldür.",
+  "Zalmarath": "Hançeri ortaya saplayıp tüm arenayı ışınla tarar: hançerin arkasına saklan. Uçan Vril'leri hemen öldür.",
+  "Watchful Twins": "İkisi birlikte çok vurur: birini ayırıp tek tek kes; hiç durma, lightning ve cold direncini yükselt.",
+  "Tor Gul": "Kükreyip arenanın üçte birine ateş püskürtür: ateşin önünden çekil; yanan zeminde ve rünlerde durma.",
+  "Jamanra, the Abomination": "Kum fırtınasında Asala'nın kalkanının arkasına gir, zombileri öldür. Beacon atınca arkasına koş.",
+  "Mighty Silverfist": "Sütunu indirip önünde düz çizgi yarar (Sunder), tek atar: yana dodge roll at, tam karşısında durma.",
+  "Xyclucian": "Sütuna konup ateş/zehir yağdırır: o sütunu kır, sersemler. Menzilli saldırılarda sütun arkasına saklan.",
+  "Blackjaw": "Üç slam yapar, üçüncüsü gecikmeli: etrafında dön, sonuncuda roll at. Ateş halkasında menzil dışına çık.",
+  "Zicoatl": "Etrafında üçgen şarj olunca üçgenin köşesinin dışında dur. Font'lar arasındaki ışın hatlarında durma.",
+  "Ignagduk": "İki yanında kemik duvar çıkınca (Infernal Corridor) hemen Ignagduk'un arkasına koş; ateş koridordan geçer.",
+  "The Queen of Filth": "Mantarlara basma, zincirleme patlar; yer daralmadan minyonları temizle. Uzaktaysan yuvarlanıp ezer.",
+  "Ketzuli": "Işını (Gamma Ray) seni takip eder, içinde kaldıkça hasar artar: boss'a koşup yanından dodge roll at.",
+  "Viper Napuatzi": "Muhafızların mızrağı parlayan yerde durma; son dalgaya doğru roll at. Meteor rünlerinden çık.",
+  "Doryani": {
+   "tip": "Dev yumruk seni takip eder: koşmaya devam et, yavaşlayıp inerken alanın dışına dodge roll at.",
+   "zone": "The Black Chambers"
+  },
+  "Great White One": "Kumun altından dalıp çıktığı yerde piranha havuzu bırakır: havuzlarda durma, sürekli yer değiştir.",
+  "Diamora": "Şarkı söylerken ona ve su duvarlarına bakma, 5 yükte taş olursun. İki dalga kapanırken dodge roll at.",
+  "The Prisoner": "%50'de can yenilemeye başlar: ballista'yı ona ateşle, durur. Yerdeki buz dikenlerinden uzak dur.",
+  "Scourge of the Skies": "Kafa vuruşunun bıraktığı kan havuzunda durma; gökten kan yağarken sürekli hareket et, roll at.",
+  "Hartlin": "Ayağının altında halka belirince dev çapa düşer, halkadan dodge roll ile çık.",
+  "Torvian": "İskeledeki büyücüler onu güçlendirir: iskele dibinde durup Rock Toss'u oraya attır. Dönen ışında durma.",
+  "Benedictus": "Ortaya atılıp kanal yapınca ortada dur, sonra slam'den önce iki halkanın da dışına çık.",
+  "Tavakai": "Halatlı kunai fırlatır, tutarsa çekip ezer: yana dodge roll at. Kan havuzunda, dikenlerin yanında durma.",
+  "Krutog": "Kustuğu Voltaxic birikintisinde durma, sürekli hasar verir; üstüne yürüyüp üç kez vururken önünden çekil.",
+  "The Profane Colossus": "Ateşe zayıf (-%30 ateş direnci, +%30 soğuk): ateş becerin varsa burada kullan.",
+  "Phanos, Last Disciple of Auria": "Ateşe dirençli (%60): ateş build'inde uzun sürer, soğuk ya da yıldırımla vur.",
+  "Siro, the Tortured Beast": "Ateşe %30 dirençli, soğuğa direnci yok.",
+  "Armando, the Showman": "Ateşe %30 dirençli, soğuğa direnci yok.",
+  "Black Strider": "Ateşe zayıf (-%30).",
+  "Nero, Pontifex of Utopia": "Yıldırıma %60 dirençli: yıldırım build'inde Frost Bomb ya da exposure şart.",
+  "Magnus, Gavel of the Saviour": "Yıldırıma zayıf (-%30), soğuğa %30 dirençli.",
+  "Lumerius, the Saviour": "Perde 5 sonu: 840 bin can, en düşük direnci chaos (-%20). Dirençlerini doldurup gir, flask'ları dolu tut."
+ },
+ "sources": {
+  "Silah": "Büyücü satıcısı (Una, Zarka, Servi, Rog) her seviye atlayışta yenilenir. Beyaz Gelid Staff bul ya da al, Transmutation + Augmentation bas; +soğuk seviye kademeleri item seviyesi 18, 36 ve 55'te açılır. İkisi de iyiyse Regal Orb.",
+  "Bot": "Zırh satıcısına (Renly, Shambrin, Oswald, Dannig) her seviye atlayışta bak. Bulduğun beyaz botlara Transmutation bas; mavi botta yalnızca \"of ...\" eki varsa Augmentation hız ekleyebilir. Bota hareket hızı garantileyen bir Essence yok: düşen, satıcı ya da orb basmak dışında yolu yok.",
+  "Kask": "Zırh satıcısından enerji kalkanlı (Int) taban al, Transmutation + Augmentation bas. Direnç eksikse Artificer's Orb ile yuva açıp rune tak: Desert ateş, Glacial soğuk, Storm yıldırım (+%10-18).",
+  "Zırh": "Zırh satıcısından enerji kalkanlı (Int) taban al, Transmutation + Augmentation bas. Gövde zırhı 2 rune alır: direnç rune'u ya da Body Rune (+30-60 can).",
+  "Eldiven": "Zırh satıcısından enerji kalkanlı (Int) taban al, Transmutation + Augmentation bas. Direnç eksikse yuvaya direnç rune'u tak.",
+  "Kemer": "Zırh satıcısından al ya da yerden topla; Transmutation + Augmentation ile can ve direnç ara.",
+  "Kolye": "Büyücü satıcısından beyaz taban al, Transmutation + Augmentation bas. Mavi kolyeye direnç Essence'i (Insulation ateş, Thawing soğuk, Grounding yıldırım) garantili direnç ekler.",
+  "Yüzük": "Büyücü satıcısı: Ruby (ateş, sv 8), Sapphire (soğuk, sv 12), Topaz (yıldırım, sv 16), Pearl (cast hızı, sv 32), Prismatic (hepsi, sv 35). Beyazını al, Transmutation + Augmentation bas."
+ },
+ "trials": {
+  "Trial of the Sekhemas": [
+   "Honour, can + enerji kalkanın kadardır ve flask ya da kalkan dolumu geri getirmez: uzaktan öldür, tuzakların içinden koşma",
+   "Elinde relic varsa girişteki Relic Altar'a koy (Honour Resistance en iyisi)",
+   "Alma: Corrosive Concoction, Shattered Shield (enerji kalkanını siler), Weakened Flesh, Deadly Snare",
+   "Al: Lustrous Lacquer, Orbala Statuette, Hare Foot, Black Pearl, Sekhema's Cloak (bir kez diriltir)"
+  ],
+  "The Temple of Chaos": [
+   "İkinci puan için 4 tur; 4. tur boss. Başarısız olursan aynı Inscribed Ultimatum ile yeniden girersin",
+   "Her tur üç kötü etkiden birini seçersin, sınav boyu kalır",
+   "Alma: Damaged Defences (enerji kalkanını çökertir), Reduced Recovery, Petrification Statues, Monster Speed, Enraged Bosses",
+   "Odalar arasında çıkıp sonra aynı odadan devam edebilirsin"
+  ]
+ },
+ "endgame": [
+  "1.0'da ara bölümler kalktı: Perde 5 ve 6'yı bitir. Harita cihazının nerede açıldığı henüz doğrulanmadı; oyundaki göreve bak",
+  "Harita cihazı açılınca (0.5'te Ziggurat Refuge'de Doryani veriyordu) ilk haritaya geç",
+  "Dirençleri tamamla: ateş, soğuk ve yıldırım %75. Haritalarda direnç cezası büyür; eksik dirençle tek yersin. En hızlı yol zırh yuvalarına direnç rune'u",
+  "Chaos direncini de topla (hedef %40-50): chaos hasarı enerji kalkanını iki kat hızlı siler",
+  "İlk Waystone'lar: Tier 1 düşer, Doryani de altınla satar (her seviye atlayışta yenilenir). Cihaza koymadan önce Waystone'u tanımla (identify)",
+  "Tier 1'den başla, az özellikli Waystone kullan: özellik arttıkça diriliş hakkı azalır, haklar bitince harita kaybolur",
+  "Atlas ustası olarak Doryani'yi seç: haritada +1 diriliş verir",
+  "Atlas ağacı 1.0'da yenilendi (toplam 75 puan): puanlar yalnızca kale simgeli haritalardan ve görevlerden gelir. İlk hedefin o haritalar",
+  "Haritada önce boss'u öldür; Breach ve Ritual gibi ek içerikler zorunlu değil ve ölümcül, sona bırak",
+  "Üçüncü ascendancy: beyaz ve sarı haritalarda, dirençler tamamken. Bölge seviyesi 60+ Djinn Barya ile Sekhemas'ta 3 kat. Dördüncüsü daha sonra (75+ Barya, 4 kat)"
+ ],
+ "bosses": [
+  "The Bloated Miller",
+  "Beira of the Rotten Pack",
+  "Beira",
+  "The Devourer",
+  "The Brambleghast",
+  "Areagne",
+  "The Rust King",
+  "Ervig, Rotted Druid",
+  "Ervig",
+  "Draven",
+  "Asinia",
+  "Lachlann of Endless Lament",
+  "Lachlann",
+  "The Crowbell",
+  "The King in the Mists",
+  "The Executioner",
+  "Executioner",
+  "Candlemass, the Living Rite",
+  "Candlemass",
+  "Count Geonor",
+  "Geonor",
+  "Rathbreaker",
+  "Rudja",
+  "Balbala",
+  "Jamanra, the Risen King",
+  "Jamanra, the Abomination",
+  "Jamanra",
+  "Kabala, Constrictor Queen",
+  "Kabala",
+  "Azarian",
+  "Iktab",
+  "Ekbab",
+  "Zalmarath, the Colossus",
+  "Zalmarath",
+  "Watchful Twins",
+  "Tor Gul",
+  "Mighty Silverfist",
+  "Xyclucian",
+  "Blackjaw, the Remnant",
+  "Blackjaw",
+  "Zicoatl",
+  "Ignagduk, the Bog Witch",
+  "Ignagduk",
+  "Mektul",
+  "The Queen of Filth",
+  "Ketzuli, High Priest of the Sun",
+  "Ketzuli",
+  "Viper Napuatzi",
+  "Doryani",
+  "Krutog, Lord of Kin",
+  "Krutog",
+  "The Blind Beast",
+  "Captain Hartlin",
+  "Hartlin",
+  "Omniphobia",
+  "The Prisoner",
+  "Scourge of the Skies",
+  "Great White One",
+  "Diamora, Song of Death",
+  "Diamora",
+  "Yama the White",
+  "Torvian, Hand of the Saviour",
+  "Torvian",
+  "Benedictus, First Herald of Utopia",
+  "Benedictus",
+  "Tavakai, the Chieftain",
+  "Tavakai",
+  "Lythara, the Wayward Spear",
+  "Lythara",
+  "Rakkar, the Frozen Talon",
+  "Rakkar",
+  "The Abominable Yeti",
+  "Stormgore, the Guardian",
+  "Stormgore",
+  "Zolin",
+  "Zelina",
+  "Akthi, the Final Sting",
+  "Akthi",
+  "Anundr, the Sandworm",
+  "Anundr",
+  "Elzarah, the Cobra Lord",
+  "Elzarah",
+  "Vornas, the Fell Flame",
+  "Vornas",
+  "Azmadi, the Faridun Prince",
+  "Azmadi",
+  "Heldra",
+  "Isolde",
+  "Siora",
+  "Oswin, the Dread Warden",
+  "Oswin",
+  "Thane Wulfric",
+  "Lady Elswyth",
+  "Sigbert",
+  "Godwin",
+  "Rootdredge",
+  "Vargir",
+  "Odyg, the Watch Sergeant",
+  "Ursea, Matron of the Slumborn",
+  "The Vermin Lord",
+  "The Profane Colossus",
+  "Thrax, Cyclops of Trarthus",
+  "Phanos, Last Disciple of Auria",
+  "Caelus, Blighted Knight",
+  "Heart of the Blight",
+  "Siro, the Tortured Beast",
+  "Armando, the Showman",
+  "Black Strider",
+  "Paulius, Protector of the Nine",
+  "Nero, Pontifex of Utopia",
+  "Magnus, Gavel of the Saviour",
+  "Lumerius, the Saviour",
+  "Asala, the Divine Sekhema",
+  "Doryani, the Prodigium",
+  "Tavakai, the Ngakuramakoi",
+  "Oriana, the Fractured",
+  "The Beast"
+ ],
+ "npcs": [
+  "Renly",
+  "Una",
+  "Leitis",
+  "Finn",
+  "Zarka",
+  "Risu",
+  "Shambrin",
+  "Servi",
+  "Tujen",
+  "Dannig",
+  "Makoru",
+  "Rog",
+  "Rhodri",
+  "Navali",
+  "Matiki",
+  "Hilda",
+  "Jado",
+  "Kaimana",
+  "Hooded One",
+  "Alva",
+  "Missionary Lorandis",
+  "Elder Madox",
+  "Cedrus",
+  "Elwynian",
+  "Veronica",
+  "Essie",
+  "Innocence",
+  "Rafe",
+  "Varric"
+ ],
+ "skills": [
+  "Spark",
+  "Frost Bomb",
+  "Contagion",
+  "Essence Drain",
+  "Volcano",
+  "Ember Fusillade",
+  "Snap",
+  "Ice Nova",
+  "Frost Wall",
+  "Orb of Storms",
+  "Mana Tempest",
+  "Arctic Armour",
+  "Blasphemy",
+  "Elemental Weakness",
+  "Pounce",
+  "Freezing Mark",
+  "Siphon Elements",
+  "Controlled Destruction",
+  "Overabundance I",
+  "Overabundance",
+  "Unleash",
+  "Spell Echo",
+  "Spell Cascade",
+  "Ice Bite II",
+  "Ice Bite I",
+  "Rising Tempest",
+  "Freeze",
+  "Astral Projection",
+  "Magnified Area II",
+  "Magnified Area I",
+  "Considered Casting",
+  "Multishot II",
+  "Concentrated Area",
+  "Efficiency II",
+  "Efficiency I",
+  "Cooldown Recovery II",
+  "Cooldown Recovery I",
+  "Deliberation",
+  "Clarity I",
+  "Refracted Infusion",
+  "Storm's Recollection",
+  "Stormweaver",
+  "Raw Power",
+  "Secrets of the Orb",
+  "Gelid Staff"
+ ],
+ "glossary": [
+  [
+   "Waypoint",
+   "Bölgeler arası ışınlanma taşı. Üstüne basınca açılır; sonra haritadan o bölgeye dönersin."
+  ],
+  [
+   "Checkpoint",
+   "Bölge içindeki kayıt noktası. Ölünce en son geçtiğinden başlarsın."
+  ],
+  [
+   "Respawn at Checkpoint",
+   "Esc menüsünde. Seni son checkpoint'e ışınlar; yürümekten ve konuşma beklemekten hızlıdır."
+  ],
+  [
+   "Portal",
+   "Kasabaya anında dönüş (Town Portal düğmesi). Aynı portaldan geri de gelebilirsin."
+  ],
+  [
+   "Uncut Skill / Spirit Gem",
+   "İşlenmemiş gem. Sağ tıkla, listeden beceriyi seç. Seviyesi, yapabileceğin becerinin seviyesidir."
+  ],
+  [
+   "Uncut Support Gem",
+   "Destek gem'i. Sağ tıkla, desteği seç, bir becerinin yuvasına tak: o beceriyi güçlendirir."
+  ],
+  [
+   "Spirit",
+   "Arctic Armour gibi sürekli açık duran becerilerin bütçesi. Boss ödülleriyle artar."
+  ],
+  [
+   "Pasif kitabı",
+   "Bazı boss'lardan düşer. Sağ tıklayınca +2 pasif ve +2 weapon-set puanı verir; çantada bırakma."
+  ],
+  [
+   "Weapon-set puanı",
+   "Pasif ağacında Set I ve Set II için ayrı harcanan ek puanlar."
+  ],
+  [
+   "Mavi paket",
+   "Adı mavi yazan yaratık grubu. Beyazlardan kat kat fazla XP verir; yol üstündekileri öldür."
+  ],
+  [
+   "Rare",
+   "Adı sarı yazan güçlü yaratık. Hızlı ölüyorsa öldür, yoksa geç."
+  ],
+  [
+   "Djinn Barya",
+   "Trial of the Sekhemas'ın (ilk ascendancy) giriş anahtarı."
+  ],
+  [
+   "Ultimatum",
+   "Temple of Chaos'un (ikinci ascendancy) giriş anahtarı."
+  ],
+  [
+   "Soul Core",
+   "3. perdede yerden alınan top. Stone Altar'a ya da jeneratöre konunca kapı ve mekanizma açar."
+  ],
+  [
+   "Jeweller's Orb",
+   "Bir beceri gem'ine ek destek yuvası açar. Önce Ice Nova'ya kullan."
+  ],
+  [
+   "Infusion",
+   "Frost Bomb ve Orb of Storms'un bıraktığı güç. Ice Nova ve Frost Wall bunu tüketince çok daha sert vurur."
+  ],
+  [
+   "Flask",
+   "Can ve mana şişesi. Belirli seviyelerde satıcıya daha büyüğü gelir; eskisiyle değiştir."
+  ],
+  [
+   "Rune",
+   "Ekipmandaki boş yuvaya takılır (direnç, hasar). Takınca çıkarılamaz; ucuzdur, bekletme."
+  ]
+ ],
+ "notice": [
+  "Bu veriler 0.5.5 rotasının resmî 1.0.0 yama notlarına göre gözden geçirilmiş hâlidir. Henüz 1.0 için yayınlanmış bir Ice Nova leveling rehberi yok.",
+  "Pasif ağacı değişti (kritik şansı düğümleri neredeyse tamamen kalktı, mücevher yuvaları taşındı). Aşağıdaki pasif sırası eski ağaca göre: adı bulunmayan düğümü atla, yönü koru.",
+  "Spark zayıfladı: aynı anda atılan mermiler aynı hedefe 1 saniyede bir vurur (eskiden 0,66). Boss'larda Frost Bomb ve Volcano'ya yaslan.",
+  "Snap artık 3. kademe (sv 3 gem'le yapılır), bekleme süresi yok, boss'ta donmayı 3 kez tüketir; cast süresi 0,75 sn.",
+  "Orb of Storms 5. kademeye çıktı: 2. perdede sv 5 gem gerekir. Frost Wall artık tek kullanımlı (3 sn bekleme).",
+  "Controlled Destruction %30 (eskiden %25). Volcano güçlendi. Exposure -%30 (eskiden -%20).",
+  "Asalar: soğuk büyü seviyesi en çok +5 (eskiden +7), tüm büyüler +4; cast hızı kademeleri düştü. Bu özellikler artık önek.",
+  "Asaya rune: Glacial Rune %12-18 ek soğuk hasar, Iron Rune %25-60 büyü hasarı (ikisi de kabaca iki katına çıktı).",
+  "Cold / Fire / Lightning Penetration kaldırıldı; yerine Elemental Penetration geldi.",
+  "Hooded One altın karşılığı gem'i yeniden Uncut gem'e çevirir: yanlış yapılan gem geri alınabilir.",
+  "Charm yuvası en çok 6 (eskiden 3). Kampanya deneyimi düşük seviyede kalmayı azaltacak şekilde ayarlandı.",
+  "Perde 5-6 rotası 12 Aralık'ta eklendi (metabot, pathofexile.gg, poe2db; bölge kimlikleri poe2db'den)"
+ ],
+ "builds": {
+  "volkan": {
+   "name": "Volkan Fırtınası v2 (Stormweaver: Ice Nova temizlik, Volcano boss)",
+   "element": "fire",
+   "weapon": "Staves",
+   "weapon_bases": {
+    "bases": [
+     "Pyrophyte Staff",
+     "Ashen Staff"
+    ],
+    "ilvl": 36,
+    "text": "Ateş büyü seviyesi yalnızca Ashen/Pyrophyte (ve nötr) asalarda çıkar; Gelid Staff'ta çıkmaz"
+   },
+   "_build": "Volkan Fırtınası v2: 1.0 oyun verisiyle hesaplandı. Paketleri Ice Nova (+Frostbolt) ile şak şak temizle, boss ve rare'lerde aynı anda 5-7 volkan koy: Volcano limiti + Multiplying Squalls (+2) + Overabundance (+1) + Idol of Uldurn (+1). Ladder'da bu kurguyu oynayan 85 binde 1 kişi var; oyunda doğrulanacak.",
+   "notice": [
+    "İki iş, iki beceri: paketlerde Ice Nova (yürürken bas, etrafındakileri iter), boss ve rare'de volkan. Volkan temizlikte Ice Nova'nın yedide biri kadar hızlı, boss'ta on katı",
+    "Uzaktaki pakete Frostbolt at, Ice Nova'yı onun üstüne bas: nova Frostbolt'un olduğu yerden çıkar",
+    "Boss: Frost Bomb (bütün element dirençleri -%30) → boss'un dibine 3-6 kısa basış volkan → Flame Wall → kaç. Volkanı tam doldurma",
+    "Concentrated Area volkanın en değerli desteği; Ice Nova'ya ise Magnified Area tak (alan büyür)",
+    "24. seviyede Idol of Uldurn kolyesi al (piyasada ~2 Exalted): +1 volkan, +60-80 can, Dex",
+    "Overabundance Dex ister: nitelik düğümlerinin bir kısmını Dex al (Idol da Dex verir)",
+    "Elemental Focus takınca tutuşturma olmaz; tutuşturma bonuslarını alma",
+    "Oyunda ilk kontrol: Temple of Chaos sonrası Volcano açıklamasında limit 5 görünmeli. Ricochet II'yi Elemental Focus yerine dene"
+   ],
+   "passives": [
+    [
+     "Spell Damage",
+     ""
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Raw Power",
+     "n"
+    ],
+    [
+     "Elemental Damage",
+     ""
+    ],
+    [
+     "Elemental Damage",
+     ""
+    ],
+    [
+     "Elemental Force",
+     "n"
+    ],
+    [
+     "Cast Speed",
+     ""
+    ],
+    [
+     "Practiced Signs",
+     "n"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Fire Penetration",
+     ""
+    ],
+    [
+     "Fire Penetration",
+     ""
+    ],
+    [
+     "Breath of Fire",
+     "n"
+    ],
+    [
+     "Spell Damage",
+     ""
+    ],
+    [
+     "Spell Damage",
+     ""
+    ],
+    [
+     "Spell Damage",
+     ""
+    ],
+    [
+     "Potent Incantation",
+     "n"
+    ],
+    [
+     "Cast Speed",
+     ""
+    ],
+    [
+     "Pure Energy",
+     "n"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Life Recoup",
+     ""
+    ],
+    [
+     "Life Recoup",
+     ""
+    ],
+    [
+     "Infused Flesh",
+     "n"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Elemental Damage",
+     ""
+    ],
+    [
+     "Elemental Damage",
+     ""
+    ],
+    [
+     "All Natural",
+     "n"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Damage",
+     ""
+    ],
+    [
+     "Physical Damage",
+     ""
+    ],
+    [
+     "Cower Before the First Ones",
+     "n"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Energy Shield",
+     ""
+    ],
+    [
+     "Energy Shield",
+     ""
+    ],
+    [
+     "Melding",
+     "n"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Additional Spell Projectiles",
+     ""
+    ],
+    [
+     "Additional Spell Projectiles",
+     ""
+    ],
+    [
+     "Psychic Fragmentation",
+     "n"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Cast Speed",
+     ""
+    ],
+    [
+     "Cast Speed",
+     ""
+    ],
+    [
+     "Cast Speed",
+     ""
+    ],
+    [
+     "Cast Speed",
+     ""
+    ],
+    [
+     "Spiral into Mania",
+     "n"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Channelling Damage and Speed",
+     ""
+    ],
+    [
+     "Channelling Speed",
+     ""
+    ],
+    [
+     "Channelling Speed",
+     ""
+    ],
+    [
+     "Focused Channel",
+     "n"
+    ],
+    [
+     "Projectile Damage",
+     ""
+    ],
+    [
+     "Projectile Damage",
+     ""
+    ],
+    [
+     "Sling Shots",
+     "n"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Fire Damage",
+     ""
+    ],
+    [
+     "Fire Damage",
+     ""
+    ],
+    [
+     "Fire Penetration",
+     ""
+    ],
+    [
+     "Fire Penetration",
+     ""
+    ],
+    [
+     "Cremation",
+     "n"
+    ],
+    [
+     "Fire Damage",
+     ""
+    ],
+    [
+     "Fire Damage",
+     ""
+    ],
+    [
+     "Fire Damage",
+     ""
+    ],
+    [
+     "Volcanic Skin",
+     "n"
+    ],
+    [
+     "Energy Shield",
+     ""
+    ],
+    [
+     "Energy Shield",
+     ""
+    ],
+    [
+     "Heavy Buffer",
+     "n"
+    ],
+    [
+     "Energy Shield",
+     ""
+    ],
+    [
+     "Energy Shield",
+     ""
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Spell Damage and Mana Flask Recovery",
+     ""
+    ],
+    [
+     "Spell Damage and Mana Flask Recovery",
+     ""
+    ],
+    [
+     "Potent Port",
+     "n"
+    ]
+   ],
+   "ascendancy": [
+    "1. Trial of the Sekhemas (2. perde sonu): Spell Critical Damage, sonra Tempest Caller (büyü crit'inde Elemental Storm)",
+    "2. Temple of Chaos (3. perde): Spell Critical Damage, sonra Multiplying Squalls (+2 limit: build'in kalbi)",
+    "3. Kampanyadan sonra: Mana Regeneration, sonra Constant Gale (kalıcı Arcane Surge)",
+    "4. Kampanyadan sonra: Mana Regeneration, sonra Force of Will (hasarın %20'si önce manadan)"
+   ],
+   "setups": {
+    "1": [
+     "Ice Nova + Controlled Destruction (temizlik, Clearfell Encampment'tan itibaren)",
+     "Volcano + Overabundance I + Concentrated Area (boss)",
+     "Frost Bomb (boss'a: bütün element dirençleri -%30)",
+     "Spark (yalnızca ilk iki bölge)",
+     "Spirits of Solerai (Freythorn'daki 30 Spirit)"
+    ],
+    "2": [
+     "Ice Nova + Controlled Destruction + Magnified Area I",
+     "Frostbolt (uzaktaki pakete; Ice Nova onun üstünden çıkar)",
+     "Volcano + Overabundance I + Concentrated Area + Controlled Destruction",
+     "Frost Bomb",
+     "Flame Wall (volkanın üstüne)",
+     "Spirits of Solerai"
+    ],
+    "3": [
+     "Ice Nova + Controlled Destruction + Magnified Area I + Rising Tempest",
+     "Frostbolt",
+     "Volcano + Overabundance I + Concentrated Area + Controlled Destruction + Elemental Focus",
+     "Frost Bomb",
+     "Flame Wall",
+     "Spirits of Solerai + (Azak Bog sonrası) Blasphemy + Elemental Weakness"
+    ],
+    "4": [
+     "Ice Nova + Controlled Destruction + Magnified Area II + Rising Tempest",
+     "Frostbolt",
+     "Volcano + Overabundance II + Concentrated Area + Controlled Destruction + Elemental Focus",
+     "Frost Bomb",
+     "Flame Wall",
+     "Spirits of Solerai",
+     "Blasphemy + Elemental Weakness"
+    ],
+    "5": [
+     "Ice Nova + Controlled Destruction + Magnified Area II + Rising Tempest + Elemental Focus",
+     "Frostbolt",
+     "Volcano + Overabundance II + Concentrated Area + Controlled Destruction + Elemental Focus + Elemental Penetration",
+     "Frost Bomb",
+     "Flame Wall",
+     "Spirits of Solerai",
+     "Blasphemy + Elemental Weakness",
+     "Blighted Crypt'teki +40 Spirit ile ikinci aura"
+    ],
+    "6": [
+     "Ice Nova + Controlled Destruction + Magnified Area II + Rising Tempest + Elemental Focus",
+     "Frostbolt",
+     "Volcano + Overabundance II + Concentrated Area + Controlled Destruction + Elemental Focus + Elemental Penetration",
+     "Frost Bomb",
+     "Flame Wall",
+     "Spirits of Solerai",
+     "Blasphemy + Elemental Weakness"
+    ]
+   },
+   "levels": {
+    "7": {
+     "text": "Volcano Strength, Overabundance Dex ister: ilk nitelik düğümlerini Strength ve Dex'e böl",
+     "skip_if": [
+      "str",
+      20
+     ]
+    },
+    "14": "Volcano'yu sv 5 Uncut gem'le yeniden kes (14. seviye ister). Geonor'dan önce 14 ol",
+    "16": [
+     {
+      "text": "Bot hız kademesi (%15): satıcıya bak",
+      "skip_if": [
+       "ms",
+       15
+      ]
+     },
+     {
+      "text": "Yeni flask kademesi: kasabada Life ve Mana Flask'ı yenile (daha çok doldurur)",
+      "skip_if": [
+       "flask",
+       16
+      ]
+     }
+    ],
+    "18": "Ashen ya da Pyrophyte Staff'ta +2 ateş büyü seviyesi çıkabilir (ilvl 18+): satıcıya bak",
+    "20": [
+     "Yeni Uncut gem düştükçe önce Volcano'yu yükselt; ikinci sırada Frost Bomb (exposure seviyeye bağlı)"
+    ],
+    "24": "Idol of Uldurn kolyesi zamanı (24. seviye ister): +1 volkan, +60-80 can. Ticaretten ~2 Exalted",
+    "25": "Lesser Jeweller's Orb düşmeye başlar: üçüncü yuva önce Volcano'ya",
+    "36": [
+     {
+      "text": "Ashen/Pyrophyte Staff ilvl 36+: +3 ateş büyü seviyesi basılabilir",
+      "skip_if": [
+       "cold_lv",
+       3
+      ]
+     },
+     "Volcano gem 10: limit 2'ye çıkar (Squalls ve Overabundance ile 5)"
+    ],
+    "38": "İkinci ascendancy (Temple of Chaos): Multiplying Squalls. Volcano açıklamasında limiti kontrol et",
+    "52": "Fireflower kolyesi (52. seviye, ~40 Exalted): +1-4 ateş beceri seviyesi. Idol'den iyiyse değiştir, değilse Idol kalsın",
+    "55": "Asada +4 ateş büyü seviyesi (ilvl 55+) çıkabilir"
+   },
+   "zones": {
+    "Clearfell Encampment": {
+     "build": [
+      "Miller'ın gem'iyle Ice Nova yap: temizlik becerin (yürürken bas)"
+     ]
+    },
+    "Clearfell": {
+     "build": [
+      "Mysterious Campsite'taki Uncut gem ile Volcano yap: boss'ların dibine koy, kısa bas bırak"
+     ]
+    },
+    "The Grelwood": {
+     "build": [
+      "İlk Uncut Support Gem: Controlled Destruction, Ice Nova'ya"
+     ]
+    },
+    "The Red Vale": {
+     "build": [
+      "Sıradaki destek: Overabundance I, Volcano'ya (aynı anda 2 volkan)"
+     ]
+    },
+    "Cemetery of the Eternals": {
+     "build": [
+      "Sıradaki destek: Concentrated Area, Volcano'ya (en değerli boss desteği)"
+     ]
+    },
+    "Freythorn": {
+     "build": [
+      "Uncut Spirit Gem: Spirits of Solerai (her ateş büyüsü bir ruh çağırır)"
+     ]
+    },
+    "Ogham Village": {
+     "build": [
+      "Kasabada Leitis: sv 5 Uncut gem ile Volcano'yu yeniden kes (14. seviye ister)"
+     ]
+    },
+    "Ogham Manor": {
+     "safe": [
+      "Geonor'da önce Frost Bomb, sonra iki volkanı onun dibine koy; volkanlar yanarken kaç"
+     ]
+    },
+    "Vastiri Outskirts": {
+     "build": [
+      "Sv 5 Uncut gem ile Frostbolt yap (tier 5): uzaktaki pakete at, Ice Nova'yı onun üstüne bas"
+     ]
+    },
+    "The Ardura Caravan": {
+     "build": [
+      "Flame Wall yap: volkanın üstüne koy, içinden geçen mermiler ek ateş hasarı alır"
+     ]
+    },
+    "Mawdun Mine": {
+     "build": [
+      "Destekler: Magnified Area I Ice Nova'ya, Controlled Destruction'ın ikinci kopyası Volcano'ya"
+     ]
+    },
+    "The Halani Gates": {
+     "build": [
+      "Sv 7 Uncut gem: Volcano'yu yeniden kes"
+     ]
+    },
+    "Trial of the Sekhemas": {
+     "build": [
+      "Stormweaver: Spell Critical Damage, sonra Tempest Caller"
+     ]
+    },
+    "Sandswept Marsh": {
+     "build": [
+      "Lesser Jeweller's Orb: üçüncü yuva önce Volcano'ya; Elemental Focus (tier 3) tak"
+     ]
+    },
+    "Ziggurat Encampment": {
+     "build": [
+      "24. seviyeyi geçtiysen ticaretten Idol of Uldurn kolyesi al (+1 volkan)",
+      "Rising Tempest'i Ice Nova'ya tak (farklı elementler kullandıkça hasar artar)"
+     ]
+    },
+    "The Venom Crypts": {
+     "build": [
+      "Seçim: %25 Mana Regeneration Rate (volkan kanalı mana yer)"
+     ]
+    },
+    "The Azak Bog": {
+     "build": [
+      "İkinci 30 Spirit: Blasphemy + Elemental Weakness (dirençleri düşürür)"
+     ]
+    },
+    "The Temple of Chaos": {
+     "build": [
+      "Stormweaver: Spell Critical Damage, sonra Multiplying Squalls (+2 volkan)",
+      "Bitince Volcano açıklamasında limit 4-5 görünmeli"
+     ]
+    },
+    "Kingsmarch": {
+     "build": [
+      "Greater Jeweller's Orb çok nadir: önce Volcano'ya",
+      "Overabundance I'i Overabundance II'ye yükselt (tier 4)"
+     ]
+    },
+    "Whakapanu Island": {
+     "build": [
+      "Shark Fin'i Kaimana'ya ver: %30 Armour, Evasion ve Energy Shield seç"
+     ]
+    },
+    "Abandoned Prison": {
+     "build": [
+      "Goddess of Justice seçimi: %30 Mana Recovery from Flasks"
+     ]
+    },
+    "The Hideaway": {
+     "build": [
+      "Volcano'ya beşinci destek: Elemental Penetration (Perde 5 boss'larında direnç var)"
+     ]
+    },
+    "Eternal Pantheon": {
+     "tips": [
+      "Phanos ateşe %60 dirençli: Frost Bomb ve Elemental Penetration olmadan çok uzun sürer"
+     ]
+    },
+    "Blighted Crypt": {
+     "build": [
+      "+40 Spirit ile ikinci aura; sv 14 Uncut gem'i Volcano'ya"
+     ]
+    },
+    "Oriana's Dream": {
+     "build": [
+      "Sv 15-20 gem'ler düşmeye başlar: Volcano ve Frost Bomb'u yükselt"
+     ]
+    },
+    "The Riverbank": {
+     "build": [
+      "Başlangıç sandığından Spark al: ilk iki bölge için"
+     ]
+    },
+    "Mud Burrow": {
+     "build": [
+      "Devourer'ı öldürürsen sv 2 gem: Frost Bomb yap (boss'a at, dirençleri düşürür)"
+     ]
+    }
+   }
+  },
+  "la_deadeye": {
+   "name": "Lightning Arrow Deadeye (Fubgun 1.0 rehberi)",
+   "element": "lightning",
+   "weapon": "Bows",
+   "_build": "Lightning Arrow Deadeye leveling: Fubgun'un 1.0 rehberi (Mobalytics, 11 Aralık 2026). Ranger ya da Huntress ile oynanır, SSF'e uygun. Pasif sırası rehberin 53+ ağacından, 1.0 ağaç verisiyle sıralandı.",
+   "notice": [
+    "Boss sırası: 3-4 Lightning Rod dik, Electrocuting Arrow at, Voltaic Mark koy, sonra Lightning Arrow spamla",
+    "Boss'ta Lightning Arrow'daki Elemental Armament I'i çıkarıp Chain I tak (oklar rod'lara sekip boss'a döner)",
+    "Erken seviyede destek azsa Elemental Armament I'i boss'tan önce Lightning Arrow'dan Lightning Rod'a taşı",
+    "Frost Bomb boss'ta -%20 direnç verir; 2. perde ortasında Intelligence yetmeyince bırakılır",
+    "Yay: 16'da Recurve Bow, 33'te Dualstring ya da Cultist Bow (ilvl 33+), 46'da Artillery Bow (ilvl 46+). Her birine bütün orb'ları bas",
+    "Crit campaign'de ölü özellik; leech de işe yaramaz (hasar elemental)",
+    "Rehber erken seviyelerde bazı geçici düğümler alıp sonra geri alır; buradaki sıra son ağaca göredir"
+   ],
+   "passives": [
+    [
+     "Projectile Damage",
+     ""
+    ],
+    [
+     "Projectile Damage",
+     ""
+    ],
+    [
+     "Projectile Damage",
+     ""
+    ],
+    [
+     "Projectile Damage",
+     ""
+    ],
+    [
+     "Honed Instincts",
+     "n"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Elemental Damage and Shock Chance",
+     ""
+    ],
+    [
+     "Elemental Damage and Shock Chance",
+     ""
+    ],
+    [
+     "Elemental Damage and Shock Chance",
+     ""
+    ],
+    [
+     "Harness the Elements",
+     "n"
+    ],
+    [
+     "Ailment Chance",
+     ""
+    ],
+    [
+     "Vile Wounds",
+     "n"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Elemental Attack Damage",
+     ""
+    ],
+    [
+     "Catalysis",
+     "n"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Ailment Chance",
+     ""
+    ],
+    [
+     "Ailment Chance",
+     ""
+    ],
+    [
+     "Intense Dose",
+     "n"
+    ],
+    [
+     "Ailment Chance and Duration",
+     ""
+    ],
+    [
+     "Jewel Socket",
+     ""
+    ],
+    [
+     "Ailment Chance",
+     ""
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Evasion",
+     ""
+    ],
+    [
+     "Escape Velocity",
+     "n"
+    ],
+    [
+     "Herald Damage",
+     ""
+    ],
+    [
+     "Lightning Damage",
+     ""
+    ],
+    [
+     "Electrocute Buildup",
+     ""
+    ],
+    [
+     "Electrocute Buildup",
+     ""
+    ],
+    [
+     "Electrocution",
+     "n"
+    ],
+    [
+     "Skill Speed",
+     ""
+    ],
+    [
+     "Skill Speed",
+     ""
+    ],
+    [
+     "Acceleration",
+     "n"
+    ],
+    [
+     "Evasion",
+     ""
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attack Damage and Speed",
+     ""
+    ],
+    [
+     "Attack Damage",
+     ""
+    ],
+    [
+     "Imbibed Power",
+     "n"
+    ],
+    [
+     "Evasion",
+     ""
+    ],
+    [
+     "The Wild Cat",
+     "n"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Skill Speed",
+     ""
+    ],
+    [
+     "Flow State",
+     "n"
+    ],
+    [
+     "Skill Speed",
+     ""
+    ],
+    [
+     "Flow Like Water",
+     "n"
+    ],
+    [
+     "Evasion and Energy Shield",
+     ""
+    ],
+    [
+     "Mindful Awareness",
+     "n"
+    ],
+    [
+     "Evasion and Energy Shield",
+     ""
+    ],
+    [
+     "Step Like Mist",
+     "n"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Surpassing Arrow Chance",
+     ""
+    ],
+    [
+     "Surpassing Arrow Chance",
+     ""
+    ],
+    [
+     "Surpassing Arrow Chance",
+     ""
+    ],
+    [
+     "Quick Fingers",
+     "n"
+    ],
+    [
+     "Evasion and Energy Shield",
+     ""
+    ],
+    [
+     "Shimmering",
+     "n"
+    ]
+   ],
+   "ascendancy": [
+    "1. Trial of the Sekhemas (2. perde sonu): Projectile Proximity Specialisation",
+    "2. Temple of Chaos (3. perde): Endless Munitions (+1 mermi)",
+    "3. Kampanyadan sonra: Gathering Winds (her beceri kullanımında Tailwind)",
+    "4. Endgame: Mirage Deadeye"
+   ],
+   "setups": {
+    "1": [
+     "Lightning Arrow + Innervate + Elemental Armament I",
+     "Lightning Rod + Concentrated Area + Elemental Armament I",
+     "Frost Bomb (boss'a, -%20 direnç)",
+     "Herald of Thunder + Concentrated Area (30 Spirit)",
+     "Barrage",
+     "Electrocuting Arrow",
+     "Bow Shot + Chain I"
+    ],
+    "2": [
+     "Lightning Arrow + Innervate + Elemental Armament I",
+     "Lightning Rod + Concentrated Area + Elemental Armament I",
+     "Herald of Thunder + Elemental Armament I + Concentrated Area",
+     "Barrage + Cooldown Recovery I",
+     "Electrocuting Arrow + Rapid Attacks I",
+     "Voltaic Mark + Prolonged Duration I",
+     "Bow Shot + Chain I"
+    ],
+    "3": [
+     "Lightning Arrow + Elemental Armament II + Rapid Attacks II + Innervate",
+     "Lightning Rod + Elemental Armament II + Concentrated Area + Deliberation",
+     "Herald of Thunder + Concentrated Area + Elemental Armament II + Elemental Focus",
+     "Barrage + Cooldown Recovery I",
+     "Wind Dancer + Knockback (ikinci 30 Spirit)",
+     "Electrocuting Arrow + Rapid Attacks II",
+     "Voltaic Mark (2. silah setinde) + Eternal Mark + Prolonged Duration I"
+    ],
+    "4": [
+     "Lightning Arrow + Rapid Attacks II + Innervate + Elemental Armament II + Fork",
+     "Lightning Rod + Concentrated Area + Elemental Armament II + Deliberation",
+     "Herald of Thunder + Concentrated Area + Elemental Focus + Elemental Armament II",
+     "Wind Dancer + Knockback",
+     "Electrocuting Arrow + Rapid Attacks II",
+     "Voltaic Mark (2. set) + Charged Mark + Prolonged Duration II + Eternal Mark",
+     "Barrage + Cooldown Recovery I"
+    ],
+    "5": [
+     "Lightning Arrow + Rapid Attacks II + Innervate + Elemental Armament II + Fork",
+     "Lightning Rod + Concentrated Area + Elemental Armament II + Deliberation",
+     "Herald of Thunder + Concentrated Area + Elemental Focus + Elemental Armament II",
+     "Tornado Shot + Prolonged Duration II + Overabundance II + Rapid Attacks II (53+)",
+     "Wind Dancer + Knockback",
+     "Electrocuting Arrow + Rapid Attacks II",
+     "Voltaic Mark (2. set) + Charged Mark + Prolonged Duration II + Eternal Mark",
+     "Barrage + Cooldown Recovery I"
+    ]
+   },
+   "levels": {
+    "7": {
+     "text": "Lightning Rod ve Elemental Armament Strength ister: ilk nitelik düğümlerinden biri Strength olabilir",
+     "skip_if": [
+      "str",
+      10
+     ]
+    },
+    "14": null,
+    "16": [
+     "Recurve Bow zamanı: Alchemy/Regal/Exalt ile 6 özelliğe kadar bas, 33'e kadar bu yay",
+     {
+      "text": "Bot hız kademesi (%15): satıcıya bak",
+      "skip_if": [
+       "ms",
+       15
+      ]
+     },
+     {
+      "text": "Yeni flask kademesi: kasabada Life ve Mana Flask'ı yenile (daha çok doldurur)",
+      "skip_if": [
+       "flask",
+       16
+      ]
+     }
+    ],
+    "20": [
+     "Yeni Uncut gem düştükçe önce Lightning Arrow ve Lightning Rod'u yükselt"
+    ],
+    "25": "Lesser Jeweller's Orb düşmeye başlar: üçüncü yuva önce Lightning Arrow'a",
+    "33": [
+     "Yay kademesi: ilvl 33+ Dualstring ya da Cultist Bow (Tier 6 düz hasar). Önce Alt ile ilvl'e bak",
+     {
+      "text": "Bot hız kademesi (%20): satıcıya bak",
+      "skip_if": [
+       "ms",
+       20
+      ]
+     }
+    ],
+    "36": null,
+    "38": "İkinci ascendancy zamanı (Temple of Chaos): Endless Munitions",
+    "46": [
+     "Yay kademesi: ilvl 46+ Artillery Bow (Tier 5 düz hasar)",
+     {
+      "text": "Bot hız kademesi (%25): satıcıya bak",
+      "skip_if": [
+       "ms",
+       25
+      ]
+     }
+    ]
+   },
+   "zones": {
+    "The Riverbank": {
+     "build": [
+      "Başlangıç sandığından Lightning Arrow al: ana beceri"
+     ]
+    },
+    "Clearfell Encampment": {
+     "build": [
+      "Miller'ın gem'iyle Lightning Rod yap: boss'ta yanına dik, Lightning Arrow rod'lara seker"
+     ]
+    },
+    "Clearfell": {
+     "build": [
+      "Waypoint'li küçük kamptaki sandık hep sv 1 gem düşürür: Frost Bomb yap (boss'a at)"
+     ]
+    },
+    "Mud Burrow": {
+     "build": [
+      "Devourer'ı öldür: ek Uncut Support Gem verir; Innervate yap, Lightning Arrow'a tak"
+     ]
+    },
+    "The Grelwood": {
+     "build": [
+      "Areagne'yi (kulübede) mutlaka öldür, hep destek gem düşürür: Elemental Armament I, Lightning Arrow'a"
+     ]
+    },
+    "The Red Vale": {
+     "build": [
+      "Sıradaki destek: Concentrated Area, Lightning Rod'a"
+     ]
+    },
+    "Cemetery of the Eternals": {
+     "build": []
+    },
+    "Freythorn": {
+     "build": [
+      "Uncut Spirit Gem: Herald of Thunder yap, beceri çubuğunda aç (Concentrated Area ile)"
+     ]
+    },
+    "Ogham Village": {
+     "build": [
+      "Kasabada Leitis: sv 5 Uncut gem ile Lightning Arrow'u yeniden kes (14. seviye ister)"
+     ]
+    },
+    "Ogham Manor": {
+     "safe": [
+      "Geonor'dan önce Lightning Rod'ları kapıya dik, Frost Bomb at, sonra Lightning Arrow"
+     ]
+    },
+    "Vastiri Outskirts": {
+     "build": [
+      "16. seviye: Recurve Bow yap, bütün orb'ları buna bas (33'e kadar kullanılır)"
+     ]
+    },
+    "The Ardura Caravan": {
+     "build": []
+    },
+    "Mawdun Mine": {
+     "build": [
+      "Voltaic Mark (Prolonged Duration I) ve Electrocuting Arrow (Rapid Attacks I) ekle: boss sırası Electrocuting Arrow, Mark, Lightning Arrow"
+     ]
+    },
+    "The Halani Gates": {
+     "build": []
+    },
+    "Trial of the Sekhemas": {
+     "build": [
+      "Deadeye: Projectile Proximity Specialisation (yakın mesafede daha çok hasar)"
+     ]
+    },
+    "Sandswept Marsh": {
+     "build": [
+      "Lesser Jeweller's Orb: üçüncü yuva önce Lightning Arrow'a"
+     ]
+    },
+    "Ziggurat Encampment": {
+     "build": [
+      "Seviye 2 destekler: Elemental Armament II ve Rapid Attacks II'yi Lightning Arrow'a"
+     ]
+    },
+    "The Venom Crypts": {
+     "build": [
+      "Seçim: %25 Stun Threshold"
+     ]
+    },
+    "The Azak Bog": {
+     "build": [
+      "İkinci 30 Spirit: Wind Dancer (Knockback ile)"
+     ]
+    },
+    "The Temple of Chaos": {
+     "build": [
+      "Deadeye: Endless Munitions (her beceri +1 mermi)"
+     ]
+    },
+    "Kingsmarch": {
+     "build": [
+      "Greater Jeweller's Orb çok nadir: önce Lightning Arrow'a, sonra Lightning Rod'a",
+      "46. seviye yaklaşınca ilvl 46+ Artillery Bow ara"
+     ]
+    },
+    "Whakapanu Island": {
+     "build": [
+      "Shark Fin'i Kaimana'ya ver: %30 Armour, Evasion ve Energy Shield seç"
+     ]
+    },
+    "Abandoned Prison": {
+     "build": [
+      "Goddess of Justice seçimi: %30 Life Recovery from Flasks"
+     ]
+    }
+   }
+  }
+ },
+ "_build_short": "Ice Nova Stormweaver (Lexyu rehberi)"
+}
