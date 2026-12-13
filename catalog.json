@@ -240,7 +240,7 @@
       "image": "https://raw.githubusercontent.com/yutkucuk/yutakhub/main/mods/yakala/header.jpg",
       "mod": {
         "name": "Chrome eklentisi",
-        "version": "1.5.1",
+        "version": "1.6.0",
         "summary": {
           "en": "A media downloader extension for Chrome: grabs the video, audio and photos on the page you are watching and saves them in one click, with a download button on top of videos. Sites such as YouTube and Instagram go through a small local helper (yt-dlp). DRM-protected video (Netflix and the like) cannot be downloaded.",
           "tr": "Chrome için medya indirme eklentisi: izlediğin sayfadaki video, ses ve fotoğrafları yakalar, tek tıkla indirir; videoların üstünde İndir düğmesi çıkar. YouTube, Instagram gibi siteler küçük bir yerel yardımcıyla (yt-dlp) iner. DRM korumalı videolar (Netflix vb.) indirilemez."
@@ -251,8 +251,8 @@
         },
         "type": "extract",
         "detect": "manifest.json",
-        "url": "mods/yakala/yakala-1.5.1.zip",
-        "sha256": "04d45c2be92fff880a99ca100eb3d6f97a203be677b0c5eb38c1bdc6ad7d9f33"
+        "url": "mods/yakala/yakala-1.6.0.zip",
+        "sha256": "495601378f2e652abb1f5fdfbca7194f560e1aba04ed59bd55c403bd84e61bd2"
       }
     },
     {
