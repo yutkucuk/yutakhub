@@ -1,16 +1,16 @@
 {
- "rev": 12,
- "min_app": "0.9.3",
+ "rev": 20,
+ "min_app": "1.0.4",
  "_aciklama": "1.0 için ön hazırlık (resmî 1.0.0 yama notlarına göre, 9 Aralık 2026): ara bölümler kaldırıldı, Perde 1-4 rotası 0.5.5'ten; Perde 5-6 12 Aralık'ta eklendi (metabot, pathofexile.gg, poe2db). must = zorunlu, worth = zorunlu değil ama alınır, skip = atlanır, tips = hız ipuçları, min_level = o bölgedeki boss için önerilen en düşük seviye, safe / safe_gate = garantici mod.",
  "zones": {
   "The Riverbank": {
    "act": 1,
    "next": "Clearfell Encampment",
    "build": [
-    "Başlangıç sandığından Spark al: ana beceri (gem'e sağ tıkla, beceriyi seç)"
+    "Bölgenin ortasındaki büyük sandıktan (Large Chest) Uncut Skill Gem düşer: çantada (I) sağ tıkla, Spark seç. G ile beceri paneline tak: ana beceri"
    ],
    "must": [
-    "The Bloated Miller'ı öldür, düşen Uncut Skill Gem'i al"
+    "Bölge sonundaki boss The Bloated Miller'ı öldür, Clearfell Encampment'a geç"
    ],
    "tips": [
     "Diğer her şeyin yanından koş",
@@ -28,10 +28,10 @@
    ],
    "next": "Clearfell",
    "build": [
-    "Miller'ın gem'iyle Frost Bomb yap: gem'e sağ tıkla, listeden seç (boss'lara at)"
+    "Renly'nin verdiği Uncut Skill Gem'e (çantada) sağ tıkla, Frost Bomb seç (boss'lara at)"
    ],
    "must": [
-    "Renly ile konuş: Uncut Skill Gem verir"
+    "Renly ile konuş: Uncut Skill Gem verir (Reaching Clearfell görevi)"
    ],
    "phases": [
     {
@@ -1040,20 +1040,67 @@
     "Greater Jeweller's Orb çok nadir: önce Ice Nova'ya, sonra Frost Wall'a"
    ],
    "must": [
-    "Rog'dan Boat Charter al, Makoru ile konuş: ada seç"
+    "Kasabada Rog'dan Boat Charter al, aşağı inip iskeledeki Makoru ile konuş: ilk adayı seç"
    ],
    "tips": [
-    "Sıra: Kedge Bay, Isle of Kin, Abandoned Prison, Whakapanu, Shrike Island, Eye of Hinekora",
-    "Hepsi bitince Arastas açılır",
-    "Bu perdede bölgenin 4-8 seviye altında koşulur: yolda rare ve mavi paketleri öldür",
-    "Zorunlu adalar ligden lige değişebilir; oyundaki görev listesine bak"
+    "Ada sırası: Isle of Kin ve Volcanic Warrens, Kedge Bay ve Journey's End, Abandoned Prison, Whakapanu ve Singing Caverns, Eye of Hinekora ve Halls of the Dead, Shrike Island, sonra Arastas",
+    "Eye of Hinekora, Singing Caverns'ta Diamora'dan kurtarılan Matiki ile gemide konuşunca açılır",
+    "Adalara hep Kingsmarch iskelesindeki Makoru'dan gidilir"
    ],
    "phases": [
+    {
+     "after": [
+      "Kedge Bay",
+      "Journey's End",
+      "Isle of Kin",
+      "Volcanic Warrens",
+      "Abandoned Prison",
+      "Solitary Confinement",
+      "Whakapanu Island",
+      "Singing Caverns",
+      "Shrike Island",
+      "Eye of Hinekora",
+      "Halls of the Dead",
+      "Trial of the Ancestors"
+     ],
+     "must": [
+      "İskelede Makoru ile konuş: sıradaki adayı seç"
+     ],
+     "worth": [
+      {
+       "t": "Dannig ile konuş: Verisium Spikes al (Journey's End'e geri götüreceksin)",
+       "min": {
+        "Journey's End": 1
+       },
+       "max": {
+        "Journey's End": 1
+       }
+      },
+      {
+       "t": "Tujen ile konuş: +2 pasif ve +2 silah seti puanı (Omniphobia öldüyse)",
+       "min": {
+        "Journey's End": 2
+       }
+      },
+      {
+       "t": "Gemide Matiki ile konuş: Eye of Hinekora açılır",
+       "min": {
+        "Singing Caverns": 1
+       },
+       "max": {
+        "Eye of Hinekora": 0
+       }
+      },
+      "4 harita parçası tamamsa Makoru'ya göster: Plunder's Point (isteğe bağlı)"
+     ],
+     "next": "Makoru ile sıradaki ada"
+    },
     {
      "after": "Arastas",
      "must": [
       "Rhodri ile konuş (The Excavation'dan sonra): Ngakanu'ya yelken aç"
      ],
+     "worth": [],
      "next": "Ngakanu"
     },
     {
@@ -1061,6 +1108,7 @@
      "must": [
       "Hooded One ile konuş: Perde 5'e (Oriath) geç"
      ],
+     "worth": [],
      "next": "Perde 5: Oriath"
     }
    ]
@@ -1078,14 +1126,15 @@
     "Singing Caverns"
    ],
    "worth": [
-    "Shark Pit: Great White One'ı öldür, Shark Fin'i al (kalıcı seçim). Uzun sürerse bırak"
+    "Shark Pit: Great White One'ı öldür, Shark Fin'i al; Ngakanu'da Kaimana'ya ver (kalıcı seçim). Uzun sürerse bırak",
+    "Petrified Pirate: harita parçası (Plunder's Point için, isteğe bağlı)"
    ]
   },
   "Singing Caverns": {
    "act": 4,
-   "next": "Kingsmarch, sonra Shrike Island",
+   "next": "Kingsmarch (gemide Matiki: Eye of Hinekora açılır), sonra Shrike Island",
    "must": [
-    "Diamora, Song of Death'i öldür; Matiki'yi kurtar (Eye of Hinekora açılır)"
+    "Diamora, Song of Death'i öldür: yakındaki kafesten Matiki kurtulur, onunla konuş"
    ]
   },
   "Abandoned Prison": {
@@ -1104,7 +1153,7 @@
     "Solitary Confinement"
    ],
    "worth": [
-    "Chapel Key düşerse The Chapel'e gir: Goddess of Justice heykeli (kalıcı flask bonusu)"
+    "Chapel Key düşerse The Chapel'e gir: Goddess of Justice heykeli, flask seçimi (sonradan değiştirilebilir)"
    ]
   },
   "Solitary Confinement": {
@@ -1128,14 +1177,19 @@
    ],
    "proof": [
     "Arastas"
+   ],
+   "worth": [
+    "Corpse Nest (gizli yer): harita parçası (Plunder's Point için, isteğe bağlı)"
    ]
   },
   "Kedge Bay": {
    "act": 4,
    "next": "Journey's End",
-   "must": [],
+   "must": [
+    "Journey's End girişini bul"
+   ],
    "worth": [
-    "Journey's End'e koş: orada +2 pasif puanı var"
+    "Dead Man's Chest: harita parçası (Plunder's Point için, isteğe bağlı)"
    ],
    "proof": [
     "Journey's End"
@@ -1143,16 +1197,34 @@
   },
   "Journey's End": {
    "act": 4,
-   "next": "Kingsmarch, sonra Isle of Kin",
+   "next": "Kingsmarch",
    "must": [],
    "worth": [
-    "Tujen'i çağır, Captain Hartlin'i öldür",
-    "Verisium'u al, kasabada Dannig'den Verisium Spikes al",
-    "Dön, Omniphobia'yı öldür, Tujen ile konuş: +2 pasif ve +2 weapon-set puanı (kalıcı)"
+    {
+     "t": "Tujen'i çağır, Captain Hartlin'i öldür, düşen Verisium'u al. Sonra kasabaya dön",
+     "max": {
+      "Journey's End": 1
+     },
+     "hide_if_done": [
+      "Kingsmarch",
+      "Tujen ile konuş: +2 pasif ve +2 silah seti puanı (Omniphobia öldüyse)"
+     ]
+    },
+    {
+     "t": "Verisium Spikes aldıysan: Karui totemlerine tıkla, Freya'yı kurtar, Omniphobia'yı öldür",
+     "min": {
+      "Journey's End": 2
+     },
+     "hide_if_done": [
+      "Kingsmarch",
+      "Tujen ile konuş: +2 pasif ve +2 silah seti puanı (Omniphobia öldüyse)"
+     ]
+    }
    ],
    "tips": [
-    "Omniphobia çok dayanıklıysa Hartlin'den sonra çık, Arastas'tan önce waypoint ile dön"
-   ]
+    "İki kasaba dönüşü şart: önce Dannig'den Spikes, en sonda Tujen'den ödül"
+   ],
+   "worth_first": true
   },
   "Eye of Hinekora": {
    "act": 4,
@@ -1163,6 +1235,7 @@
     "Silent Halls: %5 azami Mana (kalıcı)"
    ],
    "tips": [
+    "Bu ada ancak Krutog'dan sonra Matiki ile konuşunca açılır",
     "\"+5% mana\" yazısı çıkınca Respawn at Checkpoint ile dön"
    ],
    "proof": [
@@ -1186,7 +1259,7 @@
    "next": "Kingsmarch, sonra Arastas",
    "must": [],
    "worth": [
-    "Sınavı bitir, tepede Navali / Hinekora ile konuş: +2 pasif ve +2 weapon-set puanı (kalıcı)"
+    "Sınavı bitir, tepede Navali / Hinekora ile konuş: +2 silah seti puanı (kalıcı)"
    ]
   },
   "Arastas": {
@@ -1244,8 +1317,12 @@
    "must": [
     "Volcanic Warrens girişini bul"
    ],
+   "worth": [
+    "The Blind Beast'i öldür, düşen Sulphite Potion'ı sağ tıkla iç: +%10 yıldırım direnci (kalıcı). Ayrıca sv 12 gem",
+    "Flayed Sailor: harita parçası (Plunder's Point için, isteğe bağlı)"
+   ],
    "skip": [
-    "The Blind Beast (mini boss): kalıcı ödülü yok"
+    "Magma Twins: isteğe bağlı"
    ],
    "proof": [
     "Volcanic Warrens"
@@ -1253,11 +1330,12 @@
   },
   "Volcanic Warrens": {
    "act": 4,
-   "next": "Kingsmarch, sonra Abandoned Prison",
+   "next": "Kingsmarch, sonra Kedge Bay",
    "must": [
     "Krutog, Lord of Kin'i öldür (silah parçası)"
    ],
    "proof": [
+    "Eye of Hinekora",
     "Arastas"
    ]
   },
@@ -1463,9 +1541,6 @@
     "Dining Hall'da büstleri kaidelere koy",
     "Siro, the Tortured Beast'i öldür; sonra The Undercroft'a gir"
    ],
-   "tips": [
-    "Kütüphanedeki kitap +%5 chaos direnci verebilir (tek kaynakta geçiyor, doğrulanmadı)"
-   ],
    "proof": [
     "The Undercroft"
    ]
@@ -1558,7 +1633,7 @@
    "act": 6,
    "next": "Asala's Dream",
    "must": [
-    "Dört rüyanın girişleri buradan açılır: Asala, Doryani, Tavakai, sonra Oriana"
+    "Asala, Doryani ve Tavakai'nin rüyalarına gir (sıra fark etmez); üçü bitince Oriana's Dream açılır"
    ],
    "proof": [
     "Oriana's Dream"
@@ -1616,7 +1691,7 @@
     "The Beast'i öldür (kampanyanın son boss'u)"
    ],
    "worth": [
-    "The Beast'in düşürdüğü Book of Specialisation: +2 silah seti puanı"
+    "The Beast kitap düşürürse al: +2 silah seti puanı (kaynaklar tam emin değil)"
    ],
    "tips": [
     "Son boss'tan önce 63-64. seviye; endgame bölge seviyesi 65"
@@ -2245,7 +2320,10 @@
   "G6_5": "Oriana's Dream",
   "G6_6_1": "Domain of the Beast",
   "G6_6_2": "Nexus of Nightmare",
-  "G_Endgame_Town": "The Ziggurat Refuge"
+  "G_Endgame_Town": "The Ziggurat Refuge",
+  "G6_2": "Asala's Dream",
+  "G6_3": "Doryani's Dream",
+  "G6_4": "Tavakai's Dream"
  },
  "bonus_sources": [
   {
@@ -2347,6 +2425,11 @@
    "cat": "ws",
    "zone": "Nexus of Nightmare",
    "name": "The Beast"
+  },
+  {
+   "cat": "lightning",
+   "zone": "Isle of Kin",
+   "name": "The Blind Beast: Sulphite Potion (+%10)"
   }
  ],
  "targets": {
@@ -2408,7 +2491,9 @@
   "Black Strider": "Ateşe zayıf (-%30).",
   "Nero, Pontifex of Utopia": "Yıldırıma %60 dirençli: yıldırım build'inde Frost Bomb ya da exposure şart.",
   "Magnus, Gavel of the Saviour": "Yıldırıma zayıf (-%30), soğuğa %30 dirençli.",
-  "Lumerius, the Saviour": "Perde 5 sonu: 840 bin can, en düşük direnci chaos (-%20). Dirençlerini doldurup gir, flask'ları dolu tut."
+  "Lumerius, the Saviour": "Perde 5 sonu: 840 bin can, en düşük direnci chaos (-%20). Dirençlerini doldurup gir, flask'ları dolu tut.",
+  "The Blind Beast": "Fiziksel ve yıldırım vurur, saldırgan: ateşe zayıf. Ödülü sv 12 gem ve Sulphite Potion.",
+  "Omniphobia": "Freya'yı totemlerle kurtarınca dönüşür. Mekaniği bilinmiyor: dirençlerin tamamsa gir."
  },
  "sources": {
   "Silah": "Büyücü satıcısı (Una, Zarka, Servi, Rog) her seviye atlayışta yenilenir. Beyaz Gelid Staff bul ya da al, Transmutation + Augmentation bas; +soğuk seviye kademeleri item seviyesi 18, 36 ve 55'te açılır. İkisi de iyiyse Regal Orb.",
@@ -3248,7 +3333,7 @@
    "zones": {
     "Clearfell Encampment": {
      "build": [
-      "Miller'ın gem'iyle Ice Nova yap: temizlik becerin (yürürken bas)"
+      "Renly'nin verdiği Uncut Skill Gem'e (çantada) sağ tıkla, Ice Nova seç: temizlik becerin (yürürken bas)"
      ]
     },
     "Clearfell": {
@@ -3376,7 +3461,7 @@
     },
     "The Riverbank": {
      "build": [
-      "Başlangıç sandığından Spark al: ilk iki bölge için"
+      "Bölgenin ortasındaki büyük sandıktan (Large Chest) Uncut Skill Gem düşer: çantada (I) sağ tıkla, Spark seç: ilk iki bölge için"
      ]
     },
     "Mud Burrow": {
@@ -3800,12 +3885,12 @@
    "zones": {
     "The Riverbank": {
      "build": [
-      "Başlangıç sandığından Lightning Arrow al: ana beceri"
+      "Bölgenin ortasındaki büyük sandıktan (Large Chest) Uncut Skill Gem düşer: çantada (I) sağ tıkla, Lightning Arrow seç: ana beceri"
      ]
     },
     "Clearfell Encampment": {
      "build": [
-      "Miller'ın gem'iyle Lightning Rod yap: boss'ta yanına dik, Lightning Arrow rod'lara seker"
+      "Renly'nin verdiği Uncut Skill Gem'e (çantada) sağ tıkla, Lightning Rod seç: boss'ta yanına dik, Lightning Arrow rod'lara seker"
      ]
     },
     "Clearfell": {
@@ -3908,8 +3993,660 @@
       "Goddess of Justice seçimi: %30 Life Recovery from Flasks"
      ]
     }
-   }
+   },
+   "notice_replace": true,
+   "start": [
+    [
+     "Sınıf",
+     "Ranger (yayla başlar)"
+    ],
+    [
+     "Ascendancy",
+     "Deadeye. 2. perde sonundaki ilk sınavda (Trial of the Sekhemas) seçilir"
+    ],
+    [
+     "Lig",
+     "Conquerors of Wraeclast (normal trade ligi). SSF seçme: SSF'te grup kurulamaz, ticaret de yok"
+    ],
+    [
+     "Mod",
+     "Softcore (Hardcore'da tek ölüm karakteri bitirir)"
+    ],
+    [
+     "İkili oyun",
+     "Ortağın Tactician banner botuysa ikiniz de aynı ligde açın; grup kurup hep birlikte ilerleyin"
+    ]
+   ]
+  },
+  "tactician_bot": {
+   "name": "Tactician banner botu (ikili oyun: ortak vurur, sen güçlendirirsin)",
+   "element": "lightning",
+   "weapon": "Crossbows",
+   "_build": "Tactician banner botu: kampanyayı crossbow ile hasar vurarak geç, ortağın yanında banner'lar ve aura'larla onu güçlendir. Haritalarda destek ekipmanına geç. Ortak: Lightning Arrow Deadeye. Kaynak: MazBro'nun banner botu videosu ve poe.ninja'daki 161 gerçek 1.0 botu; sayılar 1.0 oyun verisinden. Ucuz büyük kazanç: Doryani's Prototype (ortak yıldırım vurduğu için).",
+   "notice": [
+    "Hep ortağının yanında dur: banner, aura ve direnç kırmanın hepsi senin Presence alanında çalışır",
+    "Daresso's Passion'ı War Banner'a tak: Whoever Pays Best ile 10 saniyede dolar, banner da 10 saniye sürer, hasar banner'ı hiç düşmez",
+    "War Banner (gem 20): ortağa %25 more saldırı hasarı ve %25 saldırı hızı. Aura büyüklüğü düğümleri bunu artırır",
+    "Watch How I Do It ortağa SENİN silah hasarının %25'ini ekler: haritada yüksek hasarlı ucuz bir iki elli topuz taşı (Giant's Blood ile tek elde) ve diğer ele sceptre",
+    "Ladder'daki 161 bottan: Fixation of Yix %25, Alpha's Howl %23, Evergrasping Ring %21 kullanıyor (ortağa hasar ve hız)",
+    "Ortağın yıldırım vurduğu için Doryani's Prototype ayrıca çok iyi: düşmanın yıldırım direnci seninkine eşit olur. Yüzüklerde eksi yıldırım direnci ara",
+    "Kampanyayı crossbow ile hasar vurarak geç; destek ekipmanını ikinci set olarak hazırla"
+   ],
+   "passives": [
+    [
+     "Projectile Damage",
+     ""
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attack Damage",
+     ""
+    ],
+    [
+     "Attack Damage with nearby Ally",
+     ""
+    ],
+    [
+     "Attack Damage with nearby Ally",
+     ""
+    ],
+    [
+     "Presence Present",
+     "n"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attack Speed",
+     ""
+    ],
+    [
+     "Attack Speed",
+     ""
+    ],
+    [
+     "Attack Speed",
+     ""
+    ],
+    [
+     "Mass Hysteria",
+     "n"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attack Damage with Ally",
+     ""
+    ],
+    [
+     "Ally Attack Damage",
+     ""
+    ],
+    [
+     "Warlord Leader",
+     "n"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Banner Duration",
+     ""
+    ],
+    [
+     "Banner Duration",
+     ""
+    ],
+    [
+     "Banner Duration",
+     ""
+    ],
+    [
+     "Reinforced Rallying",
+     "n"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Banner Glory Gained",
+     ""
+    ],
+    [
+     "Banner Area",
+     ""
+    ],
+    [
+     "Inspiring Leader",
+     "n"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Armour applies to Elemental Damage and Deflection",
+     ""
+    ],
+    [
+     "Armour applies to Elemental Damage and Deflection",
+     ""
+    ],
+    [
+     "Armour applies to Elemental Damage and Deflection",
+     ""
+    ],
+    [
+     "Knight of Tarcus",
+     "n"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attack Damage",
+     ""
+    ],
+    [
+     "Presence Area",
+     ""
+    ],
+    [
+     "Lead by Example",
+     "n"
+    ],
+    [
+     "Banner Glory Gained",
+     ""
+    ],
+    [
+     "Banner Glory Gained",
+     ""
+    ],
+    [
+     "Rallying Icon",
+     "n"
+    ],
+    [
+     "Glory Generation",
+     ""
+    ],
+    [
+     "Glory Generation and Attack Damage",
+     ""
+    ],
+    [
+     "Glory Generation and Attack Damage",
+     ""
+    ],
+    [
+     "Everlasting Glory",
+     "n"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Iron Reflexes",
+     "n"
+    ],
+    [
+     "Giant's Blood",
+     "n"
+    ],
+    [
+     "Armour",
+     ""
+    ],
+    [
+     "Armour",
+     ""
+    ],
+    [
+     "Armour",
+     ""
+    ],
+    [
+     "Tempered Defences",
+     "n"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Presence Area",
+     ""
+    ],
+    [
+     "Aura Effect",
+     ""
+    ],
+    [
+     "Enveloping Presence",
+     "n"
+    ],
+    [
+     "Life Regeneration",
+     ""
+    ],
+    [
+     "Life Regeneration",
+     ""
+    ],
+    [
+     "Life Regeneration",
+     ""
+    ],
+    [
+     "Mass Rejuvenation",
+     "n"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Attribute",
+     "a"
+    ],
+    [
+     "Aura Effect",
+     ""
+    ],
+    [
+     "Aura Effect",
+     ""
+    ],
+    [
+     "Bolstering Presence",
+     "n"
+    ]
+   ],
+   "ascendancy": [
+    "1. Trial of the Sekhemas: Minion Damage, sonra Unleash Hell! (Supporting Fire: kampanyada güçlü)",
+    "2. Temple of Chaos: Spirit, sonra A Solid Plan (ladder botlarının %100'ü alıyor)",
+    "3. Kampanyadan sonra: Banner Area, sonra Whoever Pays Best (saniyede +5 Glory)",
+    "4. Kampanyadan sonra: Presence Area, sonra Watch How I Do It (botların %61'i)"
+   ],
+   "setups": {
+    "1": [
+     "Crossbow becerisi ile ilerle (ladder'da en çok: Permafrost Bolts, Fragmentation Rounds)",
+     "Frost Bomb (boss'a: bütün element dirençleri -%30)",
+     "Ortağın yanında kal"
+    ],
+    "2": [
+     "Crossbow becerisi + destekleri",
+     "Galvanic Rounds (tier 5): yıldırım, zincirlenir",
+     "Supporting Fire (ascendancy)",
+     "War Banner (Spirit yeterse)"
+    ],
+    "3": [
+     "Crossbow becerisi",
+     "War Banner + Prolonged Duration + Magnified Area",
+     "Defiance Banner + Daresso's Passion (banner %50 az Glory ister)",
+     "Blasphemy + Elemental Weakness (Azak Bog Spirit'inden sonra)"
+    ],
+    "4": [
+     "War Banner + Daresso's Passion + Prolonged Duration II + Magnified Area II + Refraction II",
+     "Defiance Banner + Prolonged Duration II + Magnified Area II + Subjugation",
+     "Blasphemy + Elemental Weakness + Heightened Curse",
+     "Overwhelming Presence",
+     "Time of Need + Cooldown Recovery II (ladder botlarının %30'u)"
+    ],
+    "5": [
+     "War Banner + Daresso's Passion + Prolonged Duration II + Magnified Area II + Refraction II",
+     "Defiance Banner + Prolonged Duration II + Magnified Area II + Subjugation",
+     "Blasphemy + Elemental Weakness + Heightened Curse",
+     "Overwhelming Presence",
+     "Time of Need + Cooldown Recovery II (ladder botlarının %30'u)",
+     "Dread Banner + Prolonged Duration II + Magnified Area II (Spirit artarsa)"
+    ],
+    "6": [
+     "War Banner + Daresso's Passion + Prolonged Duration II + Magnified Area II + Refraction II",
+     "Defiance Banner + Prolonged Duration II + Magnified Area II + Subjugation",
+     "Dread Banner + Prolonged Duration II + Magnified Area II",
+     "Blasphemy + Elemental Weakness + Heightened Curse",
+     "Overwhelming Presence",
+     "Time of Need + Cooldown Recovery II",
+     "Haritada silah: yüksek hasarlı iki elli topuz (Giant's Blood) + müttefik bonuslu sceptre"
+    ]
+   },
+   "levels": {
+    "7": null,
+    "14": null,
+    "25": null,
+    "36": null,
+    "38": null,
+    "37": "Doryani's Prototype giyilebilir (37. seviye, ~1 Chaos): düşmanların yıldırım direnci seninkine eşit olur",
+    "16": [
+     {
+      "text": "Bot hız kademesi (%15): satıcıya bak",
+      "skip_if": [
+       "ms",
+       15
+      ]
+     },
+     {
+      "text": "Yeni flask kademesi: kasabada Life ve Mana Flask'ı yenile (daha çok doldurur)",
+      "skip_if": [
+       "flask",
+       16
+      ]
+     }
+    ],
+    "33": [
+     {
+      "text": "Bot hız kademesi (%20): satıcıya bak",
+      "skip_if": [
+       "ms",
+       20
+      ]
+     }
+    ],
+    "46": [
+     {
+      "text": "Bot hız kademesi (%25): satıcıya bak",
+      "skip_if": [
+       "ms",
+       25
+      ]
+     }
+    ],
+    "20": [
+     "Uncut gem'leri önce crossbow becerine, sonra banner'lara ver"
+    ],
+    "24": "Fixation of Yix kolyesi (24. seviye, ~1 Chaos): ortağa crit ve saldırı hızı",
+    "52": "Anoint önerisi: The Howling Primate (ladder botlarının %17'si: aura büyüklüğü ve Presence alanı)"
+   },
+   "zones": {
+    "Trial of the Sekhemas": {
+     "build": [
+      "Tactician: Minion Damage, sonra Unleash Hell!"
+     ]
+    },
+    "The Temple of Chaos": {
+     "build": [
+      "Tactician: Spirit, sonra A Solid Plan"
+     ]
+    },
+    "The Azak Bog": {
+     "build": [
+      "İkinci 30 Spirit: Blasphemy + Elemental Weakness"
+     ]
+    },
+    "Freythorn": {
+     "build": [
+      "Uncut Spirit Gem: War Banner (ortağına saldırı hasarı ve hızı)"
+     ]
+    },
+    "The Riverbank": {
+     "build": [
+      "Bölgenin ortasındaki büyük sandıktan (Large Chest) Uncut Skill Gem düşer: çantada (I) sağ tıkla, bir crossbow becerisi seç (ör. Permafrost Bolts; listede yoksa herhangi biri). G ile beceri paneline tak: ana saldırın"
+     ]
+    },
+    "Clearfell Encampment": {
+     "build": [
+      "Renly'nin verdiği Uncut Skill Gem'e (çantada) sağ tıkla, Frost Bomb seç: boss'lara at (dirençleri düşürür)"
+     ]
+    },
+    "Clearfell": {
+     "build": [
+      "Mysterious Campsite'taki Uncut gem: ikinci bir crossbow becerisi (kalabalık için alan hasarı)"
+     ]
+    },
+    "The Grelwood": {
+     "build": [
+      "İlk Uncut Support Gem: ana crossbow becerine tak"
+     ]
+    },
+    "The Red Vale": {
+     "build": []
+    },
+    "Cemetery of the Eternals": {
+     "build": []
+    },
+    "Ogham Village": {
+     "build": [
+      "Kasabada Leitis: sv 5 Uncut gem ile ana crossbow becerini daha yüksek seviyede yeniden kes"
+     ]
+    },
+    "Ogham Manor": {
+     "safe": [
+      "Geonor soğuğa dirençli: Frost Bomb at, buz mermisi yerine yıldırım ya da ateş becerisiyle vur"
+     ]
+    },
+    "Vastiri Outskirts": {
+     "build": []
+    },
+    "The Ardura Caravan": {
+     "build": []
+    },
+    "Mawdun Mine": {
+     "build": []
+    },
+    "The Halani Gates": {
+     "build": []
+    },
+    "Sandswept Marsh": {
+     "build": [
+      "Lesser Jeweller's Orb: üçüncü yuva önce ana crossbow becerine"
+     ]
+    },
+    "Ziggurat Encampment": {
+     "build": [
+      "Yeni destekleri önce War Banner'a (Prolonged Duration, Magnified Area)"
+     ]
+    },
+    "The Venom Crypts": {
+     "build": [
+      "Seçim: %25 Stun Threshold"
+     ]
+    },
+    "Kingsmarch": {
+     "build": [
+      "Greater Jeweller's Orb: önce War Banner'a (Daresso's Passion için yuva)"
+     ]
+    },
+    "Abandoned Prison": {
+     "build": [
+      "Goddess of Justice seçimi: %30 Life Recovery from Flasks"
+     ]
+    }
+   },
+   "notice_replace": true,
+   "start": [
+    [
+     "Sınıf",
+     "Mercenary (crossbow ile başlar)"
+    ],
+    [
+     "Ascendancy",
+     "Tactician. 2. perde sonundaki ilk sınavda (Trial of the Sekhemas) seçilir"
+    ],
+    [
+     "Lig",
+     "Conquerors of Wraeclast (normal trade ligi). SSF seçme: SSF'te grup kurulamaz, ticaret de yok"
+    ],
+    [
+     "Mod",
+     "Softcore (Hardcore'da tek ölüm karakteri bitirir)"
+    ],
+    [
+     "Ortak",
+     "Lightning Arrow Deadeye: Ranger açar, aynı lige. Uygulamada o da kendi build'ini seçer"
+    ]
+   ]
   }
  },
- "_build_short": "Ice Nova Stormweaver (Lexyu rehberi)"
+ "_build_short": "Ice Nova Stormweaver (Lexyu rehberi)",
+ "start": [
+  [
+   "Sınıf",
+   "Sorceress"
+  ],
+  [
+   "Ascendancy",
+   "Stormweaver. 2. perde sonundaki ilk sınavda (Trial of the Sekhemas) seçilir"
+  ],
+  [
+   "Lig",
+   "Conquerors of Wraeclast (normal trade ligi). SSF seçme: SSF'te grup kurulamaz, ticaret de yok"
+  ],
+  [
+   "Mod",
+   "Softcore (Hardcore'da tek ölüm karakteri bitirir)"
+  ]
+ ]
 }
