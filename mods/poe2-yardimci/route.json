@@ -1,5 +1,5 @@
 {
- "rev": 20,
+ "rev": 21,
  "min_app": "1.0.4",
  "_aciklama": "1.0 için ön hazırlık (resmî 1.0.0 yama notlarına göre, 9 Aralık 2026): ara bölümler kaldırıldı, Perde 1-4 rotası 0.5.5'ten; Perde 5-6 12 Aralık'ta eklendi (metabot, pathofexile.gg, poe2db). must = zorunlu, worth = zorunlu değil ama alınır, skip = atlanır, tips = hız ipuçları, min_level = o bölgedeki boss için önerilen en düşük seviye, safe / safe_gate = garantici mod.",
  "zones": {
@@ -2814,7 +2814,8 @@
   "Cold / Fire / Lightning Penetration kaldırıldı; yerine Elemental Penetration geldi.",
   "Hooded One altın karşılığı gem'i yeniden Uncut gem'e çevirir: yanlış yapılan gem geri alınabilir.",
   "Charm yuvası en çok 6 (eskiden 3). Kampanya deneyimi düşük seviyede kalmayı azaltacak şekilde ayarlandı.",
-  "Perde 5-6 rotası 12 Aralık'ta eklendi (metabot, pathofexile.gg, poe2db; bölge kimlikleri poe2db'den)"
+  "Perde 5-6 rotası 12 Aralık'ta eklendi (metabot, pathofexile.gg, poe2db; bölge kimlikleri poe2db'den)",
+  "Nitelik (Attribute) düğümü alınırken Strength / Dexterity / Intelligence seçtirir: pasif listesinde yazanı seç. Bir gem ya da eşya kırmızıyla \"Requires ... Str/Dex/Int\" diyorsa önce o eksik niteliği al"
  ],
  "builds": {
   "volkan": {
@@ -2838,7 +2839,8 @@
     "24. seviyede Idol of Uldurn kolyesi al (piyasada ~2 Exalted): +1 volkan, +60-80 can, Dex",
     "Overabundance Dex ister: nitelik düğümlerinin bir kısmını Dex al (Idol da Dex verir)",
     "Elemental Focus takınca tutuşturma olmaz; tutuşturma bonuslarını alma",
-    "Oyunda ilk kontrol: Temple of Chaos sonrası Volcano açıklamasında limit 5 görünmeli. Ricochet II'yi Elemental Focus yerine dene"
+    "Oyunda ilk kontrol: Temple of Chaos sonrası Volcano açıklamasında limit 5 görünmeli. Ricochet II'yi Elemental Focus yerine dene",
+    "Nitelik (Attribute) düğümü alınırken Strength / Dexterity / Intelligence seçtirir: pasif listesinde yazanı seç. Bir gem ya da eşya kırmızıyla \"Requires ... Str/Dex/Int\" diyorsa önce o eksik niteliği al"
    ],
    "passives": [
     [
@@ -2846,15 +2848,15 @@
      ""
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
@@ -2882,19 +2884,19 @@
      "n"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
@@ -2934,15 +2936,15 @@
      "n"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
@@ -2958,27 +2960,27 @@
      "n"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
@@ -2994,15 +2996,15 @@
      "n"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
@@ -3018,11 +3020,11 @@
      "n"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
@@ -3038,19 +3040,19 @@
      "n"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
@@ -3066,7 +3068,7 @@
      "n"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
@@ -3090,23 +3092,23 @@
      "n"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
@@ -3138,19 +3140,19 @@
      "n"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
@@ -3210,7 +3212,7 @@
      ""
     ],
     [
-     "Attribute",
+     "Nitelik: Intelligence",
      "a"
     ],
     [
@@ -3483,7 +3485,8 @@
     "Frost Bomb boss'ta -%20 direnç verir; 2. perde ortasında Intelligence yetmeyince bırakılır",
     "Yay: 16'da Recurve Bow, 33'te Dualstring ya da Cultist Bow (ilvl 33+), 46'da Artillery Bow (ilvl 46+). Her birine bütün orb'ları bas",
     "Crit campaign'de ölü özellik; leech de işe yaramaz (hasar elemental)",
-    "Rehber erken seviyelerde bazı geçici düğümler alıp sonra geri alır; buradaki sıra son ağaca göredir"
+    "Rehber erken seviyelerde bazı geçici düğümler alıp sonra geri alır; buradaki sıra son ağaca göredir",
+    "Nitelik (Attribute) düğümü alınırken Strength / Dexterity / Intelligence seçtirir: pasif listesinde yazanı seç. Bir gem ya da eşya kırmızıyla \"Requires ... Str/Dex/Int\" diyorsa önce o eksik niteliği al"
    ],
    "passives": [
     [
@@ -3507,27 +3510,27 @@
      "n"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
@@ -3555,11 +3558,11 @@
      "n"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
@@ -3571,7 +3574,7 @@
      "n"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
@@ -3599,19 +3602,19 @@
      ""
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
@@ -3659,19 +3662,19 @@
      ""
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
@@ -3695,19 +3698,19 @@
      "n"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
@@ -3743,11 +3746,11 @@
      "n"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
@@ -4030,7 +4033,8 @@
     "Watch How I Do It ortağa SENİN silah hasarının %25'ini ekler: haritada yüksek hasarlı ucuz bir iki elli topuz taşı (Giant's Blood ile tek elde) ve diğer ele sceptre",
     "Ladder'daki 161 bottan: Fixation of Yix %25, Alpha's Howl %23, Evergrasping Ring %21 kullanıyor (ortağa hasar ve hız)",
     "Ortağın yıldırım vurduğu için Doryani's Prototype ayrıca çok iyi: düşmanın yıldırım direnci seninkine eşit olur. Yüzüklerde eksi yıldırım direnci ara",
-    "Kampanyayı crossbow ile hasar vurarak geç; destek ekipmanını ikinci set olarak hazırla"
+    "Kampanyayı crossbow ile hasar vurarak geç; destek ekipmanını ikinci set olarak hazırla",
+    "Nitelik (Attribute) düğümü alınırken Strength / Dexterity / Intelligence seçtirir: pasif listesinde yazanı seç. Bir gem ya da eşya kırmızıyla \"Requires ... Str/Dex/Int\" diyorsa önce o eksik niteliği al"
    ],
    "passives": [
     [
@@ -4038,35 +4042,35 @@
      ""
     ],
     [
-     "Attribute",
+     "Nitelik: Strength",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Strength",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Strength",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Strength",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
@@ -4086,27 +4090,27 @@
      "n"
     ],
     [
-     "Attribute",
+     "Nitelik: Strength",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Strength",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Strength",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
@@ -4126,15 +4130,15 @@
      "n"
     ],
     [
-     "Attribute",
+     "Nitelik: Strength",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Strength",
      "a"
     ],
     [
@@ -4150,11 +4154,11 @@
      "n"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Strength",
      "a"
     ],
     [
@@ -4174,19 +4178,19 @@
      "n"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Strength",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Strength",
      "a"
     ],
     [
@@ -4202,11 +4206,11 @@
      "n"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Strength",
      "a"
     ],
     [
@@ -4226,23 +4230,23 @@
      "n"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Strength",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Strength",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
@@ -4286,15 +4290,15 @@
      "n"
     ],
     [
-     "Attribute",
+     "Nitelik: Strength",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Strength",
      "a"
     ],
     [
@@ -4322,39 +4326,39 @@
      "n"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Strength",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Strength",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Strength",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Strength",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
@@ -4386,19 +4390,19 @@
      "n"
     ],
     [
-     "Attribute",
+     "Nitelik: Strength",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Strength",
      "a"
     ],
     [
-     "Attribute",
+     "Nitelik: Dexterity",
      "a"
     ],
     [
