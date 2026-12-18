@@ -144,31 +144,31 @@
       "review": "mods/lampwarden-x/review/index.html",
       "mod": {
         "name": "Oyun",
-        "version": "3.83.7",
+        "version": "3.83.8",
         "summary": {
           "en": "A night-time, pixelated 3D co-op action RPG for one to four players. Pick one of six heroes, cut through hordes, and shape your build from randomly rolled gear found in chests and the support gems you socket into your skills. Keep the Beacon standing for 15 nights as the enemies harden and four bosses come for it. Defences help, but the fighting is yours. Play online, or two at one computer in split screen; gamepad supported. English, with Turkish in the settings. Closed test: installing needs the Playtester role on the Discord server.",
           "tr": "Bir ile dört kişilik, gece geçen, pikselli 3D bir co-op aksiyon RPG. Altı kahramandan birini seç, düşman sürülerini biç, sandıklardan çıkan rastgele özellikli ekipmanla ve destek taşlarıyla kendi build'ini kur. Feneri 15 gece boyunca ayakta tut; geceler ilerledikçe düşmanlar sertleşir ve dört patron gelir. Savunmalar yardımcı olur ama işi sen bitirirsin. Çevrim içi ya da aynı bilgisayarda bölünmüş ekranda iki kişi oynanır, gamepad desteklenir. Oyun İngilizce; Türkçe ayarlardan seçilir. Kapalı test: kurmak için Discord sunucusundaki Testçi rolü gerekir."
         },
         "notes": {
-          "en": "3.83.7: A clean roll now dodges the whole blow (Garrand's freeze too); unique items show their lines on the bench; the vendor's compare box keeps its text size; a new treasure chest with an opening lid, and soft glows instead of light pillars.",
-          "tr": "3.83.7: Temiz takla artık vuruşu tamamen boşa çıkarır (Garrand'ın donması dahil); tezgâhta Eşsiz eşyaların açıklaması görünür; pazarın karşılaştırma kutusu yazıyı küçültmez; açılan kapaklı yeni hazine sandığı ve ışık sütunları yerine yumuşak parıltı."
+          "en": "3.83.8: Beacon Wrath & Lightning Night damage fixed; clean rolls dodge all secondary hits/slows; Blood Overflow & 15-night/8-min text fixed; boss posture bar with co-op sync & weighted boss turns; warmer low-fatigue audio (100 remastered/new SFX incl. Maren female vocals); 1280x800/720p UI overlaps fixed; security & Hemlock panel updates.",
+          "tr": "3.83.8: Fenerin Gazabı ve Yıldırım Gecesi hasarı düzeltildi; temiz takla tüm ikincil hasar/yavaşlatmayı boşa çıkarıyor; Kan Taşması ve 15 gece/8 dk metinleri eşitlendi; co-op senkronlu Boss Denge çubuğu ve ağırlıklı boss dönüşleri; kulak dostu sıcak sesler (100 yeni/yenilenen SFX, Maren kadın vokali dahil); 1280x800/720p arayüz çakışmaları giderildi; güvenlik ve Hemlock panel güncellemeleri."
         },
         "type": "extract",
         "detect": "Lampwarden.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.83.7/lampwarden-x-3.83.7.yhx",
-        "sha256": "221ed7f5a467d515ece8d07e9c654d9c12094c52330b47ea472cd29d40c214be",
-        "content": "04113306c12b22936b756d7448e9aecac98ef1b265afab35cff85b313975317f",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.83.8/lampwarden-x-3.83.8.yhx",
+        "sha256": "d3a15259ead61c3386af198afe6987de017b54a7b45417579819c88486a34f33",
+        "content": "50644c440363948e8206acdac3facc591ac41d7b7f1dcb8d5a5d7a91b0395f0b",
         "lock": {
-          "salt": "1693dd50b4a97a3c0688db7b912f1233",
+          "salt": "98551e38c6649a6515a8b8a1dceb7787",
           "iter": 200000,
-          "check": "b67811de5726cab045ba8c003c5b0cb4",
+          "check": "9b7ca4dcebda96d20b41e7ac5168a6cc",
           "auth": {
             "type": "discord",
             "client": "1573771637784973432",
             "endpoint": "https://erisim.yutkuc.uk/key"
           }
         },
-        "pck": "7de1c3fe01fff5597429a80cd6664f58e7735447b631d7fe6a56c7d0e167f50c"
+        "pck": "d7420f75175f25780bfa7f26b3863d4c384d7c41e9be3da6e53cfdac12fb8063"
       }
     },
     {
