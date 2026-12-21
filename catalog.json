@@ -144,31 +144,31 @@
       "review": "mods/lampwarden-x/review/index.html",
       "mod": {
         "name": "Oyun",
-        "version": "3.83.8",
+        "version": "3.84.0",
         "summary": {
           "en": "A night-time, pixelated 3D co-op action RPG for one to four players. Pick one of six heroes, cut through hordes, and shape your build from randomly rolled gear found in chests and the support gems you socket into your skills. Keep the Beacon standing for 15 nights as the enemies harden and four bosses come for it. Defences help, but the fighting is yours. Play online, or two at one computer in split screen; gamepad supported. English, with Turkish in the settings. Closed test: installing needs the Playtester role on the Discord server.",
           "tr": "Bir ile dört kişilik, gece geçen, pikselli 3D bir co-op aksiyon RPG. Altı kahramandan birini seç, düşman sürülerini biç, sandıklardan çıkan rastgele özellikli ekipmanla ve destek taşlarıyla kendi build'ini kur. Feneri 15 gece boyunca ayakta tut; geceler ilerledikçe düşmanlar sertleşir ve dört patron gelir. Savunmalar yardımcı olur ama işi sen bitirirsin. Çevrim içi ya da aynı bilgisayarda bölünmüş ekranda iki kişi oynanır, gamepad desteklenir. Oyun İngilizce; Türkçe ayarlardan seçilir. Kapalı test: kurmak için Discord sunucusundaki Testçi rolü gerekir."
         },
         "notes": {
-          "en": "3.83.8: Beacon Wrath & Lightning Night damage fixed; clean rolls dodge all secondary hits/slows; Blood Overflow & 15-night/8-min text fixed; boss posture bar with co-op sync & weighted boss turns; warmer low-fatigue audio (100 remastered/new SFX incl. Maren female vocals); 1280x800/720p UI overlaps fixed; security & Hemlock panel updates.",
-          "tr": "3.83.8: Fenerin Gazabı ve Yıldırım Gecesi hasarı düzeltildi; temiz takla tüm ikincil hasar/yavaşlatmayı boşa çıkarıyor; Kan Taşması ve 15 gece/8 dk metinleri eşitlendi; co-op senkronlu Boss Denge çubuğu ve ağırlıklı boss dönüşleri; kulak dostu sıcak sesler (100 yeni/yenilenen SFX, Maren kadın vokali dahil); 1280x800/720p arayüz çakışmaları giderildi; güvenlik ve Hemlock panel güncellemeleri."
+          "en": "3.84.0: all six heroes redrawn (new bodies and outfits, skirts that bend with the legs, Hemlock's armour, Fathom's real link chain, Gale's longbow, Marrow casting by hand); own runs and living idles; hit-stop, boss footing bar with co-op sync, two-hero combos; soft low-fatigue sounds with chain sounds, no boss voices; richer map props; every 3.83.8 fix included.",
+          "tr": "3.84.0: altı kahraman baştan çizildi (yeni beden ve kıyafetler, bacakla bükülen etekler, Hemlock'un zırhı, Fathom'ın gerçek halkalı zinciri, Gale'in uzun yayı, Marrow'un eliyle büyüsü); kahramana özel koşu ve canlı bekleme duruşları; vuruş duraksaması, eşli oyunda eşitlenen boss denge çubuğu, iki kahramanlı combolar; yumuşak, yormayan sesler ve zincir sesleri, boss konuşmaları yok; haritalarda daha zengin süsler; 3.83.8 düzeltmelerinin hepsi dahil."
         },
         "type": "extract",
         "detect": "Lampwarden.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.83.8/lampwarden-x-3.83.8.yhx",
-        "sha256": "d3a15259ead61c3386af198afe6987de017b54a7b45417579819c88486a34f33",
-        "content": "50644c440363948e8206acdac3facc591ac41d7b7f1dcb8d5a5d7a91b0395f0b",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.0/lampwarden-x-3.84.0.yhx",
+        "sha256": "6959637d6869ba5aae5d3d2b41fbaeaa26a941ea072d50f864f45bc39bdf540e",
+        "content": "aa1e3f064ec1a26d4ba2231021044cead2c5452a688e10254aeabff5d358ca12",
         "lock": {
-          "salt": "98551e38c6649a6515a8b8a1dceb7787",
+          "salt": "85b680f5022ebdd53ed5a459be90d77a",
           "iter": 200000,
-          "check": "9b7ca4dcebda96d20b41e7ac5168a6cc",
+          "check": "225a4803767df6a8b2791a7da5a50b2e",
           "auth": {
             "type": "discord",
             "client": "1573771637784973432",
             "endpoint": "https://erisim.yutkuc.uk/key"
           }
         },
-        "pck": "d7420f75175f25780bfa7f26b3863d4c384d7c41e9be3da6e53cfdac12fb8063"
+        "pck": "99df7545eebcb949655a0719804b8d1ccdd51a9a6808bdbb0a1cd94941ec35e6"
       }
     },
     {
