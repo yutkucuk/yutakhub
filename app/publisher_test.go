@@ -30,6 +30,12 @@ func TestEditCatalogTexts(t *testing.T) {
 		var a, b any
 		json.Unmarshal(raw, &a)
 		json.Unmarshal(out, &b)
+		// an item without a category gets the one it is already shown under written out; nothing else may differ
+		for _, x := range a.(map[string]any)["games"].([]any) {
+			if m := x.(map[string]any); m["id"] == g.ID && m["category"] == nil {
+				m["category"] = g.category()
+			}
+		}
 		ja, _ := json.Marshal(a)
 		jb, _ := json.Marshal(b)
 		if !bytes.Equal(ja, jb) {
