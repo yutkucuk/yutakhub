@@ -156,6 +156,9 @@ type Op struct {
 	ID      string `json:"id"`
 	Phase   string `json:"phase"`
 	Pct     int    `json:"pct"`
+	Got     int64  `json:"got"` // while downloading: bytes so far, of how many, and how many a second
+	Total   int64  `json:"total"`
+	Speed   int64  `json:"speed"`
 	ErrCode string `json:"errCode"`
 	Err     string `json:"err"`
 }
@@ -176,6 +179,7 @@ type App struct {
 	hashes     map[string]hashEntry
 	updVersion string
 	updSha     string
+	updBase    string // where that version was found
 	updChecked bool
 	lastCheck  int64
 	onQuit     func()
@@ -317,33 +321,6 @@ func openRef(base, ref string) (io.ReadCloser, int64, error) {
 		return nil, 0, fmt.Errorf("%s: HTTP %d", full, resp.StatusCode)
 	}
 	return resp.Body, resp.ContentLength, nil
-}
-
-func download(base, ref string, limit int64, progress func(pct int)) ([]byte, error) {
-	r, size, err := openRef(base, ref)
-	if err != nil {
-		return nil, coded("download", err)
-	}
-	defer r.Close()
-	var buf bytes.Buffer
-	chunk := make([]byte, 64<<10)
-	for {
-		n, err := r.Read(chunk)
-		buf.Write(chunk[:n])
-		if int64(buf.Len()) > limit {
-			return nil, coded("download", "file is larger than expected")
-		}
-		if progress != nil && size > 0 {
-			progress(int(int64(buf.Len()) * 100 / size))
-		}
-		if err == io.EOF {
-			break
-		}
-		if err != nil {
-			return nil, coded("download", err)
-		}
-	}
-	return buf.Bytes(), nil
 }
 
 func (a *App) loadCatalog() {
@@ -963,6 +940,13 @@ func (a *App) checkAppUpdate() {
 	}
 	b, err := download(base, "version.json", 1<<20, nil)
 	if err != nil {
+		// (1.6.2) a game's release marked "latest" by mistake hid the app's own: look for it by name
+		if alt := appReleaseBase(); alt != "" {
+			base = alt
+			b, err = download(base, "version.json", 1<<20, nil)
+		}
+	}
+	if err != nil {
 		a.logf("update check: %v", err)
 		return
 	}
@@ -977,7 +961,7 @@ func (a *App) checkAppUpdate() {
 	defer a.mu.Unlock()
 	a.updChecked = true
 	if verLess(appVersion(), v.Version) {
-		a.updVersion, a.updSha = v.Version, v.SHA256
+		a.updVersion, a.updSha, a.updBase = v.Version, v.SHA256, base
 	} else {
 		a.updVersion, a.updSha = "", ""
 	}
@@ -985,13 +969,13 @@ func (a *App) checkAppUpdate() {
 
 func (a *App) applyAppUpdate(progress func(string, int)) error {
 	a.mu.Lock()
-	want := a.updSha
+	want, from := a.updSha, a.updBase
 	a.mu.Unlock()
 	exe, err := selfPath()
 	if err != nil {
 		return coded("write", err)
 	}
-	data, err := download(releaseBase(), "yutakhub.exe", 1<<30, func(p int) { progress("download", p) })
+	data, err := download(from, "yutakhub.exe", 1<<30, func(p int) { progress("download", p) })
 	if err != nil {
 		return err
 	}
@@ -1032,6 +1016,11 @@ func (a *App) run(kind, id string, fn func(progress func(string, int)) error) er
 		err := fn(func(phase string, pct int) {
 			a.mu.Lock()
 			a.op.Phase, a.op.Pct = phase, pct
+			a.op.Got, a.op.Total, a.op.Speed = 0, 0, 0
+			if phase == "download" {
+				d := dlStats()
+				a.op.Got, a.op.Total, a.op.Speed = d.Got, d.Total, d.Speed
+			}
 			a.mu.Unlock()
 		})
 		a.mu.Lock()
