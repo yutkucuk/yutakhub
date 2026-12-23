@@ -144,31 +144,31 @@
       "review": "mods/lampwarden-x/review/index.html",
       "mod": {
         "name": "Oyun",
-        "version": "3.84.3",
+        "version": "3.84.4",
         "summary": {
           "en": "A night-time co-op action RPG in a low-poly cartoon style, for one to four players. Pick one of six heroes, cut through hordes, and shape your build from randomly rolled gear found in chests and the support gems you socket into your skills. Keep the Beacon standing for 15 nights as the enemies harden and four bosses come for it. Defences help, but the fighting is yours. Play online, or two at one computer in split screen; gamepad supported. English, with Turkish in the settings. Closed test: installing needs the Playtester role on the Discord server.",
           "tr": "Bir ile dört kişilik, gece geçen, low poly çizgi film tarzında bir co-op aksiyon RPG. Altı kahramandan birini seç, düşman sürülerini biç, sandıklardan çıkan rastgele özellikli ekipmanla ve destek taşlarıyla kendi build'ini kur. Feneri 15 gece boyunca ayakta tut; geceler ilerledikçe düşmanlar sertleşir ve dört patron gelir. Savunmalar yardımcı olur ama işi sen bitirirsin. Çevrim içi ya da aynı bilgisayarda bölünmüş ekranda iki kişi oynanır, gamepad desteklenir. Oyun İngilizce; Türkçe ayarlardan seçilir. Kapalı test: kurmak için Discord sunucusundaki Testçi rolü gerekir."
         },
         "notes": {
-          "en": "3.84.3: The game's logo and icon are redrawn in the new style; the logo shows while the game starts instead of an empty screen; the lantern in the main menu is new too. Nothing has changed in the fighting.",
-          "tr": "3.84.3: Oyunun logosu ve simgesi yeni tarzda baştan çizildi; oyun açılırken boş ekran yerine logo görünüyor; ana menüdeki fener de yenilendi. Dövüşte değişiklik yok."
+          "en": "3.84.4: Heroes now run smoothly and no longer disappear under effects in a crowd. READY, ice, pets and boss moves have new sounds. The effect on shocked enemies and the rabbit are remade. Cut-off cards, the shop and the notices are fixed.",
+          "tr": "3.84.4: Kahramanlar artık akıcı koşuyor ve kalabalıkta efektlerin altında kaybolmuyor. HAZIR'ın, buzun, evcil dostların ve patron hamlelerinin yeni sesleri var. Çarpılan düşmanların efekti ve tavşan baştan yapıldı. Kesilen kartlar, dükkân ve bildirimler düzeltildi."
         },
         "type": "extract",
         "detect": "Lampwarden.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.3/lampwarden-x-3.84.3.yhx",
-        "sha256": "b9bdba119c8de3806fbd08b72a8e4a13721baff54b684172604b7b9365ba9733",
-        "content": "433c11f9b9bdfe04b9f0ea08fd8f16e88fc26afd9e5eb4167714e2befbf49c6a",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.4/lampwarden-x-3.84.4.yhx",
+        "sha256": "d9ef2fc69f55f49c1d4965a5ab6bc0a8ce769ae9e463c27b9b759784d5a90a2e",
+        "content": "c1d08a34a9550a6e198d2bd6211757a76bc2d9b2d7d48ce8c7be8d7fed5550b6",
         "lock": {
-          "salt": "1d30997f763acd30830d4f0dd4b0b92f",
+          "salt": "21d23bd725dc0cb57d3412056cb36a91",
           "iter": 200000,
-          "check": "67f09b0d99e77bcd6762258455d3e035",
+          "check": "6a656ab6af581a1ea39c5a533c1da8b1",
           "auth": {
             "type": "discord",
             "client": "1573771637784973432",
             "endpoint": "https://erisim.yutkuc.uk/key"
           }
         },
-        "pck": "6321fd00aeb675617c1f2ef16377dfd9ebea6da68f3f62f7a58d4a681d74ef82"
+        "pck": "45909468f635863fbdf35ec8bd7c0dafc975590e37126ba3a75f9ab843e4466e"
       }
     },
     {
