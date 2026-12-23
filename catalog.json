@@ -144,31 +144,31 @@
       "review": "mods/lampwarden-x/review/index.html",
       "mod": {
         "name": "Oyun",
-        "version": "3.84.5",
+        "version": "3.84.6",
         "summary": {
           "en": "A night-time co-op action RPG in a low-poly cartoon style, for one to four players. Pick one of six heroes, cut through hordes, and shape your build from randomly rolled gear found in chests and the support gems you socket into your skills. Keep the Beacon standing for 15 nights as the enemies harden and four bosses come for it. Defences help, but the fighting is yours. Play online, or two at one computer in split screen; gamepad supported. English, with Turkish in the settings. Closed test: installing needs the Playtester role on the Discord server.",
           "tr": "Bir ile dört kişilik, gece geçen, low poly çizgi film tarzında bir co-op aksiyon RPG. Altı kahramandan birini seç, düşman sürülerini biç, sandıklardan çıkan rastgele özellikli ekipmanla ve destek taşlarıyla kendi build'ini kur. Feneri 15 gece boyunca ayakta tut; geceler ilerledikçe düşmanlar sertleşir ve dört patron gelir. Savunmalar yardımcı olur ama işi sen bitirirsin. Çevrim içi ya da aynı bilgisayarda bölünmüş ekranda iki kişi oynanır, gamepad desteklenir. Oyun İngilizce; Türkçe ayarlardan seçilir. Kapalı test: kurmak için Discord sunucusundaki Testçi rolü gerekir."
         },
         "notes": {
-          "en": "3.84.5: Playing alone, the heroes are now close in strength and hit elites, bosses and lone enemies harder. The kill sound is new, with no shrill ringing. Your hero is easier to find in a crowd. Names and Turkish descriptions are fixed.",
-          "tr": "3.84.5: Kahramanlar tek başına artık birbirine yakın güçte; seçkinlere, patronlara ve yalnız düşmanlara daha sert vuruyorlar. Öldürme sesi yenilendi, tiz çınlama yok. Kahramanın kalabalıkta daha kolay seçiliyor. İsimler ve Türkçe tanımlar düzeltildi."
+          "en": "3.84.6: Q abilities now grow with your level, and at level 20 every hero's Q evolves. In co-op, a player who is out of the run becomes a spectator and picks whom to watch. Notices during a fight are smaller, and pressing F when ready is easier to notice.",
+          "tr": "3.84.6: Q yetenekleri artık seviyenle güçleniyor ve 20. seviyede her kahramanınki evrimleşiyor. Eşli oyunda oyun dışı kalan oyuncu izleyici oluyor ve kimi izleyeceğini seçiyor. Dövüşte çıkan yazılar küçüldü, F ile hazır verme daha belirgin."
         },
         "type": "extract",
         "detect": "Lampwarden.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.5/lampwarden-x-3.84.5.yhx",
-        "sha256": "9588556e6e4d4453e42ce85af8aaf2f5276102da79a51066710c4dc61df7a325",
-        "content": "ba56d83a2e80b80ee6ad3a61d49fa00d6e5da906756a59ff198b060b36506482",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.6/lampwarden-x-3.84.6.yhx",
+        "sha256": "93af92ed3b9953e95a86115b6c18cbd8de22e0df648379649b90f4cf1ed673d5",
+        "content": "2940a57c7b80a27343f2f85f1183f91d954036221c71ce695d5bb5db4f2ed606",
         "lock": {
-          "salt": "46f4c124df636158fd233ae89bcad7d8",
+          "salt": "578e579b7281f2ece5b0b641a3b125b4",
           "iter": 200000,
-          "check": "ca4eced7291b6b342a3e007d16d8be9d",
+          "check": "5ca91da642136081c39b9469c3c01467",
           "auth": {
             "type": "discord",
             "client": "1573771637784973432",
             "endpoint": "https://erisim.yutkuc.uk/key"
           }
         },
-        "pck": "ebae81b3c695e1aec61729ed73b7896125499164be57b65d55b3aa82cddcd0e6"
+        "pck": "d4efd41ff8d9ebd8a7a559ee726579564166ea0cb7156017e0e5bfc9b06b511f"
       }
     },
     {
