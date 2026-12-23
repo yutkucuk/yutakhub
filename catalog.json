@@ -144,31 +144,31 @@
       "review": "mods/lampwarden-x/review/index.html",
       "mod": {
         "name": "Oyun",
-        "version": "3.84.0",
+        "version": "3.84.1",
         "summary": {
           "en": "A night-time, pixelated 3D co-op action RPG for one to four players. Pick one of six heroes, cut through hordes, and shape your build from randomly rolled gear found in chests and the support gems you socket into your skills. Keep the Beacon standing for 15 nights as the enemies harden and four bosses come for it. Defences help, but the fighting is yours. Play online, or two at one computer in split screen; gamepad supported. English, with Turkish in the settings. Closed test: installing needs the Playtester role on the Discord server.",
           "tr": "Bir ile dört kişilik, gece geçen, pikselli 3D bir co-op aksiyon RPG. Altı kahramandan birini seç, düşman sürülerini biç, sandıklardan çıkan rastgele özellikli ekipmanla ve destek taşlarıyla kendi build'ini kur. Feneri 15 gece boyunca ayakta tut; geceler ilerledikçe düşmanlar sertleşir ve dört patron gelir. Savunmalar yardımcı olur ama işi sen bitirirsin. Çevrim içi ya da aynı bilgisayarda bölünmüş ekranda iki kişi oynanır, gamepad desteklenir. Oyun İngilizce; Türkçe ayarlardan seçilir. Kapalı test: kurmak için Discord sunucusundaki Testçi rolü gerekir."
         },
         "notes": {
-          "en": "3.84.0: all six heroes redrawn (new bodies and outfits, skirts that bend with the legs, Hemlock's armour, Fathom's real link chain, Gale's longbow, Marrow casting by hand); own runs and living idles; hit-stop, boss footing bar with co-op sync, two-hero combos; soft low-fatigue sounds with chain sounds, no boss voices; richer map props; every 3.83.8 fix included.",
-          "tr": "3.84.0: altı kahraman baştan çizildi (yeni beden ve kıyafetler, bacakla bükülen etekler, Hemlock'un zırhı, Fathom'ın gerçek halkalı zinciri, Gale'in uzun yayı, Marrow'un eliyle büyüsü); kahramana özel koşu ve canlı bekleme duruşları; vuruş duraksaması, eşli oyunda eşitlenen boss denge çubuğu, iki kahramanlı combolar; yumuşak, yormayan sesler ve zincir sesleri, boss konuşmaları yok; haritalarda daha zengin süsler; 3.83.8 düzeltmelerinin hepsi dahil."
+          "en": "3.84.1: the game redrawn as low-poly cartoon anime; all six heroes have new looks, new animations and attacks that suit their weapons; four bosses remade; every Orien attack is new; a new map, the Midwinter Fair, and the other maps rebuilt; cartoon combat effects, simple attack warnings, harder sounds, new music and interface; Gale toned down, Hush and Hemlock stronger.",
+          "tr": "3.84.1: oyun low-poly, karikatürize anime tarzında baştan çizildi; altı kahramanın görünüşü ve bütün hareketleri yeni, silahlarına özgü saldırıları var; dört patron baştan yapıldı; Orien'in bütün saldırıları yeni; yeni harita Kış Panayırı, öteki haritalar baştan modellendi; çizgi film dövüş efektleri, sade saldırı uyarıları, daha sert sesler, yeni müzik ve arayüz; Gale dengelendi, Hush ve Hemlock güçlendi."
         },
         "type": "extract",
         "detect": "Lampwarden.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.0/lampwarden-x-3.84.0.yhx",
-        "sha256": "6959637d6869ba5aae5d3d2b41fbaeaa26a941ea072d50f864f45bc39bdf540e",
-        "content": "aa1e3f064ec1a26d4ba2231021044cead2c5452a688e10254aeabff5d358ca12",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.1/lampwarden-x-3.84.1.yhx",
+        "sha256": "3eba35e4c2ff65268117526708681cc91dd8e21bcf0b6af19171915de551a21a",
+        "content": "eec9ef18a8e4e7163323aeeb0811155d0d16caba559120d789f686e552c5fd3f",
         "lock": {
-          "salt": "85b680f5022ebdd53ed5a459be90d77a",
+          "salt": "dafb5883d7b2205268b431f0230cbcb8",
           "iter": 200000,
-          "check": "225a4803767df6a8b2791a7da5a50b2e",
+          "check": "ad93aa1ddde42df80e1a7597f29bcda3",
           "auth": {
             "type": "discord",
             "client": "1573771637784973432",
             "endpoint": "https://erisim.yutkuc.uk/key"
           }
         },
-        "pck": "99df7545eebcb949655a0719804b8d1ccdd51a9a6808bdbb0a1cd94941ec35e6"
+        "pck": "cf0f7ecb0e43cd22d00716b72babc803f0d4720ed9e3319269e4592e54dbb8b6"
       }
     },
     {
