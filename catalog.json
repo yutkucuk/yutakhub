@@ -144,31 +144,31 @@
       "review": "mods/lampwarden-x/review/index.html",
       "mod": {
         "name": "Oyun",
-        "version": "3.84.2",
+        "version": "3.84.3",
         "summary": {
           "en": "A night-time, pixelated 3D co-op action RPG for one to four players. Pick one of six heroes, cut through hordes, and shape your build from randomly rolled gear found in chests and the support gems you socket into your skills. Keep the Beacon standing for 15 nights as the enemies harden and four bosses come for it. Defences help, but the fighting is yours. Play online, or two at one computer in split screen; gamepad supported. English, with Turkish in the settings. Closed test: installing needs the Playtester role on the Discord server.",
           "tr": "Bir ile dört kişilik, gece geçen, pikselli 3D bir co-op aksiyon RPG. Altı kahramandan birini seç, düşman sürülerini biç, sandıklardan çıkan rastgele özellikli ekipmanla ve destek taşlarıyla kendi build'ini kur. Feneri 15 gece boyunca ayakta tut; geceler ilerledikçe düşmanlar sertleşir ve dört patron gelir. Savunmalar yardımcı olur ama işi sen bitirirsin. Çevrim içi ya da aynı bilgisayarda bölünmüş ekranda iki kişi oynanır, gamepad desteklenir. Oyun İngilizce; Türkçe ayarlardan seçilir. Kapalı test: kurmak için Discord sunucusundaki Testçi rolü gerekir."
         },
         "notes": {
-          "en": "3.84.2: Gale's jumping lightning is bold and jagged, shocked enemies twitch, and enemies killed while frozen break into pieces; the instruments are remade (electric guitar, bass guitar, drums, keyboard) with four new songs; Fathom's Breaker, keg and deck gun are new; every shot, Koan's gong and ice image, Hemlock's briars and mushrooms and dropped items are redrawn in the new style; damage and timing are unchanged.",
-          "tr": "3.84.2: Gale'in seken şimşekleri belirgin, çarpılan düşman titriyor, donarken ölen düşman parçalara ayrılıyor; çalgılar baştan yapıldı (elektro gitar, bas gitar, bateri, klavye) ve dört yeni şarkı geldi; Fathom'ın Kırılan Dalga'sı, fıçısı ve topu yeni; bütün mermiler, Koan'ın gongu ve buz sureti, Hemlock'un dikenleri ve mantarları, yere düşen eşyalar yeni tarzda çizildi; hasarlar ve süreler aynı."
+          "en": "3.84.3: The game's logo and icon are redrawn in the new style; the logo shows while the game starts instead of an empty screen; the lantern in the main menu is new too. Nothing has changed in the fighting.",
+          "tr": "3.84.3: Oyunun logosu ve simgesi yeni tarzda baştan çizildi; oyun açılırken boş ekran yerine logo görünüyor; ana menüdeki fener de yenilendi. Dövüşte değişiklik yok."
         },
         "type": "extract",
         "detect": "Lampwarden.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.2/lampwarden-x-3.84.2.yhx",
-        "sha256": "75030c7e1bd2657e3dd3b9e6292af1780e9e42dc58a6d2b3bfc7855c7aec7cd4",
-        "content": "67175c55f05eec4b72a283e146dd67f144e2f953439a925ba1d6ed90911d41dc",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.3/lampwarden-x-3.84.3.yhx",
+        "sha256": "b9bdba119c8de3806fbd08b72a8e4a13721baff54b684172604b7b9365ba9733",
+        "content": "433c11f9b9bdfe04b9f0ea08fd8f16e88fc26afd9e5eb4167714e2befbf49c6a",
         "lock": {
-          "salt": "dbead6b9ef3c55beaa48d3a566114cdc",
+          "salt": "1d30997f763acd30830d4f0dd4b0b92f",
           "iter": 200000,
-          "check": "78beccbe7768d399927d74e3cc633508",
+          "check": "67f09b0d99e77bcd6762258455d3e035",
           "auth": {
             "type": "discord",
             "client": "1573771637784973432",
             "endpoint": "https://erisim.yutkuc.uk/key"
           }
         },
-        "pck": "916a3af6fa1218cac013368a0ce0d2d354c8a90acfda5d117d1beb3e0d76a907"
+        "pck": "6321fd00aeb675617c1f2ef16377dfd9ebea6da68f3f62f7a58d4a681d74ef82"
       }
     },
     {
