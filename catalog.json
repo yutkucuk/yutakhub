@@ -144,31 +144,31 @@
       "review": "mods/lampwarden-x/review/index.html",
       "mod": {
         "name": "Oyun",
-        "version": "3.84.4",
+        "version": "3.84.5",
         "summary": {
           "en": "A night-time co-op action RPG in a low-poly cartoon style, for one to four players. Pick one of six heroes, cut through hordes, and shape your build from randomly rolled gear found in chests and the support gems you socket into your skills. Keep the Beacon standing for 15 nights as the enemies harden and four bosses come for it. Defences help, but the fighting is yours. Play online, or two at one computer in split screen; gamepad supported. English, with Turkish in the settings. Closed test: installing needs the Playtester role on the Discord server.",
           "tr": "Bir ile dört kişilik, gece geçen, low poly çizgi film tarzında bir co-op aksiyon RPG. Altı kahramandan birini seç, düşman sürülerini biç, sandıklardan çıkan rastgele özellikli ekipmanla ve destek taşlarıyla kendi build'ini kur. Feneri 15 gece boyunca ayakta tut; geceler ilerledikçe düşmanlar sertleşir ve dört patron gelir. Savunmalar yardımcı olur ama işi sen bitirirsin. Çevrim içi ya da aynı bilgisayarda bölünmüş ekranda iki kişi oynanır, gamepad desteklenir. Oyun İngilizce; Türkçe ayarlardan seçilir. Kapalı test: kurmak için Discord sunucusundaki Testçi rolü gerekir."
         },
         "notes": {
-          "en": "3.84.4: Heroes now run smoothly and no longer disappear under effects in a crowd. READY, ice, pets and boss moves have new sounds. The effect on shocked enemies and the rabbit are remade. Cut-off cards, the shop and the notices are fixed.",
-          "tr": "3.84.4: Kahramanlar artık akıcı koşuyor ve kalabalıkta efektlerin altında kaybolmuyor. HAZIR'ın, buzun, evcil dostların ve patron hamlelerinin yeni sesleri var. Çarpılan düşmanların efekti ve tavşan baştan yapıldı. Kesilen kartlar, dükkân ve bildirimler düzeltildi."
+          "en": "3.84.5: Playing alone, the heroes are now close in strength and hit elites, bosses and lone enemies harder. The kill sound is new, with no shrill ringing. Your hero is easier to find in a crowd. Names and Turkish descriptions are fixed.",
+          "tr": "3.84.5: Kahramanlar tek başına artık birbirine yakın güçte; seçkinlere, patronlara ve yalnız düşmanlara daha sert vuruyorlar. Öldürme sesi yenilendi, tiz çınlama yok. Kahramanın kalabalıkta daha kolay seçiliyor. İsimler ve Türkçe tanımlar düzeltildi."
         },
         "type": "extract",
         "detect": "Lampwarden.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.4/lampwarden-x-3.84.4.yhx",
-        "sha256": "d9ef2fc69f55f49c1d4965a5ab6bc0a8ce769ae9e463c27b9b759784d5a90a2e",
-        "content": "c1d08a34a9550a6e198d2bd6211757a76bc2d9b2d7d48ce8c7be8d7fed5550b6",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.5/lampwarden-x-3.84.5.yhx",
+        "sha256": "9588556e6e4d4453e42ce85af8aaf2f5276102da79a51066710c4dc61df7a325",
+        "content": "ba56d83a2e80b80ee6ad3a61d49fa00d6e5da906756a59ff198b060b36506482",
         "lock": {
-          "salt": "21d23bd725dc0cb57d3412056cb36a91",
+          "salt": "46f4c124df636158fd233ae89bcad7d8",
           "iter": 200000,
-          "check": "6a656ab6af581a1ea39c5a533c1da8b1",
+          "check": "ca4eced7291b6b342a3e007d16d8be9d",
           "auth": {
             "type": "discord",
             "client": "1573771637784973432",
             "endpoint": "https://erisim.yutkuc.uk/key"
           }
         },
-        "pck": "45909468f635863fbdf35ec8bd7c0dafc975590e37126ba3a75f9ab843e4466e"
+        "pck": "ebae81b3c695e1aec61729ed73b7896125499164be57b65d55b3aa82cddcd0e6"
       }
     },
     {
