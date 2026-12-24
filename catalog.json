@@ -144,31 +144,31 @@
       "review": "mods/lampwarden-x/review/index.html",
       "mod": {
         "name": "Oyun",
-        "version": "3.84.12",
+        "version": "3.84.13",
         "summary": {
           "en": "A night-time co-op action RPG in a low-poly cartoon style, for one to four players. Pick one of six heroes, cut through hordes, and shape your build from randomly rolled gear found in chests and the support gems you socket into your skills. Keep the Beacon standing for 15 nights as the enemies harden and four bosses come for it. Defences help, but the fighting is yours. Play online, or two at one computer in split screen; gamepad supported. English, with Turkish in the settings. Closed test: installing needs the Playtester role on the Discord server.",
           "tr": "Bir ile dört kişilik, gece geçen, low poly çizgi film tarzında bir co-op aksiyon RPG. Altı kahramandan birini seç, düşman sürülerini biç, sandıklardan çıkan rastgele özellikli ekipmanla ve destek taşlarıyla kendi build'ini kur. Feneri 15 gece boyunca ayakta tut; geceler ilerledikçe düşmanlar sertleşir ve dört patron gelir. Savunmalar yardımcı olur ama işi sen bitirirsin. Çevrim içi ya da aynı bilgisayarda bölünmüş ekranda iki kişi oynanır, gamepad desteklenir. Oyun İngilizce; Türkçe ayarlardan seçilir. Kapalı test: kurmak için Discord sunucusundaki Testçi rolü gerekir."
         },
         "notes": {
-          "en": "3.84.12: Every creature strikes with its own weapon, and elites have thin marks instead of the thick ring. Bosses no longer lose a huge part of their health when the balance bar fills, nor leap at you from very far away.",
-          "tr": "3.84.12: Her mob artık kendi silahıyla vuruyor, elitlerin kalın çemberi yerine ince işaretler geldi. Bossların denge çubuğu dolunca canları bir anda erimiyor, çok uzaktan üstüne atlamıyorlar."
+          "en": "3.84.13: Every kind of creature comes at you its own way. Shades walk in bands, runners come in from the side, phantoms go for your back, and those who shoot hide behind the armoured ones.",
+          "tr": "3.84.13: Her mob türü sana kendi yolundan geliyor. Gölgeler grup hâlinde yürüyor, koşucular yandan giriyor, hayaletler arkana dolanıyor, menzilliler zırhlıların arkasına saklanıyor."
         },
         "type": "extract",
         "detect": "Lampwarden.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.12/lampwarden-x-3.84.12.yhx",
-        "sha256": "10912e79c1a4e4bd17f51270228de5db959d8086314e673ac5ec9399352d0a2a",
-        "content": "0bcd23eb849bd2d846bb36f9436f8f73d6677b2cbee18c6b61c628b5bdc591b9",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.13/lampwarden-x-3.84.13.yhx",
+        "sha256": "66ce4df0415d2871c5ad95205559df33b0d3ca02cb3086261e4cb002ed024dc8",
+        "content": "fc6e03a0c1b41d8416b2911c4760c73ed1ffe4ab82655f91d295915ed8aa2e64",
         "lock": {
-          "salt": "acf98126392046da3d100dbe453a5f0d",
+          "salt": "becbf0a907f937b5351521d0e9922739",
           "iter": 200000,
-          "check": "2a8fcf2ff1d828479c7c8d03cfdf8eac",
+          "check": "7cfc26788424477558745a09ad5f9ee6",
           "auth": {
             "type": "discord",
             "client": "1573771637784973432",
             "endpoint": "https://erisim.yutkuc.uk/key"
           }
         },
-        "pck": "d55b48264ed5d704d2924179789ad99c290d2f5723ca4b9ac84bba8a269b2796"
+        "pck": "f35df24e3e5ebbc394bd3ff02adf00bd95e0c3e78d092d09f8583948bcaf227c"
       }
     },
     {
