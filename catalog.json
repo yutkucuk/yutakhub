@@ -144,31 +144,31 @@
       "review": "mods/lampwarden-x/review/index.html",
       "mod": {
         "name": "Oyun",
-        "version": "3.84.8",
+        "version": "3.84.9",
         "summary": {
           "en": "A night-time co-op action RPG in a low-poly cartoon style, for one to four players. Pick one of six heroes, cut through hordes, and shape your build from randomly rolled gear found in chests and the support gems you socket into your skills. Keep the Beacon standing for 15 nights as the enemies harden and four bosses come for it. Defences help, but the fighting is yours. Play online, or two at one computer in split screen; gamepad supported. English, with Turkish in the settings. Closed test: installing needs the Playtester role on the Discord server.",
           "tr": "Bir ile dört kişilik, gece geçen, low poly çizgi film tarzında bir co-op aksiyon RPG. Altı kahramandan birini seç, düşman sürülerini biç, sandıklardan çıkan rastgele özellikli ekipmanla ve destek taşlarıyla kendi build'ini kur. Feneri 15 gece boyunca ayakta tut; geceler ilerledikçe düşmanlar sertleşir ve dört patron gelir. Savunmalar yardımcı olur ama işi sen bitirirsin. Çevrim içi ya da aynı bilgisayarda bölünmüş ekranda iki kişi oynanır, gamepad desteklenir. Oyun İngilizce; Türkçe ayarlardan seçilir. Kapalı test: kurmak için Discord sunucusundaki Testçi rolü gerekir."
         },
         "notes": {
-          "en": "3.84.8: One More Night. The story of the game is written anew. A teller speaks between the nights, every hero has a story and a last line of their own, and the Guide has 43 story pages that open as you play.",
-          "tr": "3.84.8: Bir Gece Daha. Oyunun hikâyesi baştan yazıldı. Geceler arasında bir anlatıcı, her kahramanın kendi hikâyesi ve kendi son satırı var. Rehber'de oynadıkça açılan 43 hikâye sayfası var."
+          "en": "3.84.9: The King, Orien and Hemlock. The Unlit King has a black sword that swallows the light. Orien's three forms, attack set pieces and door-shaped warnings are made anew. Hemlock's sickles are now two crows.",
+          "tr": "3.84.9: Kral, Orien ve Hemlock. Sönmüş Kral'ın ışığı yutan kara bir kılıcı var. Orien'in üç biçimi, saldırı sahneleri ve kapı biçimindeki uyarıları baştan yapıldı. Hemlock'un orakları artık iki karga."
         },
         "type": "extract",
         "detect": "Lampwarden.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.8/lampwarden-x-3.84.8.yhx",
-        "sha256": "5b686867a24055fba3a5de7f061fdcadd4a45d970aec1075aa5502e1e11559d1",
-        "content": "8b4e41a664f4cc80b1cd3fddf374846cca73f25677bddc11f7006e2beef7d923",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.9/lampwarden-x-3.84.9.yhx",
+        "sha256": "2cf4f7b97e6ba0a6ca9c645d44ec8c622442da8b0310a972fdc5be63aa374932",
+        "content": "4a7452bed44c9c23c4f8ffca5a2addcbc72c6c0f657bf68ec844defabf26b0dc",
         "lock": {
-          "salt": "b8ab677775b32d77d7fdbfcba18c9b5a",
+          "salt": "4c36b3ed87d7729746c0f2950d4e2ee3",
           "iter": 200000,
-          "check": "53257f15c5a1fe36012eec0b3e6ff185",
+          "check": "f3d3aacdf5a849495394d29e8be3ad6d",
           "auth": {
             "type": "discord",
             "client": "1573771637784973432",
             "endpoint": "https://erisim.yutkuc.uk/key"
           }
         },
-        "pck": "e6559e4b601fc1af52fbc4d8d31fc31c44f1804458f16d007cfaf1432f0857b7"
+        "pck": "0d7d702833c2ca211cd11f340edc98e272c380c9f4e05fa7724d79a3b43d96ae"
       }
     },
     {
