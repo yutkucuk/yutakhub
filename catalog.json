@@ -144,31 +144,31 @@
       "review": "mods/lampwarden-x/review/index.html",
       "mod": {
         "name": "Oyun",
-        "version": "3.84.6",
+        "version": "3.84.7",
         "summary": {
           "en": "A night-time co-op action RPG in a low-poly cartoon style, for one to four players. Pick one of six heroes, cut through hordes, and shape your build from randomly rolled gear found in chests and the support gems you socket into your skills. Keep the Beacon standing for 15 nights as the enemies harden and four bosses come for it. Defences help, but the fighting is yours. Play online, or two at one computer in split screen; gamepad supported. English, with Turkish in the settings. Closed test: installing needs the Playtester role on the Discord server.",
           "tr": "Bir ile dört kişilik, gece geçen, low poly çizgi film tarzında bir co-op aksiyon RPG. Altı kahramandan birini seç, düşman sürülerini biç, sandıklardan çıkan rastgele özellikli ekipmanla ve destek taşlarıyla kendi build'ini kur. Feneri 15 gece boyunca ayakta tut; geceler ilerledikçe düşmanlar sertleşir ve dört patron gelir. Savunmalar yardımcı olur ama işi sen bitirirsin. Çevrim içi ya da aynı bilgisayarda bölünmüş ekranda iki kişi oynanır, gamepad desteklenir. Oyun İngilizce; Türkçe ayarlardan seçilir. Kapalı test: kurmak için Discord sunucusundaki Testçi rolü gerekir."
         },
         "notes": {
-          "en": "3.84.6: Q abilities now grow with your level, and at level 20 every hero's Q evolves. In co-op, a player who is out of the run becomes a spectator and picks whom to watch. Notices during a fight are smaller, and pressing F when ready is easier to notice.",
-          "tr": "3.84.6: Q yetenekleri artık seviyenle güçleniyor ve 20. seviyede her kahramanınki evrimleşiyor. Eşli oyunda oyun dışı kalan oyuncu izleyici oluyor ve kimi izleyeceğini seçiyor. Dövüşte çıkan yazılar küçüldü, F ile hazır verme daha belirgin."
+          "en": "3.84.7: Every hero has a walk of their own and movement is smoother. The hero screen has new poses. All skill effects are redrawn, and overlapping pools merge into one. Hemlock's Death Caps are now grinning bottles of poison: Nasty Surprises.",
+          "tr": "3.84.7: Her kahramanın kendine özgü bir yürüyüşü var, hareketler daha akıcı. Kahraman seçme ekranında yeni duruşlar var. Bütün beceri efektleri yeniden çizildi, üst üste gelen göller birleşiyor. Hemlock'un Köygöçüren'i artık sırıtan zehir şişeleri: Tatsız Sürpriz."
         },
         "type": "extract",
         "detect": "Lampwarden.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.6/lampwarden-x-3.84.6.yhx",
-        "sha256": "93af92ed3b9953e95a86115b6c18cbd8de22e0df648379649b90f4cf1ed673d5",
-        "content": "2940a57c7b80a27343f2f85f1183f91d954036221c71ce695d5bb5db4f2ed606",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.7/lampwarden-x-3.84.7.yhx",
+        "sha256": "22c4cee1d8a6a9b8bd3d51b0d143a50ff6c781115e5a49a7f33e48ba1da5e75d",
+        "content": "e58749ea0cb174de21c4a536179c38859d4aaa2a2ea4cd36f0306a7c1410a33b",
         "lock": {
-          "salt": "578e579b7281f2ece5b0b641a3b125b4",
+          "salt": "497898f09c03f9b841b3167c7751a676",
           "iter": 200000,
-          "check": "5ca91da642136081c39b9469c3c01467",
+          "check": "977b791e57c411c59555e1dbd345b157",
           "auth": {
             "type": "discord",
             "client": "1573771637784973432",
             "endpoint": "https://erisim.yutkuc.uk/key"
           }
         },
-        "pck": "d4efd41ff8d9ebd8a7a559ee726579564166ea0cb7156017e0e5bfc9b06b511f"
+        "pck": "3c159ce2144eaab70159fae39b84fd00ea829c073ce6248eef02c3c7047bd3f7"
       }
     },
     {
