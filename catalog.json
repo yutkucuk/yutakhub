@@ -144,31 +144,31 @@
       "review": "mods/lampwarden-x/review/index.html",
       "mod": {
         "name": "Oyun",
-        "version": "3.84.9",
+        "version": "3.84.10",
         "summary": {
           "en": "A night-time co-op action RPG in a low-poly cartoon style, for one to four players. Pick one of six heroes, cut through hordes, and shape your build from randomly rolled gear found in chests and the support gems you socket into your skills. Keep the Beacon standing for 15 nights as the enemies harden and four bosses come for it. Defences help, but the fighting is yours. Play online, or two at one computer in split screen; gamepad supported. English, with Turkish in the settings. Closed test: installing needs the Playtester role on the Discord server.",
           "tr": "Bir ile dört kişilik, gece geçen, low poly çizgi film tarzında bir co-op aksiyon RPG. Altı kahramandan birini seç, düşman sürülerini biç, sandıklardan çıkan rastgele özellikli ekipmanla ve destek taşlarıyla kendi build'ini kur. Feneri 15 gece boyunca ayakta tut; geceler ilerledikçe düşmanlar sertleşir ve dört patron gelir. Savunmalar yardımcı olur ama işi sen bitirirsin. Çevrim içi ya da aynı bilgisayarda bölünmüş ekranda iki kişi oynanır, gamepad desteklenir. Oyun İngilizce; Türkçe ayarlardan seçilir. Kapalı test: kurmak için Discord sunucusundaki Testçi rolü gerekir."
         },
         "notes": {
-          "en": "3.84.9: The King, Orien and Hemlock. The Unlit King has a black sword that swallows the light. Orien's three forms, attack set pieces and door-shaped warnings are made anew. Hemlock's sickles are now two crows.",
-          "tr": "3.84.9: Kral, Orien ve Hemlock. Sönmüş Kral'ın ışığı yutan kara bir kılıcı var. Orien'in üç biçimi, saldırı sahneleri ve kapı biçimindeki uyarıları baştan yapıldı. Hemlock'un orakları artık iki karga."
+          "en": "3.84.10: The Unlit King's mantle moves like cloth and his attack warnings are black holes in the ground. The places bosses send you to are drawn anew, and Maren's waves can be seen from afar. The King's three cuts are fixed.",
+          "tr": "3.84.10: Sönmüş Kral'ın pelerini kumaş gibi hareket ediyor, saldırı uyarıları yerde açılan kara delikler. Bossların görev yerleri yeniden çizildi, Maren'in dalgaları uzaktan görülüyor. Kral'ın üçlü kesiği düzeltildi."
         },
         "type": "extract",
         "detect": "Lampwarden.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.9/lampwarden-x-3.84.9.yhx",
-        "sha256": "2cf4f7b97e6ba0a6ca9c645d44ec8c622442da8b0310a972fdc5be63aa374932",
-        "content": "4a7452bed44c9c23c4f8ffca5a2addcbc72c6c0f657bf68ec844defabf26b0dc",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.10/lampwarden-x-3.84.10.yhx",
+        "sha256": "ce55184a075b5a039b4ece1ae09d6c2728b156950913a7421a374892e42418b0",
+        "content": "b3472e8ad2fddadc19633e4bd1d13775c7dd3664982d965d005c4b328d2d393f",
         "lock": {
-          "salt": "4c36b3ed87d7729746c0f2950d4e2ee3",
+          "salt": "cfb4e91377ad5502b010f2f4a3d4fd68",
           "iter": 200000,
-          "check": "f3d3aacdf5a849495394d29e8be3ad6d",
+          "check": "bf331cc8b19ab74dc5f96f7b29d3129d",
           "auth": {
             "type": "discord",
             "client": "1573771637784973432",
             "endpoint": "https://erisim.yutkuc.uk/key"
           }
         },
-        "pck": "0d7d702833c2ca211cd11f340edc98e272c380c9f4e05fa7724d79a3b43d96ae"
+        "pck": "c97a425ab14f1b5c015d29c3c3593f4b461a3b05862a08d1f3498e2b76b7ba56"
       }
     },
     {
