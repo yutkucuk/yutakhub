@@ -144,31 +144,31 @@
       "review": "mods/lampwarden-x/review/index.html",
       "mod": {
         "name": "Oyun",
-        "version": "3.84.10",
+        "version": "3.84.11",
         "summary": {
           "en": "A night-time co-op action RPG in a low-poly cartoon style, for one to four players. Pick one of six heroes, cut through hordes, and shape your build from randomly rolled gear found in chests and the support gems you socket into your skills. Keep the Beacon standing for 15 nights as the enemies harden and four bosses come for it. Defences help, but the fighting is yours. Play online, or two at one computer in split screen; gamepad supported. English, with Turkish in the settings. Closed test: installing needs the Playtester role on the Discord server.",
           "tr": "Bir ile dört kişilik, gece geçen, low poly çizgi film tarzında bir co-op aksiyon RPG. Altı kahramandan birini seç, düşman sürülerini biç, sandıklardan çıkan rastgele özellikli ekipmanla ve destek taşlarıyla kendi build'ini kur. Feneri 15 gece boyunca ayakta tut; geceler ilerledikçe düşmanlar sertleşir ve dört patron gelir. Savunmalar yardımcı olur ama işi sen bitirirsin. Çevrim içi ya da aynı bilgisayarda bölünmüş ekranda iki kişi oynanır, gamepad desteklenir. Oyun İngilizce; Türkçe ayarlardan seçilir. Kapalı test: kurmak için Discord sunucusundaki Testçi rolü gerekir."
         },
         "notes": {
-          "en": "3.84.10: The Unlit King's mantle moves like cloth and his attack warnings are black holes in the ground. The places bosses send you to are drawn anew, and Maren's waves can be seen from afar. The King's three cuts are fixed.",
-          "tr": "3.84.10: Sönmüş Kral'ın pelerini kumaş gibi hareket ediyor, saldırı uyarıları yerde açılan kara delikler. Bossların görev yerleri yeniden çizildi, Maren'in dalgaları uzaktan görülüyor. Kral'ın üçlü kesiği düzeltildi."
+          "en": "3.84.11: The spreading waves of Maren and the Unlit King run out over the ground the way they used to. Maren's wave is now a strong blue, easy to see coming.",
+          "tr": "3.84.11: Maren'in ve Sönmüş Kral'ın yayılan dalgaları eskisi gibi yerde açılıyor. Maren'in dalgası artık canlı mavi, gelişi kolayca görülüyor."
         },
         "type": "extract",
         "detect": "Lampwarden.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.10/lampwarden-x-3.84.10.yhx",
-        "sha256": "ce55184a075b5a039b4ece1ae09d6c2728b156950913a7421a374892e42418b0",
-        "content": "b3472e8ad2fddadc19633e4bd1d13775c7dd3664982d965d005c4b328d2d393f",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.11/lampwarden-x-3.84.11.yhx",
+        "sha256": "2dd54e9396656079ae0f48daa1bb5ec4cf503761b6945aff2789c9f171281af3",
+        "content": "e4f90f07c0c43dfe7628305a0e7f6308dee251526968f45cb437ce155bf3dd33",
         "lock": {
-          "salt": "cfb4e91377ad5502b010f2f4a3d4fd68",
+          "salt": "ecdc1323d04edb71964bb338607f0156",
           "iter": 200000,
-          "check": "bf331cc8b19ab74dc5f96f7b29d3129d",
+          "check": "7d8fa26e391a20c2f2066a68b6feeb0c",
           "auth": {
             "type": "discord",
             "client": "1573771637784973432",
             "endpoint": "https://erisim.yutkuc.uk/key"
           }
         },
-        "pck": "c97a425ab14f1b5c015d29c3c3593f4b461a3b05862a08d1f3498e2b76b7ba56"
+        "pck": "e781fe42003b4d9c5aa051f39e62c58644767f4887eb3285e74cea27b7f8f22a"
       }
     },
     {
