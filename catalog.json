@@ -144,31 +144,31 @@
       "review": "mods/lampwarden-x/review/index.html",
       "mod": {
         "name": "Oyun",
-        "version": "3.84.7",
+        "version": "3.84.8",
         "summary": {
           "en": "A night-time co-op action RPG in a low-poly cartoon style, for one to four players. Pick one of six heroes, cut through hordes, and shape your build from randomly rolled gear found in chests and the support gems you socket into your skills. Keep the Beacon standing for 15 nights as the enemies harden and four bosses come for it. Defences help, but the fighting is yours. Play online, or two at one computer in split screen; gamepad supported. English, with Turkish in the settings. Closed test: installing needs the Playtester role on the Discord server.",
           "tr": "Bir ile dört kişilik, gece geçen, low poly çizgi film tarzında bir co-op aksiyon RPG. Altı kahramandan birini seç, düşman sürülerini biç, sandıklardan çıkan rastgele özellikli ekipmanla ve destek taşlarıyla kendi build'ini kur. Feneri 15 gece boyunca ayakta tut; geceler ilerledikçe düşmanlar sertleşir ve dört patron gelir. Savunmalar yardımcı olur ama işi sen bitirirsin. Çevrim içi ya da aynı bilgisayarda bölünmüş ekranda iki kişi oynanır, gamepad desteklenir. Oyun İngilizce; Türkçe ayarlardan seçilir. Kapalı test: kurmak için Discord sunucusundaki Testçi rolü gerekir."
         },
         "notes": {
-          "en": "3.84.7: Every hero has a walk of their own and movement is smoother. The hero screen has new poses. All skill effects are redrawn, and overlapping pools merge into one. Hemlock's Death Caps are now grinning bottles of poison: Nasty Surprises.",
-          "tr": "3.84.7: Her kahramanın kendine özgü bir yürüyüşü var, hareketler daha akıcı. Kahraman seçme ekranında yeni duruşlar var. Bütün beceri efektleri yeniden çizildi, üst üste gelen göller birleşiyor. Hemlock'un Köygöçüren'i artık sırıtan zehir şişeleri: Tatsız Sürpriz."
+          "en": "3.84.8: One More Night. The story of the game is written anew. A teller speaks between the nights, every hero has a story and a last line of their own, and the Guide has 43 story pages that open as you play.",
+          "tr": "3.84.8: Bir Gece Daha. Oyunun hikâyesi baştan yazıldı. Geceler arasında bir anlatıcı, her kahramanın kendi hikâyesi ve kendi son satırı var. Rehber'de oynadıkça açılan 43 hikâye sayfası var."
         },
         "type": "extract",
         "detect": "Lampwarden.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.7/lampwarden-x-3.84.7.yhx",
-        "sha256": "22c4cee1d8a6a9b8bd3d51b0d143a50ff6c781115e5a49a7f33e48ba1da5e75d",
-        "content": "e58749ea0cb174de21c4a536179c38859d4aaa2a2ea4cd36f0306a7c1410a33b",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.8/lampwarden-x-3.84.8.yhx",
+        "sha256": "5b686867a24055fba3a5de7f061fdcadd4a45d970aec1075aa5502e1e11559d1",
+        "content": "8b4e41a664f4cc80b1cd3fddf374846cca73f25677bddc11f7006e2beef7d923",
         "lock": {
-          "salt": "497898f09c03f9b841b3167c7751a676",
+          "salt": "b8ab677775b32d77d7fdbfcba18c9b5a",
           "iter": 200000,
-          "check": "977b791e57c411c59555e1dbd345b157",
+          "check": "53257f15c5a1fe36012eec0b3e6ff185",
           "auth": {
             "type": "discord",
             "client": "1573771637784973432",
             "endpoint": "https://erisim.yutkuc.uk/key"
           }
         },
-        "pck": "3c159ce2144eaab70159fae39b84fd00ea829c073ce6248eef02c3c7047bd3f7"
+        "pck": "e6559e4b601fc1af52fbc4d8d31fc31c44f1804458f16d007cfaf1432f0857b7"
       }
     },
     {
