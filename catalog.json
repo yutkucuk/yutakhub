@@ -144,31 +144,31 @@
       "review": "mods/lampwarden-x/review/index.html",
       "mod": {
         "name": "Oyun",
-        "version": "3.84.13",
+        "version": "3.84.14",
         "summary": {
           "en": "A night-time co-op action RPG in a low-poly cartoon style, for one to four players. Pick one of six heroes, cut through hordes, and shape your build from randomly rolled gear found in chests and the support gems you socket into your skills. Keep the Beacon standing for 15 nights as the enemies harden and four bosses come for it. Defences help, but the fighting is yours. Play online, or two at one computer in split screen; gamepad supported. English, with Turkish in the settings. Closed test: installing needs the Playtester role on the Discord server.",
           "tr": "Bir ile dört kişilik, gece geçen, low poly çizgi film tarzında bir co-op aksiyon RPG. Altı kahramandan birini seç, düşman sürülerini biç, sandıklardan çıkan rastgele özellikli ekipmanla ve destek taşlarıyla kendi build'ini kur. Feneri 15 gece boyunca ayakta tut; geceler ilerledikçe düşmanlar sertleşir ve dört patron gelir. Savunmalar yardımcı olur ama işi sen bitirirsin. Çevrim içi ya da aynı bilgisayarda bölünmüş ekranda iki kişi oynanır, gamepad desteklenir. Oyun İngilizce; Türkçe ayarlardan seçilir. Kapalı test: kurmak için Discord sunucusundaki Testçi rolü gerekir."
         },
         "notes": {
-          "en": "3.84.13: Every kind of creature comes at you its own way. Shades walk in bands, runners come in from the side, phantoms go for your back, and those who shoot hide behind the armoured ones.",
-          "tr": "3.84.13: Her mob türü sana kendi yolundan geliyor. Gölgeler grup hâlinde yürüyor, koşucular yandan giriyor, hayaletler arkana dolanıyor, menzilliler zırhlıların arkasına saklanıyor."
+          "en": "3.84.14: Orien's second and third forms are rebuilt. Ten new pieces of music and more than a hundred new sounds. Bosses come to you first, each with its own music. Gale's Frost Fan bursts out of the ground.",
+          "tr": "3.84.14: Orien'in ikinci ve üçüncü hâli baştan kuruldu. On yeni müzik ve yüzden fazla yeni ses var. Bosslar önce yanına geliyor, her biri kendi müziğiyle. Gale'in Buz Yelpazesi yerden fışkırıyor."
         },
         "type": "extract",
         "detect": "Lampwarden.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.13/lampwarden-x-3.84.13.yhx",
-        "sha256": "66ce4df0415d2871c5ad95205559df33b0d3ca02cb3086261e4cb002ed024dc8",
-        "content": "fc6e03a0c1b41d8416b2911c4760c73ed1ffe4ab82655f91d295915ed8aa2e64",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.14/lampwarden-x-3.84.14.yhx",
+        "sha256": "f83317f3bbda17a923ef159f927acef6e728b4ad0fdccd81a9aa7bdbce21b8d8",
+        "content": "fbd5d458d54b106bd17deefa7aec974fc5a121d0607f5e853638c02de93386aa",
         "lock": {
-          "salt": "becbf0a907f937b5351521d0e9922739",
+          "salt": "7829fdd5c1c211ea879dc03d664c0373",
           "iter": 200000,
-          "check": "7cfc26788424477558745a09ad5f9ee6",
+          "check": "9152b92ecd9814a2d8ecbca38356b4ed",
           "auth": {
             "type": "discord",
             "client": "1573771637784973432",
             "endpoint": "https://erisim.yutkuc.uk/key"
           }
         },
-        "pck": "f35df24e3e5ebbc394bd3ff02adf00bd95e0c3e78d092d09f8583948bcaf227c"
+        "pck": "de33d2f2d32805b552bdb64349d26e991d417fed51b53c72dddb13270e7bdff9"
       }
     },
     {
