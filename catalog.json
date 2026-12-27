@@ -144,31 +144,31 @@
       "review": "mods/lampwarden-x/review/index.html",
       "mod": {
         "name": "Oyun",
-        "version": "3.84.14",
+        "version": "3.84.15",
         "summary": {
           "en": "A night-time co-op action RPG in a low-poly cartoon style, for one to four players. Pick one of six heroes, cut through hordes, and shape your build from randomly rolled gear found in chests and the support gems you socket into your skills. Keep the Beacon standing for 15 nights as the enemies harden and four bosses come for it. Defences help, but the fighting is yours. Play online, or two at one computer in split screen; gamepad supported. English, with Turkish in the settings. Closed test: installing needs the Playtester role on the Discord server.",
           "tr": "Bir ile dört kişilik, gece geçen, low poly çizgi film tarzında bir co-op aksiyon RPG. Altı kahramandan birini seç, düşman sürülerini biç, sandıklardan çıkan rastgele özellikli ekipmanla ve destek taşlarıyla kendi build'ini kur. Feneri 15 gece boyunca ayakta tut; geceler ilerledikçe düşmanlar sertleşir ve dört patron gelir. Savunmalar yardımcı olur ama işi sen bitirirsin. Çevrim içi ya da aynı bilgisayarda bölünmüş ekranda iki kişi oynanır, gamepad desteklenir. Oyun İngilizce; Türkçe ayarlardan seçilir. Kapalı test: kurmak için Discord sunucusundaki Testçi rolü gerekir."
         },
         "notes": {
-          "en": "3.84.14: Orien's second and third forms are rebuilt. Ten new pieces of music and more than a hundred new sounds. Bosses come to you first, each with its own music. Gale's Frost Fan bursts out of the ground.",
-          "tr": "3.84.14: Orien'in ikinci ve üçüncü hâli baştan kuruldu. On yeni müzik ve yüzden fazla yeni ses var. Bosslar önce yanına geliyor, her biri kendi müziğiyle. Gale'in Buz Yelpazesi yerden fışkırıyor."
+          "en": "3.84.15: The music before a wave is new on all five maps. The effect of Marrow's Blood Rite is lighter.",
+          "tr": "3.84.15: Dalgadan önce çalan müzik beş haritada da yenilendi. Marrow'un Kan Ayini'nin efekti daha sade."
         },
         "type": "extract",
         "detect": "Lampwarden.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.14/lampwarden-x-3.84.14.yhx",
-        "sha256": "f83317f3bbda17a923ef159f927acef6e728b4ad0fdccd81a9aa7bdbce21b8d8",
-        "content": "fbd5d458d54b106bd17deefa7aec974fc5a121d0607f5e853638c02de93386aa",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.15/lampwarden-x-3.84.15.yhx",
+        "sha256": "bf62168879e676990380c9275c4347e0eea7b33c43b40d8393b1be98ae42545c",
+        "content": "0bafd8d88b87cbbd29dd06c31319f5b0194960a876b8ca275e27b72387048156",
         "lock": {
-          "salt": "7829fdd5c1c211ea879dc03d664c0373",
+          "salt": "1b7557a3b1fb142bc16cb3e405df588c",
           "iter": 200000,
-          "check": "9152b92ecd9814a2d8ecbca38356b4ed",
+          "check": "ed96c11ea896f1b865fa5a00e567a38f",
           "auth": {
             "type": "discord",
             "client": "1573771637784973432",
             "endpoint": "https://erisim.yutkuc.uk/key"
           }
         },
-        "pck": "de33d2f2d32805b552bdb64349d26e991d417fed51b53c72dddb13270e7bdff9"
+        "pck": "a420ea47394a056352222e2961260900f3661125dee86eb5f2b8f46ef6e0f6ce"
       }
     },
     {
