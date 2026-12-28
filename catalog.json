@@ -144,31 +144,31 @@
       "review": "mods/lampwarden-x/review/index.html",
       "mod": {
         "name": "Oyun",
-        "version": "3.84.17",
+        "version": "3.84.18",
         "summary": {
           "en": "A night-time co-op action RPG in a low-poly cartoon style, for one to four players. Pick one of six heroes, cut through hordes, and shape your build from randomly rolled gear found in chests and the support gems you socket into your skills. Keep the Beacon standing for 15 nights as the enemies harden and four bosses come for it. Defences help, but the fighting is yours. Play online, or two at one computer in split screen; gamepad supported. English, with Turkish in the settings. Closed test: installing needs the Playtester role on the Discord server.",
           "tr": "Bir ile dört kişilik, gece geçen, low poly çizgi film tarzında bir co-op aksiyon RPG. Altı kahramandan birini seç, düşman sürülerini biç, sandıklardan çıkan rastgele özellikli ekipmanla ve destek taşlarıyla kendi build'ini kur. Feneri 15 gece boyunca ayakta tut; geceler ilerledikçe düşmanlar sertleşir ve dört patron gelir. Savunmalar yardımcı olur ama işi sen bitirirsin. Çevrim içi ya da aynı bilgisayarda bölünmüş ekranda iki kişi oynanır, gamepad desteklenir. Oyun İngilizce; Türkçe ayarlardan seçilir. Kapalı test: kurmak için Discord sunucusundaki Testçi rolü gerekir."
         },
         "notes": {
-          "en": "3.84.17: 140 short sounds are back to how they were, among them levelling up, picking a card, the Beacon and Gale's electric sounds. The new music stays. Eight moments that used to be silent now have a sound.",
-          "tr": "3.84.17: Seviye atlama, kart seçme, Fener ve Gale'in elektrik sesleri başta olmak üzere 140 kısa ses eski hâline döndü. Yeni müzikler duruyor. Şimdiye kadar sessiz geçen sekiz an artık sesli."
+          "en": "3.84.18: Orien's second and third forms are harder. The warnings follow you first and then lock, so you have to roll at the right moment. Longer strings of attacks, shorter rests. Its health and damage are the same.",
+          "tr": "3.84.18: Orien'in ikinci ve üçüncü hâli zorlaştı. Saldırı uyarıları önce sizi izler, sonra kilitlenir; doğru anda yuvarlanmak gerekir. Diziler uzadı, araları kısaldı. Canı ve hasarı aynı."
         },
         "type": "extract",
         "detect": "Lampwarden.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.17/lampwarden-x-3.84.17.yhx",
-        "sha256": "7e4ffbd30723fd954981ede4ee8e6e835cf42b265ba4a7a1a4a10844dd132c82",
-        "content": "194783762d2aadc6fd0cd54f4a58f4d0fad2117ce05785efeafb06090f5567b8",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.18/lampwarden-x-3.84.18.yhx",
+        "sha256": "61ca3b653e68455272c41d15a6dd1c27fbfc8a093ad9b0ec40d8b0993f27d627",
+        "content": "b8639911077bcecc936df6f2daf14fdc94cfa80e344dbb5d87f9bbba30b67773",
         "lock": {
-          "salt": "eeeebc0052ce98ebad42cc721d386d05",
+          "salt": "52d10ae782999a741785be6406a907f7",
           "iter": 200000,
-          "check": "4bf84b4397b1edfb76a7cef5c9eebebc",
+          "check": "dbf18b7b298c247e95dfe211d3117c49",
           "auth": {
             "type": "discord",
             "client": "1573771637784973432",
             "endpoint": "https://erisim.yutkuc.uk/key"
           }
         },
-        "pck": "993e736cbefcab1938e3b962b1db006565d40bea485bdc7376eea72e4bdec55e"
+        "pck": "7eb6929eaf5d2ecbd6685c468e131f4e75900fd40d58f5b6c733ed9f7deeeae8"
       }
     },
     {
