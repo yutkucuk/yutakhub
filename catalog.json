@@ -144,31 +144,31 @@
       "review": "mods/lampwarden-x/review/index.html",
       "mod": {
         "name": "Oyun",
-        "version": "3.84.16",
+        "version": "3.84.17",
         "summary": {
           "en": "A night-time co-op action RPG in a low-poly cartoon style, for one to four players. Pick one of six heroes, cut through hordes, and shape your build from randomly rolled gear found in chests and the support gems you socket into your skills. Keep the Beacon standing for 15 nights as the enemies harden and four bosses come for it. Defences help, but the fighting is yours. Play online, or two at one computer in split screen; gamepad supported. English, with Turkish in the settings. Closed test: installing needs the Playtester role on the Discord server.",
           "tr": "Bir ile dört kişilik, gece geçen, low poly çizgi film tarzında bir co-op aksiyon RPG. Altı kahramandan birini seç, düşman sürülerini biç, sandıklardan çıkan rastgele özellikli ekipmanla ve destek taşlarıyla kendi build'ini kur. Feneri 15 gece boyunca ayakta tut; geceler ilerledikçe düşmanlar sertleşir ve dört patron gelir. Savunmalar yardımcı olur ama işi sen bitirirsin. Çevrim içi ya da aynı bilgisayarda bölünmüş ekranda iki kişi oynanır, gamepad desteklenir. Oyun İngilizce; Türkçe ayarlardan seçilir. Kapalı test: kurmak için Discord sunucusundaki Testçi rolü gerekir."
         },
         "notes": {
-          "en": "3.84.16: Two new maps, The Maple Shrine (1-2 players) and The Last Stop (1 player). The map choice is in three groups and older maps are tidier. 19 pieces of music, 40 short sounds and every map's background nature sounds are new.",
-          "tr": "3.84.16: İki yeni harita, Akçaağaç Tapınağı (1-2 oyuncu) ve Son Durak (1 oyuncu). Harita seçimi üç gruba ayrıldı, eski haritalar sadeleşti. 19 müzik, 40 kısa ses ve bütün haritaların doğa sesleri yenilendi."
+          "en": "3.84.17: 140 short sounds are back to how they were, among them levelling up, picking a card, the Beacon and Gale's electric sounds. The new music stays. Eight moments that used to be silent now have a sound.",
+          "tr": "3.84.17: Seviye atlama, kart seçme, Fener ve Gale'in elektrik sesleri başta olmak üzere 140 kısa ses eski hâline döndü. Yeni müzikler duruyor. Şimdiye kadar sessiz geçen sekiz an artık sesli."
         },
         "type": "extract",
         "detect": "Lampwarden.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.16/lampwarden-x-3.84.16.yhx",
-        "sha256": "2f051541c6ac20e2399efd57c673d4c0ed8a32d5e6fd9da438df808a24fa5feb",
-        "content": "1491c1487200044ff8d51f8a3258f96293fe48d78625353a09341c75c74084fb",
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/lampwarden-x-3.84.17/lampwarden-x-3.84.17.yhx",
+        "sha256": "7e4ffbd30723fd954981ede4ee8e6e835cf42b265ba4a7a1a4a10844dd132c82",
+        "content": "194783762d2aadc6fd0cd54f4a58f4d0fad2117ce05785efeafb06090f5567b8",
         "lock": {
-          "salt": "9544768eec23ca197af75044c6439865",
+          "salt": "eeeebc0052ce98ebad42cc721d386d05",
           "iter": 200000,
-          "check": "fb97faa06ba7779dd78092e7fb8db5df",
+          "check": "4bf84b4397b1edfb76a7cef5c9eebebc",
           "auth": {
             "type": "discord",
             "client": "1573771637784973432",
             "endpoint": "https://erisim.yutkuc.uk/key"
           }
         },
-        "pck": "c498ae7bf376d19eea4bbed57fc9738b35f412f7e9198414116683ed93f3b28f"
+        "pck": "993e736cbefcab1938e3b962b1db006565d40bea485bdc7376eea72e4bdec55e"
       }
     },
     {
