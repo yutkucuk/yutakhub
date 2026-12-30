@@ -208,18 +208,8 @@
         "version": "1.0.5",
         "type": "extract",
         "detect": "PoE2Yardimci.exe",
-        "url": "https://github.com/yutkucuk/yutakhub/releases/download/poe2-yardimci-1.0.5/poe2-yardimci-1.0.5.yhx",
-        "sha256": "fbf68821454ea25d9c69686a0ae73646c2157915ea55300fac02831c98c2d4bb",
-        "lock": {
-          "salt": "151c13d232f4f5ecae127ced24988520",
-          "iter": 200000,
-          "check": "044e905e34ee77bd47ca7263d314ba57",
-          "auth": {
-            "type": "discord",
-            "client": "1573771637784973432",
-            "endpoint": "https://erisim.yutkuc.uk/key"
-          }
-        },
+        "url": "https://github.com/yutkucuk/yutakhub/releases/download/poe2-yardimci-1.0.5/poe2-yardimci-1.0.5.zip",
+        "sha256": "eeabfbcc23e17e4af40a32a4e5c808c89466e97b8e7a025ccb9b0b809dd68251",
         "summary": {
           "tr": "Path of Exile 2 için koşu takibi: bölge bölge yapılacaklar, build adımları, ekipman önerileri ve koşu raporu. Yalnızca oyunun log dosyasını ve panoyu okur.",
           "en": "Run tracker for Path of Exile 2: per-zone steps, build notes, gear advice and run reports. Reads only the game's log file and the clipboard."
